@@ -32,7 +32,7 @@
 
 > **Can I play backups (games) online?**
 
-* You can play online when you install games via the [Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/blob/master/ABrazilianWaysToDoThings.md), though you can't play games online via loadiine.
+* You can play online when you install games via the [Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Brazillian-Title-Install-Method), though you can't play games online via loadiine.
 
 > **I keep seeing 'FSGetMountSource failed.' after I run the exploit. What went wrong?**
 
