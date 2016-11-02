@@ -1,5 +1,3 @@
-# And Other Various Things... 
-
 In this section, we'll be exploring miscellaneous procedures that will either solve some problems, or enhance the overall user experience. 
 &nbsp;
 
