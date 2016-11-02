@@ -1,3 +1,5 @@
+# FlimFlam69's 5.5.1 Kernel Exploit Guide
+
 **LATEST FIRMWARE:** 5.5.1 
 
 **LATEST EXPLOITABLE FIRMWARE:** 5.5.1  
