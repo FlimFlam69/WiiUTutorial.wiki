@@ -24,7 +24,7 @@ We will be grabbing the game of your choice from Nintendo directly in the format
 
 * **NOTE 2:** The game you pick needs to have been released on the eShop, and also must have seen a retail (physical copy) release. For example, Call of Duty: Ghosts **won't** work because it has never been released on the eShop. Toki Tori 2 **won't** work because it only saw an eShop release. Splatoon **will** work because it saw a physical release and was digitally sold on the eShop.
 
-**Step 6)** A command prompt window will pop up and begin to download your game. Depending on how big the game is, it might take a while. When it's completed the download, the window will disappear. You can now close uTikDownloadHelper.
+**Step 6)** The bar mentioned in **Step 5** will begin to fill. Depending on how big the game is, it might take a while. When it's completed the download, a prompt will appear letting you know the game finished successfully. You can click 'Okay' here and close uTikDownloadHelper.
 
 We've now got the game in the correct format with the modified ticket to use later. You're ready to move on to **Phase 2**.
 
