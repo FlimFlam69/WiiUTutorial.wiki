@@ -21,7 +21,7 @@ Before we get started exploiting the Wii U, we should set the console up to bloc
 * Router URL Blocking
 * Disable Automatic Software Downloads
 
-### 2) [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/blob/master/RUNKEXPLOIT.md)
+### 2) [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit)
 
 This is where the fun begins! In this section, we'll be setting up the SD card so we can run the kernel exploit. There are a couple way to go about doing this and we'll explore some of those options. This part of the guide contains the following sections:
   
@@ -30,7 +30,7 @@ This is where the fun begins! In this section, we'll be setting up the SD card s
 * **Running the Kernel Exploit:** *The Self-Hosting Way* 
 * **Running the Kernel Exploit:** *Self-Hosting and Taking Your Wii U Offline* 
 
-### 3) [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/blob/master/ABrazilianWaysToDoThings.md)
+### 3) [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Brazillian-Title-Install-Method)
 
 This is an alternative to loadiine. In a nutshell, we will be installing any game of your choosing to the Wii U itself. This means that if you have an external USB HDD formatted to the Wii U's file format, then you will be able to install whatever game to that USB drive and run it. Going online with these titles **will** work.
 
@@ -43,7 +43,7 @@ This part of the guide contains the following sections:
    * **Phase 3:** Setting up the SD card and Installing our Game
    * Additional Notes
    
-### 4) [And Other Various Things...](https://github.com/FlimFlam69/WiiUTutorial/blob/master/Various.md)
+### 4) [And Other Various Things...](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-And-Other-Various-Things...)
 
 In this section, we'll be exploring miscellaneous procedures that will either solve some problems, or enhance the overall user experience. This part of the guide contains the following sections:
    
@@ -61,6 +61,6 @@ In this section, we'll be exploring miscellaneous procedures that will either so
 
 vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very moddable, and the methods we use today haven't changed very much. (There is currently a new way to mod the vWii via IOSU hacks outside of vWii functionality, but we'll save this method for another time.) This guide was written by [Truth] of GBATemp, and I used this guide to hack my own vWii.
 
-### 6) [Frequently Asked Questions](https://github.com/FlimFlam69/WiiUTutorial/blob/master/FAQ.md)
+### 6) [Frequently Asked Questions](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-Frequently-Asked-Questions)
 
 For reference, you can find the old archived guide on reddit [here.](https://www.reddit.com/r/WiiUHacks/comments/4i4rv7/flimflam69s_551_kernel_exploit_guide_and_other/)
