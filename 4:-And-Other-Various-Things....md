@@ -253,5 +253,5 @@ I've personally tested this fix, and it works flawlessly.
 [Original thread on GBATemp](https://gbatemp.net/threads/tutorial-importing-and-exporting-vc-ds-saves-testing-needed.427167/)
 
 &nbsp;
-## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/blob/master/README.md)*
-## *Continue to [Frequently Asked Questions](https://github.com/FlimFlam69/WiiUTutorial/blob/master/FAQ.md)*
+## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
+## *Continue to [Frequently Asked Questions](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-Frequently-Asked-Questions)*
