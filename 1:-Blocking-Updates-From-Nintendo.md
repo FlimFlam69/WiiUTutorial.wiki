@@ -41,5 +41,5 @@ As an added precaution, you can also do as the header says: disable automatic so
 &nbsp;
 
 &nbsp;
-## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/blob/master/README.md)*
-## *Continue to [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/blob/master/RUNKEXPLOIT.md)*
+## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
+## *Continue to [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit)*
