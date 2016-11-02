@@ -14,11 +14,11 @@ We will be grabbing the game of your choice from Nintendo directly in the format
 
 **Step 3)** Open 'uTikDownloadHelper.exe'. A window will pop up asking you a question, and you must answer it before uTikDownloadHelper will work.
 
-* **NOTE:** The answer to this question is against the rules to post on this subreddit, however it's an easy one to answer if you search google.
+* **NOTE:** The answer to this question is against the rules to post on /r/WiiUHacks, however it's an easy one to answer if you use google.
 
 **Step 4)** A list of games will be displayed. On the upper left hand corner, choose the region from the drop down box that matches your Wii U. The list of games will be filtered for that specific region.
 
-**Step 5)** Select the game of your choice and click 'Download Selected'. It will ask you to choose a folder to download the game into. Find and select the folder we made back in **Step 2**. 
+**Step 5)** Select the game of your choice and click 'Download Selected'. A window will pop up with an empty bar and a big button that says 'Download'. Hit 'Download' and it'll ask you what folder you want the game to go in. Find and select the folder we made back in **Step 2**. 
 
 * **NOTE:** The directory/ folder you made in **Step 2** must be empty. uTikDownloadHelper will tell you if the folder isn't empty and ask you to select another folder that is.
 
