@@ -62,5 +62,3 @@ In this section, we'll be exploring miscellaneous procedures that will either so
 vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very moddable, and the methods we use today haven't changed very much. (There is currently a new way to mod the vWii via IOSU hacks outside of vWii functionality, but we'll save this method for another time.) This guide was written by [Truth] of GBATemp, and I used this guide to hack my own vWii.
 
 ### 6) [Frequently Asked Questions](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-Frequently-Asked-Questions)
-
-For reference, you can find the old archived guide on reddit [here.](https://www.reddit.com/r/WiiUHacks/comments/4i4rv7/flimflam69s_551_kernel_exploit_guide_and_other/)
