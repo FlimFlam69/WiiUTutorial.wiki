@@ -16,9 +16,9 @@
 
 > **When are we getting an IOSU exploit?**
 
-* We have one! Unfortunately, it's useless until developers start taking advantage of the new functions this new exploit brings. Team SALT is working on there own IOSU exploit with a suite of tools to be released. We have no ETA on it's release, however, please be patient and send positive support in their direction. There are others working in the background as well, though we don't specifically know who is. Smealum did a write up/ released tools for developers on his [IOSUhax research](https://github.com/smealum/iosuhax), naehrwert [put out a write up](https://nwert.wordpress.com/2016/05/03/ioctlvhax/) on how he and Plutoo found an IOSU bug back in September 2015 for possible hacks.
+* We have one! Unfortunately, it's useless until developers start taking advantage of the new functions this new exploit brings. Team SALT is working on there own IOSU exploit with a suite of tools to be released. We have no ETA on it's release, however, please be patient and send positive support in their direction. There are others working in the background as well, though we don't specifically know who is. Smealum did a write up/ released tools for developers on his [IOSUhax research](https://github.com/smealum/iosuhax), naehrwert [put out a write up](https://nwert.wordpress.com/2016/05/03/ioctlvhax/) on how he and Plutoo found an IOSU bug back in September 2015 for possible hacks. Team WiiUBrew is working publicly and is periodically releasing tools, though many of which are not ready for general use as of yet.
 
-> **What's redNAND**
+> **What's redNAND?**
 
 * redNAND is short for 'Redirected NAND'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U. This is a great thing to have, because it paves the way for a custom firmware (CFW), and if you install something bad on redNAND and end up bricking it... your console it totally fine (because it's not messing with your actual NAND (sysNAND)). Right now, the redNAND stuff thats out in the wild is **not ready** for the end user and is still labeled as a development tool. If you have to try it, please make sure you know what you're doing. I will *not* be writing a guide on it until it is ready for the end user.
 
