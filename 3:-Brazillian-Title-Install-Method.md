@@ -101,6 +101,9 @@ If everything went well, you'll see your new game installed on the menu ready to
 * Websites where they provide these things for you
 * Copyrighted content in general
 
+> **Did you know you can make games that weren't on the eShop installable using DiscU?**
+
+* Yes I do. I'll be adding that in once I find WUD files to play with.
 
 > **I get this error in WUP Installer: 0xFFFBF440. What does this mean?**
 
