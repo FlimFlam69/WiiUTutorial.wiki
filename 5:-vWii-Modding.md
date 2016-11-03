@@ -1,3 +1,3 @@
-vWii translates to Virtual Wii which is the Wii U's built in Wii. It is very moddable, and the methods we use today haven't changed very much. (There is currently a new way to mod the vWii via IOSU hacks outside of vWii functionality, but we'll save this method for another time.) This guide was written by [Truth] of GBATemp, and I used this guide to hack my own vWii.
+vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very moddable, and the methods we use today haven't changed very much. (There is currently a new way to mod the vWii via IOSU hacks outside of vWii functionality, and if you want to try that then [here's FIX94's guide.](http://gbatemp.net/threads/wuphax-hacking-vwii-with-iosuhax.446786/)) This guide was written by [Truth] of GBATemp, and I used this guide to hack my own vWii.
 
 You can access the guide [here.](http://gbatemp.net/threads/simple-guide-to-install-cios-on-vwii-backup-nand-and-keys.339890/)
