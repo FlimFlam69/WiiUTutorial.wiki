@@ -38,7 +38,7 @@
 
 * Most of the time (if not *all* of the time) you either don't have an SD Card in the Wii U, or you've setup the file structure on your SD card incorrectly. Go back to, '*Kernel Exploit Prep Work: Setting up Your SD Card*' near the top of the guide and double check everything.
 
-> ***Nintendo scheduled maintenance for this time. Does that mean we're getting an update?**
+> **Nintendo scheduled maintenance for this time. Does that mean we're getting an update?**
 
 * Consider that Nintendo does this every week. Just because they're doing maintenance, doesn't mean we're getting an update. However, they *have* released updates in this fashion before, more traditionally with 3DS. No one can tell you when an update will be pushed, but as long as you've taken precautions (Dualhax, self-host offline, etc) - you should be fine. 
 
