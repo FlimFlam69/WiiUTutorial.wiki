@@ -18,6 +18,8 @@ We will be grabbing the game of your choice from Nintendo directly in the format
 
 **Step 4)** A list of games will be displayed. On the upper left hand corner, choose the region from the drop down box that matches your Wii U. The list of games will be filtered for that specific region.
 
+* **NOTE:** Ignore the titles in red, these can be only installed with redNAND. If you don't know what that is, then you shouldn't be messing around with it.
+
 **Step 5)** Select the game of your choice and click 'Download Selected'. A window will pop up with an empty bar and a big button that says 'Download'. Hit 'Download' and it'll ask you what folder you want the game to go in. Find and select the folder we made back in **Step 2**. 
 
 * **NOTE:** The directory/ folder you made in **Step 2** must be empty. uTikDownloadHelper will tell you if the folder isn't empty and ask you to select another folder that is.
