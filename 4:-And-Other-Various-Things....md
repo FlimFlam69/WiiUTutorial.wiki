@@ -60,7 +60,7 @@ Into the 'inject' folder we made in the last step, **Step 4**
 
 **Step 8)** Find your computer's IPv4 address. Remember this address. It should look like this: **192.168.X.XXX**
 
-* **NOTE:** If you're using one of my self-hosting methods, use the IPv4 that connectify supplies with the wireless signal you created.
+* **NOTE:** If you're using the 'Self Hosting + Taking your Wii Offline' method, use the IPv4 that connectify supplies with the wireless signal you created.
 
 **Step 9)** Run 'inject.bat' in the server folder where you extracted Saviine too.
 
@@ -98,7 +98,7 @@ You are reading this because you want to dump a save from a title installed on t
 
 **Step 4)** Find your computer's IPv4 address. Remember this address. It should look like this: **192.168.X.XXX**
 
-* **NOTE:** If you're using one of my self-hosting methods, use the IPv4 that connectify supplies with the wireless signal you created.
+* **NOTE:** If you're using the 'Self Hosting + Taking your Wii Offline' method, use the IPv4 that connectify supplies with the wireless signal you created.
 
 **Step 5)** Put the SD card into the SD Card slot in your Wii U.
 
