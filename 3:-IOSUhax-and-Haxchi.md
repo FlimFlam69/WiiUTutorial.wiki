@@ -93,7 +93,18 @@ Now that we know the compiled 'fw.img' works, we need to find the IP address of 
 
 **Step 6)** A black screen will appear, and on the bottom left hand corner you should be seeing the IP address. It should look something like this: **192.168.XXX.XXX** (These Xs represent whatever numbers appear on your screen.) Write this number down somewhere, you will need it in the next section.
 
+## Using Haxchi
 
+Now that we got all that stuff out of the way, let's use Haxchi to install the Homebrew Launcher from the System Menu!
+
+**Step 1)** From the eShop, you will need to *legitamately* own one of the following DS virtual console games:
+
+* Brain Age/ Brain Training
+* Yoshi's Island DS
+* Kirby: Squeak Squad /Kirby: Mouse Attack
+* WarioWare: Touched
+
+**NOTE:** Currently, Brain Age is the cheapest ($6.99) on the eShop. If you already own one of these games, you can proceed. We will be replacing files in the VC game you choose to use, so they will be rendered unplayable. If you wish to play the game again you can delete it and then redownload it from the eShop. 
 
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
