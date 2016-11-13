@@ -100,8 +100,11 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 **Step 1)** From the eShop, you will need to *legitamately* own one of the following DS virtual console games:
 
 > Brain Age/ Brain Training
+
 > Yoshi's Island DS
+
 > Kirby: Squeak Squad /Kirby: Mouse Attack
+
 > WarioWare: Touched
 
 **NOTE:** Currently, Brain Age is the cheapest ($6.99) on the eShop. If you already own one of these games, you can proceed. We will be replacing files in the VC game you choose to use, so they will be rendered unplayable. If you wish to play the game again you can delete it and then redownload it from the eShop - though that will completely dismantle the work we accomplish in this section. 
