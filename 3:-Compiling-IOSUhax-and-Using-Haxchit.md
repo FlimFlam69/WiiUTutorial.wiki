@@ -43,6 +43,10 @@ Within those parenthesis, enter in the Wii U Common Key and Starbuck Ancast Key.
 
 * **NOTE:** Sharing/ Linking to these keys on /r/WiiUHacks will result in a ban, no exceptions. You can find these keys with a simple Google search.  
 
+**Step 9)** Get to the root directory of the folder you extracted IOSUhax to. Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select, 'Open command Window Here'. A command prompt will pop up.
+
+**Step 10)** Type 'make' into the command prompt. This will give you a compiled 'fw.img' in the root directory.
+
 &nbsp;
 
 
