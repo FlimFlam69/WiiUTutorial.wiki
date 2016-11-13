@@ -36,7 +36,7 @@ This will install pycrypto automatically to your computer. You can close the com
 **Step 8)** Towards the top of the editable notepad-like window that pops up, you will see this:
 
 >wiiu_common_key = "you have to insert this yourself"
-starbuck_ancast_key = "you have to insert this yourself"
+>starbuck_ancast_key = "you have to insert this yourself"
 
 &nbsp;
 
