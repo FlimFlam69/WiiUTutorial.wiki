@@ -30,7 +30,7 @@ This is where the fun begins! In this section, we'll be setting up the SD card s
 * **Running the Kernel Exploit:** *The Self-Hosting Way* 
 * **Running the Kernel Exploit:** *Self-Hosting and Taking Your Wii U Offline* 
 
-### 3) [Compiling IOSUhax and Installing Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-And-Other-Various-Things...)
+### 3) [Compiling IOSUhax and Using Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-And-Other-Various-Things...)
 
 Now let's get our hands a little dirtier! Now that we can get into the Homebrew Launcher, lets install it to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew. This part of the guide contains the following sections:
    
