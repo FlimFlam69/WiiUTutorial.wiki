@@ -117,6 +117,14 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 **Step 3)** Now that IOSUhax is on and running, this means wupserver is running in the background. Hop back over to your computer. 
 
-&nbsp;
+**Step 4)** Go to the IOSUhax folder, where you compiled 'fw.img' in the first section. Go into the wupserver folder.
+
+**Step 5)** Right-click the 'wupclient.py' file and under the 'Edit with IDLE' option, click 'Edit with IDLE'.
+
+**Step 6)** An editable notepad-like window will pop up. On line 29, you will see an IP address. Replace this address with the one you found in the last section.
+
+**Step 7)** When you're done, click on 'File', then 'Save'. You can now exit this window.
+
+&nbsp; l29
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
 ## *Continue to [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)*
