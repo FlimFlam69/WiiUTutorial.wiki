@@ -14,10 +14,22 @@ Right off the bat, I want to let everyone know that I am basically retelling [FI
 * You can do this by using the Windows + R shortcut for 'Run'. A textbox should appear, type 'cmd' and hit enter.
 * You can also hit the 'Start' button in Windows and find 'Run' that way. A textbox should appear, type 'cmd' and hit enter.
 
-**Step 3)** If you installed Python from the provided link from **Step 1**, copy and paste the following using the CTRL+C and CTRL+V commands.
+**Step 3)** If you installed Python from the provided link from **Step 1**, copy and paste the following into the command prompt using the CTRL+C and CTRL+V commands.
 
 >pip install --use-wheel --no-index --find-links=https://github.com/sfbahr/PyCrypto-Wheels/raw/master/pycrypto-2.6.1-cp35-none-win32.whl pycrypto
 
+This will install pycrypto automatically to your computer. You can close the command prompt now.
+
+**Step 4)** [Download the devkitpro updater.](https://sourceforge.net/projects/devkitpro/files/latest/download) When you initiate the install, you'll come to a window that gives you a bunch of options of what to install. You can uncheck everything *except* for **Minimal System** and **devkitARM**. After that, proceed with the installation until it's finished.
+
+**Step 5)** [Download FIX94's pre-compiled armips.](https://mega.nz/#!Mw5UVTTB!8DFGcSAj5APcYy6nJrwXdLiDITTCJT8xKXAqepXEU-w). Place 'armips.exe' in the following directory:
+
+* C:\devkitPro\msys\bin
+
+**Step 6)** [Download FIX94's fork of IOSUhax.](https://github.com/FIX94/iosuhax/archive/master.zip) Extract the contents of this zip into an empty directory, but make sure the directory's name does not contain any empty spaces. For example:
+
+* **[INCORRECT]** C:\my folder\iosuhax
+* **[CORRECT]** C:\my_folder\iosuhax
 &nbsp;
 
 
