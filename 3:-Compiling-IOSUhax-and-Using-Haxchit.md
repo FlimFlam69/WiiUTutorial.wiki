@@ -28,8 +28,8 @@ This will install pycrypto automatically to your computer. You can close the com
 
 **Step 6)** [Download FIX94's fork of IOSUhax.](https://github.com/FIX94/iosuhax/archive/master.zip) Extract the contents of this zip into an empty directory, but make sure the directory's name does not contain any empty spaces. For example:
 
-* 'C:\**my folder**\iosuhax' is **INCORRECT**
-* 'C:\**my_folder**\iosuhax' is **CORRECT**
+* 'C:\my folder\iosuhax' is **INCORRECT**
+* 'C:\my_folder\iosuhax' is **CORRECT**
 &nbsp;
 
 
