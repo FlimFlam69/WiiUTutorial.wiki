@@ -67,15 +67,15 @@ And with that, you have successfully compiled your own IOSUhax. Let's move on an
 
 **Step 5)** Get into the homebrew launcher with your [preferred method.](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit)
 
-**Step 6)** Run 'CFW Booter' from the Homebrew Launcer.
+**Step 6)** Run 'CFW Booter' from the Homebrew Launcher.
 
-If all goes well, you should be seeing some red screens - but ultimately you will be brought back to the system menu. Congratulations, you are now running FIX94's branch of IOSUhax! Now that we know the 'fw.img' works, we know that something called 'wupserver' is running in the background on your Wii U. This is vital for the next step.
+If all goes well, you should be seeing some red screens - but ultimately you will be brought back to the system menu. Congratulations, you are now running FIX94's branch of IOSUhax! Now that we know the 'fw.img' works, we know that something called 'wupserver' is running in the background on your Wii U. This is vital for the next section.
 
 Before moving on to the next section, lets just turn off the Wii U for now so we can start fresh on the next boot. 
 
 &nbsp;
 
-## Using Haxchi
+## Installing the Homebrew Launcher to the System Menu (Haxchi)
 
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
