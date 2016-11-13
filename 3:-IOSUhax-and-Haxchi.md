@@ -107,9 +107,9 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 > WarioWare: Touched
 
-**NOTE:** Currently, Brain Age is the cheapest ($6.99) on the eShop. If you already own one of these games, you can proceed. We will be replacing files in the VC game you choose to use, so they will be rendered unplayable. If you wish to play the game again you can delete it and then redownload it from the eShop - though that will completely dismantle the work we accomplish in this section. 
+* **NOTE:** Currently, Brain Age is the cheapest ($6.99) on the eShop. If you already own one of these games, you can proceed. We will be replacing files in the VC game you choose to use, so they will be rendered unplayable. If you wish to play the game again you can delete it and then redownload it from the eShop - though that will completely dismantle the work we accomplish in this section. 
 
-**NOTE 2:** You can install the game to the internal storage, or to a USB HDD. In any case, know where the DS VC game was installed to.
+* **NOTE 2:** You can install the game to the internal storage, or to a USB HDD. In any case, know where the DS VC game was installed to.
 
 **Step 2)**
 
