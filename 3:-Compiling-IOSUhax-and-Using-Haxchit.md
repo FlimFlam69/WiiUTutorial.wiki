@@ -39,6 +39,10 @@ This will install pycrypto automatically to your computer. You can close the com
 
 >starbuck_ancast_key = "you have to insert this yourself"
 
+Within those parenthesis, enter in the Wii U Common Key and Starbuck Ancast Key. When you're done, click on 'File', then 'Save'. You can now exit this window.
+
+* **NOTE:** Sharing/ Linking to these keys on /r/WiiUHacks will result in a ban, no exceptions. You can find these keys with a simple Google search.  
+
 &nbsp;
 
 
