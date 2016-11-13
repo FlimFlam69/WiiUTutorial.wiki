@@ -113,7 +113,7 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 **Step 2)** Turn on your Wii U, get to the Homebrew Launcher using your preferred method, and launch CFW Booter.
 
-* **NOTE:** I'm assuming that up until this point, you've read and followed the last three sections.
+* **NOTE:** I'm assuming you've read and followed the last three sections up to this point.
 
 **Step 3)** Now that IOSUhax is on and running, this means wupserver is running in the background. Hop back over to your computer. 
 
