@@ -47,7 +47,13 @@ Within those parenthesis, enter in the Wii U Common Key and Starbuck Ancast Key.
 
 **Step 10)** Type 'make' into the command prompt. This will give you a compiled 'fw.img' in the root directory.
 
+And with that, you have successfully compiled your own IOSUhax. Let's move on and use it!
+
 &nbsp;
+
+## Running IOSUhax
+
+
 
 
 
