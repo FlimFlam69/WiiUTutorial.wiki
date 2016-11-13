@@ -36,7 +36,8 @@ Now let's get our hands a little dirtier! Now that we can get into the Homebrew 
    
    * Compiling IOSUhax
    * Running IOSUhax
-   * Installing Haxchi
+   * Finding your Wii U's IP address
+   * Using Haxchi
 
 **This section is under construction. Don't attempt my guide until this message is gone.**
 
