@@ -134,6 +134,10 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 * [WarioWare: Touched](https://github.com/FIX94/haxchi/releases/download/v1.4/wwtouched.zip)
 * [Yoshi's Island DS](https://github.com/FIX94/haxchi/releases/download/v1.4/yoshids.zip)
 
+**Step 9)** Rename the file you chose to download to 'rom.zip'. For example:
+
+* brainage.zip ---> rom.zip
+
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
 ## *Continue to [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)*
