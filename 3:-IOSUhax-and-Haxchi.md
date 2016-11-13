@@ -69,13 +69,31 @@ And with that, you have successfully compiled your own IOSUhax. Let's move on an
 
 **Step 6)** Run 'CFW Booter' from the Homebrew Launcher.
 
-If all goes well, you should be seeing some red screens - but ultimately you will be brought back to the system menu. Congratulations, you are now running FIX94's branch of IOSUhax! Now that we know the 'fw.img' works, we know that something called 'wupserver' is running in the background on your Wii U. This is vital for the next section.
-
-Before moving on to the next section, lets just turn off the Wii U for now so we can start fresh on the next boot. 
+If all goes well, you should be seeing some red screens - but ultimately you will be brought back to the system menu. Congratulations, you are now running FIX94's branch of IOSUhax! Now that we know the 'fw.img' works, we know that something called 'wupserver' is running in the background on your Wii U. This allows us to modify stuff on the Wii U over a network, so you can imagine this is dangerous if you don't know what you're doing... but we'll get back to this later.
 
 &nbsp;
 
-## Installing the Homebrew Launcher to the System Menu (Haxchi)
+## Finding your Wii U's IP address
+
+Now that we know the compiled 'fw.img' works, we need to find the IP address of the Wii U before we can move onto to anything Haxchi related.
+
+**Step 1)** Download the latest [ftpiiu](https://github.com/dimok789/ftpiiu/releases)
+
+**Step 2)** Set things up in the SD card like this:
+
+* SD:/wiiu/apps/ftpiiu/ftpiiu.elf
+* SD:/wiiu/apps/ftpiiu/icon.png
+* SD:/wiiu/apps/ftpiiu/meta.xml
+
+**Step 3)** Put the SD card into the SD Card slot in your Wii U.
+
+**Step 4)** Get into the homebrew launcher with your [preferred method.](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit)
+
+**Step 5)** Run 'ftpiiu' from the Homebrew Launcher.
+
+**Step 6)** A black screen will appear, and on the bottom left hand corner you should be seeing the IP address. It should look something like this: **192.168.XXX.XXX** (These Xs represent whatever numbers appear on your screen.) Write this number down somewhere, you will need it in the next section.
+
+
 
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
