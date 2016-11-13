@@ -53,9 +53,29 @@ And with that, you have successfully compiled your own IOSUhax. Let's move on an
 
 ## Running IOSUhax
 
+**Step 1)** In the last section, we compiled a file called 'fw.img'. Put this file onto the root of your SD card.
 
+**Step 2)** Download the latest [CFW Booter.](http://wiiubru.com/appstore/zips/cfwbooter.zip)
 
+**Step 3)** Set things up in the SD card like this:
 
+* SD:/wiiu/apps/cfwbooter/cfwboot.elf
+* SD:/wiiu/apps/cfwbooter/icon.png
+* SD:/wiiu/apps/cfwbooter/meta.xml
+
+**Step 4)** Put the SD card into the SD Card slot in your Wii U.
+
+**Step 5)** Get into the homebrew launcher with your [preferred method.](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit)
+
+**Step 6)** Run 'CFW Booter' from the Homebrew Launcer.
+
+If all goes well, you should be seeing some red screens - but ultimately you will be brought back to the system menu. Congratulations, you are now running FIX94's branch of IOSUhax! Now that we know the 'fw.img' works, we know that something called 'wupserver' is running in the background on your Wii U. This is vital for the next step.
+
+Before moving on to the next section, lets just turn off the Wii U for now so we can start fresh on the next boot. 
+
+&nbsp;
+
+## Using Haxchi
 
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
