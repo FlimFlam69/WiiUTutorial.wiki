@@ -93,6 +93,8 @@ Now that we know the compiled 'fw.img' works, we need to find the IP address of 
 
 **Step 6)** A black screen will appear, and on the bottom left hand corner you should be seeing the IP address. It should look something like this: **192.168.XXX.XXX** (These Xs represent whatever numbers appear on your screen.) Write this number down somewhere, you will need it in the next section.
 
+&nbsp;
+
 ## Using Haxchi
 
 Now that we got all that stuff out of the way, let's use Haxchi to install the Homebrew Launcher from the System Menu!
@@ -121,10 +123,17 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 **Step 5)** Right-click the 'wupclient.py' file and under the 'Edit with IDLE' option, click 'Edit with IDLE'.
 
-**Step 6)** An editable notepad-like window will pop up. On line 29, you will see an IP address. Replace this address with the one you found in the last section.
+**Step 6)** An editable notepad-like window will pop up. On line 29, you will see an IP address. Replace this address with the one you found in the last section. (The one I told you to write down.)
 
 **Step 7)** When you're done, click on 'File', then 'Save'. You can now exit this window.
 
-&nbsp; l29
+**Step 8)** Download one of the files below that corresponds to the game you chose to use from **Step 1**
+
+* [Brain Age/ Brain Training](https://github.com/FIX94/haxchi/releases/download/v1.4/brainage.zip)
+* [Kirby: Squeak Squad /Kirby: Mouse Attack](https://github.com/FIX94/haxchi/releases/download/v1.4/kirby.zip)
+* [WarioWare: Touched](https://github.com/FIX94/haxchi/releases/download/v1.4/wwtouched.zip)
+* [Yoshi's Island DS](https://github.com/FIX94/haxchi/releases/download/v1.4/yoshids.zip)
+
+&nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
 ## *Continue to [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)*
