@@ -1,6 +1,7 @@
 Now let's get our hands a little dirtier! Now that we can get into the Homebrew Launcher, lets install it to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew.
 
-*This is written with the assumption that you are running Windows.*
+* *This is written with the assumption that you are running Windows.*
+* *This is written with the assumption that you have set up your SD card as instructed by the [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) section.
 
 ## Compiling IOSUhax
 
