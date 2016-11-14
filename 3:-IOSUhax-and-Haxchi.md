@@ -207,7 +207,6 @@ The Xs being whatever number, this is normal and that means you've successfully 
 
 **Step 6)** As a precaution, we need to dump the meta files from your modded DS virtual console game. If your modded DS virtual console game is installed to the internal storage, use the following commands **one at a time:** 
 
-> w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/content/0010/rom.zip")
 > w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
 > w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/bootTvTex.tga")
 > w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/bootSound.btsnd")
