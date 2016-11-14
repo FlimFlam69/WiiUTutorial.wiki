@@ -177,7 +177,7 @@ Otherwise, if you installed the DS virtual console game to the USB HDD, copy/ pa
 * **NOTE:** When you run the Homebrew Launcher and go back to the system menu, using the modified DS Virtual Console game will crash/ freeze the Wii U. Use Mii Maker to get back into the Homebrew Launcher.
 
 ## Making Things Look Pretty (Optional)
-~~Under construction~~
+~Under construction~
 
 Alright, so now we got our Homebrew Launcher booting from the DS Virtual Console game using Haxchi. Although that's pretty sweet in its own right, it doesn't look like a Homebrew Launcher. In this section, I'll be showing you how to replace the graphics, sound, and meta.xml of your DS virtual console game to make it look like a legitimate Homebrew Launcher!
 
