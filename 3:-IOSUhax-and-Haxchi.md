@@ -167,6 +167,8 @@ Otherwise, if you installed the DS virtual console game to the USB HDD, copy/ pa
 
 * Replace the X's with the **first 8 digits** of the game's title ID, and replace the Y's with the **last 8 digits** of the game's title ID.
 
+* **NOTE:** Do a simple google search to find your games title ID. Do not share or link to them on /r/WiiUHacks. Failing to comply will result in a ban, no exceptions.
+
 **Step 14)** Hit enter in the command prompt. Give it about 10-20 seconds. Exit the command prompt. 
 
 **Step 15)** Test your chosen DS virtual console game on the Wii U. If it all went well, you should be booting right into the homebrew launcher!
