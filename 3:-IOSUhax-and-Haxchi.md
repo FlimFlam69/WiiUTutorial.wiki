@@ -1,7 +1,7 @@
 Now let's get our hands a little dirtier! Now that we can get into the Homebrew Launcher, lets install it to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew.
 
 * *This is written with the assumption that you are running Windows.*
-* *This is written with the assumption that you have set up your SD card as instructed by the [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) section.*
+* *This is written with the assumption that you have set up your SD card as instructed by the [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) section. I specifically want the Homebrew Launcher in the correct spot on your SD card*
 
 ## Compiling IOSUhax
 
@@ -173,6 +173,8 @@ Otherwise, if you installed the DS virtual console game to the USB HDD, copy/ pa
 **Step 14)** Hit enter in the command prompt. Give it about 10-20 seconds. Exit the command prompt. 
 
 **Step 15)** Test your chosen DS virtual console game on the Wii U. If it all went well, you should be booting right into the homebrew launcher!
+
+* **NOTE:** When you run the Homebrew Launcher and go back to the system menu, using the modified DS Virtual Console Haxchi game will crash/ freeze the Wii U. Use Mii Maker to get back into the Homebrew Launcher.
 
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
