@@ -1,4 +1,4 @@
-# FlimFlam69's 5.5.1 IOSU/ Kernel Exploit Guide
+# FlimFlam69's 5.5.1 IOSU + Kernel Exploit Guide
 
 **LATEST FIRMWARE:** 5.5.1 
 
