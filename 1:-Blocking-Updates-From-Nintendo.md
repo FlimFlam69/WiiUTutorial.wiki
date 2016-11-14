@@ -1,4 +1,4 @@
-## **Dual hax (Tubehax + Chncdcksn hax)**
+## **Dualhax (Tubehax + Chncdcksn hax)**
 
 Tubehax & chncdcksn hax are two different DNS servers that are used for the purpose of preventing updates through Nintendo. Before we do anything, we need to make sure that your Wii U will remain on 5.5.1 - and this is one of the best/ most popular ways of doing so while still being connected online.
 
