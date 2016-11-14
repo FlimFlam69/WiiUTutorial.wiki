@@ -75,7 +75,7 @@ If all goes well, you should be seeing some red screens - but ultimately you wil
 
 ## Finding your Wii U's IP address
 
-Now that we know the compiled 'fw.img' works, we need to find the IP address of the Wii U before we can move onto to anything Haxchi related.
+Now that we know the compiled 'fw.img' works, we need to find the IP address of the Wii U before we can move onto to anything Haxchi related. *Make sure your Wii U and the PC your working on are connected to the same network.*
 
 **Step 1)** Download the latest [ftpiiu](https://github.com/dimok789/ftpiiu/releases)
 
@@ -140,6 +140,14 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 * kirby.zip ---> rom.zip
 * wwtouched.zip ---> rom.zip
 * yoshids.zip ---> rom.zip
+
+**Step 10)** Put 'rom.zip' into the 'wupserver' folder.
+
+**Step 11)** Get back into the 'wupserver' folder. Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select, 'Open command Window Here'. A command prompt will pop up.
+
+**Step 12)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
+
+> python -i wupclient.py
 
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
