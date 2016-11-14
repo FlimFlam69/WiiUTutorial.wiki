@@ -148,7 +148,7 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 > python -i wupclient.py
 
-You should be seeing 3 lines numbers that look something like this:
+You should be seeing 3 lines of numbers that look something like this:
 
 * 0x1XXXXX
 * 0x0
@@ -158,15 +158,15 @@ The Xs being whatever number, this is normal and that means you've successfully 
 
 **Step 13)** If your DS virtual console game has been installed to the internal storage, copy/ paste (using the CTRL+C and CTRL+V commands) the following:
 
-> w.up("rom.zip", "/vol/storage_mlc01/usr/title/XXXXXXXX/YYYYYYYY/content/0010/rom.zip")
+> w.up("rom.zip", "/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/content/0010/rom.zip")
 
-* Replace the X's with the **first 8 digits** of the game's title ID, and replace the Y's with the **last 8 digits** of the game's title ID.
+* Replace the X's with the **last 8 digits** of the game's title ID.
 
 Otherwise, if you installed the DS virtual console game to the USB HDD, copy/ paste (using the CTRL+C and CTRL+V commands) the following:
 
-> w.up("rom.zip", "/vol/storage_usb01/usr/title/XXXXXXXX/YYYYYYYY/content/0010/rom.zip")
+> w.up("rom.zip", "/vol/storage_usb01/usr/title/00050000/XXXXXXXX/content/0010/rom.zip")
 
-* Replace the X's with the **first 8 digits** of the game's title ID, and replace the Y's with the **last 8 digits** of the game's title ID.
+* Replace the X's with the **last 8 digits** of the game's title ID.
 
 * **NOTE:** Do a simple google search to find your games title ID. Do not share or link to them on /r/WiiUHacks. Failing to comply will result in a ban, no exceptions.
 
@@ -197,7 +197,7 @@ Alright, so now we got our Homebrew Launcher booting from the DS Virtual Console
 
 > python -i wupclient.py
 
-You should be seeing 3 lines numbers that look something like this:
+You should be seeing 3 lines of numbers that look something like this:
 
 * 0x1XXXXX
 * 0x0
@@ -206,6 +206,22 @@ You should be seeing 3 lines numbers that look something like this:
 The Xs being whatever number, this is normal and that means you've successfully connected to your Wii U.
 
 **Step 6)** As a precaution, we need to dump the meta files from your modded DS virtual console game. If your modded DS virtual console game is installed to the internal storage, use the following commands **one at a time:** 
+
+> w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/content/0010/rom.zip")
+> w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
+> w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/bootTvTex.tga")
+> w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/bootSound.btsnd")
+> w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/iconTex.tga")
+> w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/bootDrcTex.tga")
+
+
+USB:
+> w.dl("/vol/storage_usb01/usr/title/00050000/XXXXXXXX/content/0010/rom.zip")
+> w.dl("/vol/storage_usb01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
+> w.dl("/vol/storage_usb01/usr/title/00050000/XXXXXXXX/meta/bootTvTex.tga")
+> w.dl("/vol/storage_usb01/usr/title/00050000/XXXXXXXX/meta/bootSound.btsnd")
+> w.dl("/vol/storage_usb01/usr/title/00050000/XXXXXXXX/meta/iconTex.tga")
+> w.dl("/vol/storage_usb01/usr/title/00050000/XXXXXXXX/meta/bootDrcTex.tga")
 
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
