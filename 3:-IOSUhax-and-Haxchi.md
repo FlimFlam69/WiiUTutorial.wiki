@@ -174,7 +174,38 @@ Otherwise, if you installed the DS virtual console game to the USB HDD, copy/ pa
 
 **Step 15)** Test your chosen DS virtual console game on the Wii U. If it all went well, you should be booting right into the homebrew launcher!
 
-* **NOTE:** When you run the Homebrew Launcher and go back to the system menu, using the modified DS Virtual Console Haxchi game will crash/ freeze the Wii U. Use Mii Maker to get back into the Homebrew Launcher.
+* **NOTE:** When you run the Homebrew Launcher and go back to the system menu, using the modified DS Virtual Console game will crash/ freeze the Wii U. Use Mii Maker to get back into the Homebrew Launcher.
+
+## Making Things Look Pretty (Optional)
+~~Under construction~~
+
+Alright, so now we got our Homebrew Launcher booting from the DS Virtual Console game using Haxchi. Although that's pretty sweet in its own right, it doesn't look like a Homebrew Launcher. In this section, I'll be showing you how to replace the graphics, sound, and meta.xml of your DS virtual console game to make it look like a legitimate Homebrew Launcher!
+
+* This is totally optional, you don't need to proceed with this section - this is just here for the people who aren't thrilled with the icon's aesthetic on the system menu.
+
+* We need to use wupserver again, so make sure your Wii U and the PC you'll be working with are connected to the same network.
+
+**Step 1)** Turn on your Wii U. Get into the Homebrew Launcher with your preferred method and launch 'CFW Booter'. (If you followed the last sections, this should be booting FIX94's fork of IOSUhax.)
+
+**Step 2)** After booting IOSUhax and you've reached the system menu, leave your Wii U on and hop on over to your PC.
+
+**Step 3)** Get into the folder that has your 'wupclient.py' (If you followed the last sections, it should be in the 'wupserver' folder you got when you downloaded FIX94's fork of IOSUhax.) 
+
+**Step 4)** Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
+
+**Step 5)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
+
+> python -i wupclient.py
+
+You should be seeing 3 lines numbers that look something like this:
+
+* 0x1XXXXX
+* 0x0
+* 0x0
+
+The Xs being whatever number, this is normal and that means you've successfully connected to your Wii U.
+
+**Step 6)** As a precaution, we need to dump the meta files from your modded DS virtual console game. If your modded DS virtual console game is installed to the internal storage, use the following commands **one at a time:** 
 
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
