@@ -161,13 +161,13 @@ The Xs being whatever number, this is normal and that means you've successfully 
 
 > w.up("rom.zip", "/vol/storage_mlc01/usr/title/XXXXXXXX/YYYYYYYY/content/0010/rom.zip")
 
-* The X's represent the **first 8 digits** of the game's title ID, and the Y's represent the **last 8 digits** of the game's title ID.
+* Replace the X's with the **first 8 digits** of the game's title ID, and replace the Y's with the **last 8 digits** of the game's title ID.
 
 Otherwise, if you installed the DS virtual console game to the USB HDD, copy/ paste (using the CTRL+C and CTRL+V commands) the following:
 
 > w.up("rom.zip", "/vol/storage_usb01/usr/title/XXXXXXXX/YYYYYYYY/content/0010/rom.zip")
 
-* The X's represent the **first 8 digits** of the game's title ID, and the Y's represent the **last 8 digits** of the game's title ID.
+* Replace the X's with the **first 8 digits** of the game's title ID, and replace the Y's with the **last 8 digits** of the game's title ID.
 
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
