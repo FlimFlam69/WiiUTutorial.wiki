@@ -39,8 +39,6 @@ Now let's get our hands a little dirtier! Now that we can get into the Homebrew 
    * Finding your Wii U's IP address
    * Using Haxchi
 
-**This section is under construction. Don't attempt my guide until this message is gone.**
-
 ### 4) [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)
 
 This is an alternative to loadiine. In a nutshell, we will be installing any game of your choosing to the Wii U itself. This means that if you have an external USB HDD formatted to the Wii U's file format, then you will be able to install whatever game to that USB drive and run it. Going online with these titles **will** work.
