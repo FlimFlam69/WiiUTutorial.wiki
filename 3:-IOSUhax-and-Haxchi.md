@@ -149,6 +149,16 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 > python -i wupclient.py
 
+You should be seeing 3 lines numbers that look something like this:
+
+* 0x1XXXXX
+* 0x0
+* 0x0
+
+The Xs being whatever number, this is normal and that means you've successfully connected to your Wii U.
+
+
+
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
 ## *Continue to [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)*
