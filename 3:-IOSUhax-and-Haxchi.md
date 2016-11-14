@@ -169,6 +169,10 @@ Otherwise, if you installed the DS virtual console game to the USB HDD, copy/ pa
 
 * Replace the X's with the **first 8 digits** of the game's title ID, and replace the Y's with the **last 8 digits** of the game's title ID.
 
+**Step 14)** Hit enter in the command prompt. Give it about 10-20 seconds. Exit the command prompt. 
+
+**Step 15)** Test your chosen DS virtual console game on the Wii U. If it all went well, you should be booting right into the homebrew launcher!
+
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
 ## *Continue to [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)*
