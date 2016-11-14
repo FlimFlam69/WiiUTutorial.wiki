@@ -143,7 +143,7 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 **Step 10)** Put 'rom.zip' into the 'wupserver' folder.
 
-**Step 11)** Get back into the 'wupserver' folder. Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select, 'Open command Window Here'. A command prompt will pop up.
+**Step 11)** Get back into the 'wupserver' folder. Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
 
 **Step 12)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
 
