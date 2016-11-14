@@ -225,6 +225,8 @@ Otherwise, If your game is installed to USB - use the following commands **one a
 
 * Replace the X's with the **last 8 digits** of the game's title ID.
 
+* **NOTE:** Do a simple google search to find your games title ID. Do not share or link to them on /r/WiiUHacks. Failing to comply will result in a ban, no exceptions.
+
 Each download will take about a minute or two to. As they're downloading, you'll see a number like '0xfe456g' constantly changing. This means the download is working. You'll know each download is done when you see a number that doesn't have an '0x' in front of it. When this number shows up, you're safe to input the next command.
 
 **Step 7)** When you get through each command, all of your downloads will be in the folder you have 'wupclient.py' in. If you've been using the 'wupclient.py' from FIX94's fork of IOSUhax, these files will be in the 'wupserver' folder. You should be seeing these files:
@@ -234,8 +236,6 @@ Each download will take about a minute or two to. As they're downloading, you'll
 * bootSound.btsnd
 * iconTex.tga
 * bootDrcTex.tga
-
-* **NOTE:** Do a simple google search to find your games title ID. Do not share or link to them on /r/WiiUHacks. Failing to comply will result in a ban, no exceptions.
 
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
