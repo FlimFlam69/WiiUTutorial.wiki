@@ -254,4 +254,4 @@ I've personally tested this fix, and it works flawlessly.
 
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
-## *Continue to [Frequently Asked Questions](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-Frequently-Asked-Questions)*
+## *Continue to [Frequently Asked Questions](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-Frequently-Asked-Questions)*
