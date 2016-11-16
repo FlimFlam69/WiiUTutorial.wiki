@@ -232,7 +232,7 @@ This will download 'sys_prod.xml' to your 'wupserver' folder.
 
 **Step 6)** On *line 6* you should see this:
 
-> <game_region type="unsignedInt" length="4" access="700">**XX**</game_region>
+> <game_region type="unsignedInt" length="4" access="700">XX</game_region>
 
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
 ## *Continue to [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)*
