@@ -198,7 +198,11 @@ Otherwise, if you installed the DS virtual console game to the USB HDD, copy/ pa
 
 Before we move on to talking about the [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method), you might want to look into making your Wii U region free. [Ne2buntu of GBATemp](http://gbatemp.net/threads/regionhax-how-to-get-regionfree-on-wiiu.448468/) figured out how to do just that, and it's pretty simple! I'm pretty much just retelling how [Ne2buntu](http://gbatemp.net/threads/regionhax-how-to-get-regionfree-on-wiiu.448468/) explained it, but again - if you're into following my format... keep on reading!
 
+----------------------------------------------------------------------------------------------------------------------
+
 **BRICK WARNING:** Although simple, this is somewhat of a dangerous procedure. We will be editing a very important file, and if you edit anything other than what I tell you to modify, **you could absolutely brick your Wii U**. Proceed with caution. You have been warned
+
+----------------------------------------------------------------------------------------------------------------------
 
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
 ## *Continue to [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)*
