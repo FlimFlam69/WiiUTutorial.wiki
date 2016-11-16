@@ -112,6 +112,8 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 > Starfox Command
 
+> Super Mario 64 DS
+
 > WarioWare: Touched
 
 > Yoshi's Island DS
@@ -142,6 +144,7 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 * [Mario Kart DS](https://github.com/FIX94/haxchi/releases/download/v1.7/mariokartds.zip)
 * [New Super Mario Bros.](https://github.com/FIX94/haxchi/releases/download/v1.7/newsmb.zip)
 * [Starfox Command](https://github.com/FIX94/haxchi/releases/download/v1.7/sfcommand.zip)
+* [Super Mario 64 DS](https://github.com/FIX94/haxchi/releases/download/v1.7/sm64ds.zip)
 * [WarioWare: Touched](https://github.com/FIX94/haxchi/releases/download/v1.7/wwtouched.zip)
 * [Yoshi's Island DS](https://github.com/FIX94/haxchi/releases/download/v1.7/yoshids.zip)
 
