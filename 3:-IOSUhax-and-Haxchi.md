@@ -210,7 +210,7 @@ Before we move on to talking about the [Brazillian Title Install Method](https:/
 
 **Step 2)** Turn on your Wii U, get to the Homebrew Launcher using your preferred method, and launch CFW Booter. When the system menu pops up, hop onto the computer you're working on.
 
-**Step 3)** Get into the 'wupserver' folder (*it's the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from FIX94's fork of IOSUhax*). Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
+**Step 3)** Get into the 'wupserver' folder (*it's the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from [FIX94's fork of IOSUhax](https://github.com/FIX94/iosuhax/archive/master.zip)*). Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
 
 * **NOTE:** If you haven't edited 'wupclient.py' to include your Wii U's IP address, this won't work. I've outlined this in the previous two sections.
 
