@@ -204,11 +204,13 @@ Before we move on to talking about the [Brazillian Title Install Method](https:/
 
 ----------------------------------------------------------------------------------------------------------------------
 
-**Step 1)** Get into the 'wupserver' folder (*it's the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from FIX94's fork of IOSUhax*). Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
+**Step 1)** Install [Notepad++](https://notepad-plus-plus.org/download/v7.2.html). You'll need this later.
+
+**Step 2)** Get into the 'wupserver' folder (*it's the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from FIX94's fork of IOSUhax*). Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
 
 * **NOTE:** If you haven't edited 'wupclient.py' to include your Wii U's IP address, this won't work. I've outlined this in the previous two sections.
 
-**Step 2)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
+**Step 3)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
 
 > python -i wupclient.py
 
@@ -219,6 +221,18 @@ You should be seeing 3 lines of numbers that look something like this:
 * 0x0
 
 The Xs being whatever number, this is normal and that means you've successfully connected to your Wii U.
+
+**Step 4)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
+
+> w.dl("/vol/system_slc/config/sys_prod.xml")
+
+This will download 'sys_prod.xml' to your 'wupserver' folder.
+
+**Step 5)** Right-click 'sys_prod.xml' and select 'Edit with Notepad++'.
+
+**Step 6)** On *line 6* you should see this:
+
+> <game_region type="unsignedInt" length="4" access="700">**XX**</game_region>
 
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
 ## *Continue to [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)*
