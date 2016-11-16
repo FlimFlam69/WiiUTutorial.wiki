@@ -1,6 +1,6 @@
 > **I have a Wii U on X.X.X firmware. What can I/ should do with it?**
 
-* Update the Wii U to 5.5.1 if it isn't already.
+* I don't care what anyone else says, update the Wii U to 5.5.1 if it isn't already.
 
 > **What is Homebrew Launcher?**
 
