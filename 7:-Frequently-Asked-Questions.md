@@ -16,7 +16,7 @@
 
 > **When are we getting an IOSU exploit?**
 
-* We have one! Team SALT is working on there own IOSU exploit with a suite of tools to be released. We have no ETA on it's release, however, please be patient and send positive support in their direction. There are others working in the background as well. Smealum did a write up/ released tools for developers on his [IOSUhax research](https://github.com/smealum/iosuhax), naehrwert [put out a write up](https://nwert.wordpress.com/2016/05/03/ioctlvhax/) on how he and Plutoo found an IOSU bug back in September 2015 for possible hacks. Team WiiUBrew is working publicly and is periodically releasing tools, though many of which are not ready for general use as of yet.
+* We have one! Team SALT is working on there own IOSU exploit with a suite of tools to be released. We have no ETA on it's release, however, please be patient and send positive support in their direction. There are others working in the background as well. Team WiiUBrew is working publicly and is periodically releasing tools, though many of which are not ready for general use as of yet.
 
 > **What's redNAND?**
 
