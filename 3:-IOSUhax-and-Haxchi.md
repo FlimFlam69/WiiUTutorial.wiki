@@ -244,7 +244,7 @@ The X represents your region code. Whatever number is there, all you have to do 
 
 **Step 8)** When you're done, click on 'File', then 'Save'. You can now exit this window.
 
-**Step 9)** Get back to the command prompt. (If you've exited the command prompt, or the connection timed out for whatever reason, just repeat **Step 2** and **Step 3**)
+**Step 9)** Get back to the command prompt. (If you've exited the command prompt, or the connection timed out for whatever reason, just repeat **Step 3** and **Step 4**)
 
 **Step 10)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
 
