@@ -234,9 +234,9 @@ This will download 'sys_prod.xml' to your 'wupserver' folder.
 
 **Step 7)** On *line 6* you should see this:
 
-> game_region type="unsignedInt" length="4" access="700">XX</game_region
+> game_region type="unsignedInt" length="4" access="700">2</game_region
 
-The XXs represent your region code. Whatever number is there, all you have to do is replace that number with **119**. So now it should look like this:
+The X represents your region code. Whatever number is there, all you have to do is replace that number with **119**. So now it should look like this:
 
 > game_region type="unsignedInt" length="4" access="700">119</game_region
 
