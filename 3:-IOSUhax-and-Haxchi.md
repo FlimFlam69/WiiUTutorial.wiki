@@ -116,12 +116,6 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 > Yoshi's Island DS
 
-
-
-
-
-
-
 * **NOTE:** Currently, Brain Age is the cheapest ($6.99) on the eShop. If you already own one of these games, you can proceed. We will be replacing files in the VC game you choose to use, so they will be rendered unplayable. If you wish to play the game again you can delete it and then redownload it from the eShop - though that will completely dismantle the work we accomplish in this section. 
 
 * **NOTE 2:** You can install the game to the internal storage, or to a USB HDD. In any case, know where the DS VC game was installed to.
@@ -151,13 +145,15 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 * [WarioWare: Touched](https://github.com/FIX94/haxchi/releases/download/v1.7/wwtouched.zip)
 * [Yoshi's Island DS](https://github.com/FIX94/haxchi/releases/download/v1.7/yoshids.zip)
 
-**Step 9)** Rename the file you chose to download to 'rom.zip'.
+**Step 9)** Rename the file you chose to download to 'rom.zip'. 
 
 * brainage.zip ---> rom.zip
 * kirby.zip ---> rom.zip
 * wwtouched.zip ---> rom.zip
 * yoshids.zip ---> rom.zip
 * etc
+
+**NOTE:** Don't rename the file in the .zip, you just need to rename the .zip file.
 
 **Step 10)** Put 'rom.zip' into the 'wupserver' folder.
 
