@@ -1,6 +1,6 @@
 > **I have a Wii U on X.X.X firmware. What can I/ should do with it?**
 
-* Update the Wii U to 5.5.1 if it isn't already. The eventual release of the IOSU exploit will be compatible with this firmware, and when Nintendo does release a new firmware - it might be tricky to get to 5.5.1 if you're on a lower firmware. Not a lot of retail discs are known to provide the specific 5.5.1 update, so update via Nintendo's official servers **now** while you can. If you don't believe me, check out these statements from [WulfyStylez](https://gbatemp.net/threads/wii-u-hacking-homebrew-discussion.367489/page-993#post-6601905), [(1)](https://gbatemp.net/threads/wii-u-hacking-homebrew-discussion.367489/page-994#post-6604507) and [shinyquagsire23](https://gbatemp.net/threads/wii-u-hacking-homebrew-discussion.367489/page-993#post-6602696) of Team SALT over on GBATemp.
+* Update the Wii U to 5.5.1 if it isn't already.
 
 > **What is Homebrew Launcher?**
 
@@ -16,7 +16,7 @@
 
 > **When are we getting an IOSU exploit?**
 
-* We have one! Unfortunately, it's useless until developers start taking advantage of the new functions this new exploit brings. Team SALT is working on there own IOSU exploit with a suite of tools to be released. We have no ETA on it's release, however, please be patient and send positive support in their direction. There are others working in the background as well, though we don't specifically know who is. Smealum did a write up/ released tools for developers on his [IOSUhax research](https://github.com/smealum/iosuhax), naehrwert [put out a write up](https://nwert.wordpress.com/2016/05/03/ioctlvhax/) on how he and Plutoo found an IOSU bug back in September 2015 for possible hacks. Team WiiUBrew is working publicly and is periodically releasing tools, though many of which are not ready for general use as of yet.
+* We have one! Team SALT is working on there own IOSU exploit with a suite of tools to be released. We have no ETA on it's release, however, please be patient and send positive support in their direction. There are others working in the background as well. Smealum did a write up/ released tools for developers on his [IOSUhax research](https://github.com/smealum/iosuhax), naehrwert [put out a write up](https://nwert.wordpress.com/2016/05/03/ioctlvhax/) on how he and Plutoo found an IOSU bug back in September 2015 for possible hacks. Team WiiUBrew is working publicly and is periodically releasing tools, though many of which are not ready for general use as of yet.
 
 > **What's redNAND?**
 
@@ -28,7 +28,7 @@
 
 > **Can I play EU backups on US consoles and vice versa?**
 
-* Via loadiine, yes. Loadiine is region free, you're good to go! Though - you may have to edit some files to make things work correctly. For example, something named like 'musicEU.mtv' may need to be changed to 'musicUS.mtv' and so on. (Not all games are like this.)
+* Loadiine has this ability, but some games may not work properly without some modifications. You can play games from any region using the Brazilian Title Install Method **if** you've applied [regionhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi).
 
 > **XXXXX game won't work/ run correctly in Loadiine. How do I make it work?**
 
