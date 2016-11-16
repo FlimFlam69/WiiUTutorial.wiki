@@ -18,7 +18,7 @@ We will be grabbing the game of your choice from Nintendo directly in the format
 
 **Step 4)** A list of games will be displayed. On the upper left hand corner, choose the region from the drop down box that matches your Wii U. The list of games will be filtered for that specific region.
 
-* **NOTE:** You don't have to worry about filtering games by region if you have made your Wii U region free, because anything you download regardless of region will run. Learn how to apply [regionhax here.](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi)
+* **NOTE:** You don't have to worry about filtering games by region if you have made your Wii U region free, because anything you download regardless of region will run. Learn how to apply [regionhax here.](hhttps://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi#regionhax)
 
 * **NOTE 2:** Ignore the titles in red, these can be only installed with redNAND. If you don't know what that is, then you shouldn't be messing around with it.
 
