@@ -234,5 +234,9 @@ This will download 'sys_prod.xml' to your 'wupserver' folder.
 
 > game_region type="unsignedInt" length="4" access="700">XX</game_region
 
+The XXs represent your region code. Whatever number is there, all you have to do is replace that number with **119**. So now it should look like this:
+
+> game_region type="unsignedInt" length="4" access="700">119</game_region
+
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
 ## *Continue to [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)*
