@@ -109,9 +109,6 @@ If everything went well, you'll see your new game installed on the menu ready to
 
 * Yes I do. I'll be adding that in once I find WUD files to play with.
 
-> **Did you know about the AOC Patcher for DLC?**
-
-* Yes!!!! I'm working on it!!!
 
 > **I get this error in WUP Installer: 0xFFFBF440. What does this mean?**
 
