@@ -2,7 +2,7 @@
 
 * I don't care what anyone else says, update the Wii U to 5.5.1 if it isn't already.
 
-> **Now that Nintendo is ending production of the Wii U, does that mean no more updates**
+> **Now that Nintendo is ending production of the Wii U, does that mean no more updates?**
 
 * On one hand, what would be the point of Nintendo releasing updates for a console that they wont support anymore? On the other hand, Nintendo did issue and update for the Nintendo DSi 2 years after it ended production... so, my answer is that we don't know. You should always have [Dualhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo#dualhax-tubehax--chncdcksn-hax) on.
 
