@@ -142,14 +142,14 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 **Step 8)** Download one of the files below that corresponds to the game you chose to use from **Step 1**
 
-* [Brain Age/ Brain Training](https://github.com/FIX94/haxchi/releases/download/v1.4/brainage.zip)
-* [Kirby: Squeak Squad /Kirby: Mouse Attack](https://github.com/FIX94/haxchi/releases/download/v1.4/kirby.zip)
+* [Brain Age/ Brain Training](https://github.com/FIX94/haxchi/releases/download/v1.7/brainage.zip)
+* [Kirby: Squeak Squad /Kirby: Mouse Attack](https://github.com/FIX94/haxchi/releases/download/v1.7/kirby.zip)
 * [Legend of Zelda: Phantom Hourglass, The](https://github.com/FIX94/haxchi/releases/download/v1.7/zeldaph.zip)
 * [Mario Kart DS](https://github.com/FIX94/haxchi/releases/download/v1.7/mariokartds.zip)
 * [New Super Mario Bros.](https://github.com/FIX94/haxchi/releases/download/v1.7/newsmb.zip)
 * [Starfox Command](https://github.com/FIX94/haxchi/releases/download/v1.7/sfcommand.zip)
-* [WarioWare: Touched](https://github.com/FIX94/haxchi/releases/download/v1.4/wwtouched.zip)
-* [Yoshi's Island DS](https://github.com/FIX94/haxchi/releases/download/v1.4/yoshids.zip)
+* [WarioWare: Touched](https://github.com/FIX94/haxchi/releases/download/v1.7/wwtouched.zip)
+* [Yoshi's Island DS](https://github.com/FIX94/haxchi/releases/download/v1.7/yoshids.zip)
 
 **Step 9)** Rename the file you chose to download to 'rom.zip'.
 
