@@ -16,7 +16,7 @@
 
 > **Can we use external USB Hard Drives to load backups?**
 
-* You can load games via USB when you install games via the **[Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Brazillian-Title-Install-Method)**, though you can't load games through USB via loadiine.
+* You can load games via USB when you install games via the **[Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)**, though you can't load games through USB via loadiine.
 
 > **When are we getting an IOSU exploit?**
 
