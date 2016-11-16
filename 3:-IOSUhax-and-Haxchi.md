@@ -145,9 +145,7 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 * [WarioWare: Touched](https://github.com/FIX94/haxchi/releases/download/v1.7/wwtouched.zip)
 * [Yoshi's Island DS](https://github.com/FIX94/haxchi/releases/download/v1.7/yoshids.zip)
 
-**Step 9)** Rename the file you chose to download to 'rom.zip'. 
-
-*(Don't rename the file in the .zip, you just need to rename the .zip file itself.)*
+**Step 9)** Rename the file you chose to download to 'rom.zip'. *(Don't rename the file in the .zip, you just need to rename the .zip file itself.)*
 
 * brainage.zip ---> rom.zip
 * kirby.zip ---> rom.zip
