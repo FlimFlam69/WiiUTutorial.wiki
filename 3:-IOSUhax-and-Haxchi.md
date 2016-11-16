@@ -98,6 +98,8 @@ Now that we know the compiled 'fw.img' works, we need to find the IP address of 
 
 Now that we got all that stuff out of the way, let's use Haxchi to install the Homebrew Launcher from the System Menu!
 
+* Again, kudos to FIX94 for working on smea's haxchi stuff!
+
 **Step 1)** From the eShop, you will need to *legitamately* own and install one of the following DS virtual console games:
 
 > Brain Age/ Brain Training
