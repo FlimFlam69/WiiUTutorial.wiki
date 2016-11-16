@@ -252,7 +252,7 @@ The X represents your region code. Whatever number is there, all you have to do 
 
 > w.up("sys_prod.xml", "/vol/system_slc/config/sys_prod.xml")
 
-**Step 11)** Reset your Wii U.
+**Step 11)** Wait for it to finish uploading, then reset your Wii U.
 
 If your Wii U boots up to the system menu, congratulations! You've managed to make the Wii U region free, and you didn't brick it. Nice!! 
 
