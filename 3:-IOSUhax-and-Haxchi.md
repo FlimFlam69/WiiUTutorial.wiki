@@ -250,7 +250,7 @@ The X represents your region code. Whatever number is there, all you have to do 
 
 **Step 10)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
 
-> w.up("sys_prod.xml", "/vol/system_slc/config/sys_prod.xml")"
+> w.up("sys_prod.xml", "/vol/system_slc/config/sys_prod.xml")
 
 **Step 11)** Reset your Wii U.
 
