@@ -157,6 +157,7 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 * kirby.zip ---> rom.zip
 * wwtouched.zip ---> rom.zip
 * yoshids.zip ---> rom.zip
+* etc
 
 **Step 10)** Put 'rom.zip' into the 'wupserver' folder.
 
