@@ -102,11 +102,25 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 > Brain Age/ Brain Training
 
-> Yoshi's Island DS
-
 > Kirby: Squeak Squad /Kirby: Mouse Attack
 
+> Legend of Zelda: Phantom Hourglass, The
+
+> Mario Kart DS
+
+> New Super Mario Bros.
+
+> Starfox Command
+
 > WarioWare: Touched
+
+> Yoshi's Island DS
+
+
+
+
+
+
 
 * **NOTE:** Currently, Brain Age is the cheapest ($6.99) on the eShop. If you already own one of these games, you can proceed. We will be replacing files in the VC game you choose to use, so they will be rendered unplayable. If you wish to play the game again you can delete it and then redownload it from the eShop - though that will completely dismantle the work we accomplish in this section. 
 
@@ -130,6 +144,10 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 * [Brain Age/ Brain Training](https://github.com/FIX94/haxchi/releases/download/v1.4/brainage.zip)
 * [Kirby: Squeak Squad /Kirby: Mouse Attack](https://github.com/FIX94/haxchi/releases/download/v1.4/kirby.zip)
+* [Legend of Zelda: Phantom Hourglass, The](https://github.com/FIX94/haxchi/releases/download/v1.7/zeldaph.zip)
+* [Mario Kart DS](https://github.com/FIX94/haxchi/releases/download/v1.7/mariokartds.zip)
+* [New Super Mario Bros.](https://github.com/FIX94/haxchi/releases/download/v1.7/newsmb.zip)
+* [Starfox Command](https://github.com/FIX94/haxchi/releases/download/v1.7/sfcommand.zip)
 * [WarioWare: Touched](https://github.com/FIX94/haxchi/releases/download/v1.4/wwtouched.zip)
 * [Yoshi's Island DS](https://github.com/FIX94/haxchi/releases/download/v1.4/yoshids.zip)
 
