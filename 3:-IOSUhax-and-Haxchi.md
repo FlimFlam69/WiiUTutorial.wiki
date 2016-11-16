@@ -206,11 +206,13 @@ Before we move on to talking about the [Brazillian Title Install Method](https:/
 
 **Step 1)** Install [Notepad++](https://notepad-plus-plus.org/download/v7.2.html). You'll need this later.
 
-**Step 2)** Get into the 'wupserver' folder (*it's the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from FIX94's fork of IOSUhax*). Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
+**Step 2)** Turn on your Wii U, get to the Homebrew Launcher using your preferred method, and launch CFW Booter. When the system menu pops up, hop onto the computer you're working on.
+
+**Step 3)** Get into the 'wupserver' folder (*it's the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from FIX94's fork of IOSUhax*). Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
 
 * **NOTE:** If you haven't edited 'wupclient.py' to include your Wii U's IP address, this won't work. I've outlined this in the previous two sections.
 
-**Step 3)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
+**Step 4)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
 
 > python -i wupclient.py
 
@@ -222,21 +224,35 @@ You should be seeing 3 lines of numbers that look something like this:
 
 The Xs being whatever number, this is normal and that means you've successfully connected to your Wii U.
 
-**Step 4)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
+**Step 5)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
 
 > w.dl("/vol/system_slc/config/sys_prod.xml")
 
 This will download 'sys_prod.xml' to your 'wupserver' folder.
 
-**Step 5)** Right-click 'sys_prod.xml' and select 'Edit with Notepad++'.
+**Step 6)** Right-click 'sys_prod.xml' and select 'Edit with Notepad++'.
 
-**Step 6)** On *line 6* you should see this:
+**Step 7)** On *line 6* you should see this:
 
 > game_region type="unsignedInt" length="4" access="700">XX</game_region
 
 The XXs represent your region code. Whatever number is there, all you have to do is replace that number with **119**. So now it should look like this:
 
 > game_region type="unsignedInt" length="4" access="700">119</game_region
+
+**Step 8)** When you're done, click on 'File', then 'Save'. You can now exit this window.
+
+**Step 9)** Get back to the command prompt. (If you've exited the command prompt, or the connection timed out for whatever reason, just repeat **Step 2** and **Step 3**)
+
+**Step 10)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
+
+> w.up("sys_prod.xml", "/vol/system_slc/config/sys_prod.xml")")
+
+**Step 11)** Reset your Wii U.
+
+If your Wii U boots up to the system menu, congratulations! You've managed to make the Wii U region free, and you didn't brick it. Nice!! 
+
+&nbsp;
 
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
 ## *Continue to [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)*
