@@ -38,6 +38,7 @@ Now let's get our hands a little dirtier! Now that we can get into the Homebrew 
    * Running IOSUhax
    * Finding your Wii U's IP address
    * Using Haxchi
+   * Regionhax
 
 ### 4) [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)
 
