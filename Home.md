@@ -6,6 +6,8 @@ Your Wii U is in no danger if you decide to run an exploit. This is a very safe 
 
 If you have any other questions, check the [F.A.Q.](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-Frequently-Asked-Questions) first before you ask! I will try my best to answer any questions.
 
+**PSA:** *If your using the HB App Store app (not currently featured in this guide) then don't use it. It's been hacked and it's deleting specific files in your Wii U that will brick it.*
+
 ## **Table of Contents**
 
 ### 1) [Blocking Updates From Nintendo](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo)
