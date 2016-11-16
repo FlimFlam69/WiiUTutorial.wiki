@@ -1,8 +1,10 @@
 This is an alternative to loadiine. In a nutshell, we will be installing any game of your choosing to the Wii U itself. This means that if you have an external USB HDD formatted to the Wii U's file format, then you will be able to install whatever game to that USB drive and run it. Going online with these titles **will** work, though at this point it's unclear if it's safe to do so.
 
+----------------------------------------------------------------------------------------------------------------------
+
 **Disclaimer:** /r/WiiUHacks does not condone piracy. In this section I will be presenting tools that access Nintendo's servers to download titles in the desired format for this tutorial. This same method displayed can be used to download content illegally; which we are in no way responsible for your actions regardless of what you chose to do.
 
-&nbsp;
+----------------------------------------------------------------------------------------------------------------------
 
 ## Phase 1: uTikDownloadHelper
 
