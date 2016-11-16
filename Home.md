@@ -32,7 +32,7 @@ This is where the fun begins! In this section, we'll be setting up the SD card s
 
 ### 3) [IOSUhax and Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi)
 
-Now let's get our hands a little dirtier! Now that we can get into the Homebrew Launcher, lets install it to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew. This part of the guide contains the following sections:
+Now let's get our hands a little dirtier! Now that we can get into the Homebrew Launcher, lets install it to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew. Also, while were playing with IOSUhax stuff - let's look into making your Wii U region free before we move on. This part of the guide contains the following sections:
    
    * Compiling IOSUhax
    * Running IOSUhax
