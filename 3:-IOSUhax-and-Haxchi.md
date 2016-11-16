@@ -202,7 +202,7 @@ Before we move on to talking about the [Brazillian Title Install Method](https:/
 
 **BRICK WARNING:** Although simple, this is somewhat of a dangerous procedure. We will be editing a very important file, and if you edit anything other than what I tell you to modify, **you could absolutely brick your Wii U**. Proceed with caution. You have been warned
 
-I'm not responsible for any bricks you might cause.
+**I am not responsible for any bricks you may cause.**
 
 ----------------------------------------------------------------------------------------------------------------------
 
