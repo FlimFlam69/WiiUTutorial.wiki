@@ -9,6 +9,8 @@ Right off the bat, I want to let everyone know that I am basically retelling [FI
 
 **Step 1)** [Download & Install Python 3.5.](https://www.python.org/ftp/python/3.5.2/python-3.5.2.exe) Before installation, you will see a checkbox next to some text that says '**Add Python 3.5 to PATH**'. Make sure that checkbox is clicked/ checked, and you can proceed with the installation.
 
+* **NOTE:** This will work with Python 2 as well if you already have that installed. You just need to enable '**Add Python 2.7 to PATH**' if you didn't do that during installation.
+
 **Step 2)** Open a command prompt. 
 * You can do this by using the Windows + R shortcut for 'Run'. A textbox should appear, type 'cmd' and hit enter.
 * You can also hit the 'Start' button in Windows and find 'Run' that way. A textbox should appear, type 'cmd' and hit enter.
@@ -173,6 +175,8 @@ You should be seeing 3 lines of numbers that look something like this:
 * 0x0
 
 The Xs being whatever number, this is normal and that means you've successfully connected to your Wii U.
+
+* **NOTE:** People have been reporting that the Wii U might freeze/ hang at this point when the wupclient makes the connection. /u/mbaran has solved this by compiling the 'fw.img' again with Python 2.7.
 
 **Step 13)** If your DS virtual console game has been installed to the internal storage, copy/ paste (using the CTRL+C and CTRL+V commands) the following:
 
