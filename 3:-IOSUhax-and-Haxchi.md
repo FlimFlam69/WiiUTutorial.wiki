@@ -176,7 +176,7 @@ You should be seeing 3 lines of numbers that look something like this:
 
 The Xs being whatever number, this is normal and that means you've successfully connected to your Wii U.
 
-* **NOTE:** People have been reporting that the Wii U might freeze/ hang at this point when the wupclient makes the connection. /u/mbaran has solved this by compiling the 'fw.img' again with [Python 2.7]().
+* **NOTE:** People have been reporting that the Wii U might freeze/ hang at this point when the wupclient makes the connection. /u/mbaran has solved this by compiling the 'fw.img' again with [Python 2.7](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi#compiling-iosuhax).
 
 **Step 13)** If your DS virtual console game has been installed to the internal storage, copy/ paste (using the CTRL+C and CTRL+V commands) the following:
 
