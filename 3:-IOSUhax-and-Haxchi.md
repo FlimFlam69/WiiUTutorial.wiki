@@ -138,6 +138,8 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 **Step 6)** An editable notepad-like window will pop up. On line 29, you will see an IP address. Replace this address with the one you found in the last section. (The one I told you to write down.)
 
+* **NOTE:** Don't change the port number. If you don't know what I'm talking about, ignore this note.
+
 **Step 7)** When you're done, click on 'File', then 'Save'. You can now exit this window.
 
 **Step 8)** Download one of the files below that corresponds to the game you chose to use from **Step 1**
