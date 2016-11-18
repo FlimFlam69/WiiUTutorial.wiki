@@ -250,6 +250,10 @@ The X represents your region code. Whatever number is there, all you have to do 
 
 > game_region type="unsignedInt" length="4" access="700">119</game_region
 
+* **NOTE:** Before proceeding, you need to **TRIPLE CHECK** that you actually changed the number to **119**. If this value is wrong, it could lead to a brick. 
+
+* **NOTE 2:** Did you triple check it? Good. Check it one more time. The number should be **119**.
+
 **Step 8)** When you're done, click on 'File', then 'Save'. You can now exit this window.
 
 **Step 9)** Get back to the command prompt. (If you've exited the command prompt, or the connection timed out for whatever reason, just repeat **Step 3** and **Step 4**)
