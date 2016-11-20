@@ -128,6 +128,8 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 * **NOTE 2:** You can install the game to the internal storage, or to a USB HDD. In any case, know where the DS VC game was installed to.
 
+* **NOTE 3:** If you don't already own one of these games, you need to take off Dualhax in order to install one. Set your connection to Auto-obtain DNS, access the eShop to buy one of these titles, wait until it has finished installing, and then reapply [Dualhax.](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo#dualhax-tubehax--chncdcksn-hax)
+
 **Step 2)** Turn on your Wii U, get to the Homebrew Launcher using your preferred method, and launch CFW Booter.
 
 * **NOTE:** I'm assuming you've read and followed the last three sections up to this point.
