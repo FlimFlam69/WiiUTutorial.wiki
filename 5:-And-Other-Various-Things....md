@@ -1,7 +1,7 @@
 In this section, we'll be exploring miscellaneous procedures that will either solve some problems, or enhance the overall user experience. 
 &nbsp;
 
-## nnupatcher: eShop Access with Dualhax/ Router URL Blocking
+## nnupatcher: eShop Access with Chncdcksn hax/ Router URL Blocking
 
 So, you're looking for eShop access with update blocking procedures on? That's why we have [nnupatcher](https://github.com/dibas/nnupatcher-hbl/releases/tag/0.1)! (Thanks /u/supster131) I will be going through these steps **assuming** you have set your SD card up according to the guide above. 
 
