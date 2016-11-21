@@ -22,7 +22,7 @@ We will be grabbing the game of your choice from Nintendo directly in the format
 
 * **NOTE:** You don't have to worry about filtering games by region if you have made your Wii U region free, because anything you download regardless of region will run. Learn how to apply [regionhax here.](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi#regionhax)
 
-* **NOTE 2:** Ignore the titles in red, these can be only installed with redNAND. If you don't know what that is, then you shouldn't be messing around with it.
+* **NOTE 2:** The titles in red (eShop, Virtual Console, and DLC) can only be installed and ran if you are running the IOSUhax we made in the last section.
 
 **Step 5)** Select the game of your choice and click 'Download Selected'. A window will pop up with an empty bar and a big button that says 'Download'. Hit 'Download' and it'll ask you what folder you want the game to go in. Find and select the folder we made back in **Step 2**. 
 
@@ -82,6 +82,8 @@ I'm assuming you've already followed the '*Kernel Exploit Prep Work: Setting up 
 
 **Step 7)** Get into the homebrew launcher with your preferred method.
 
+* **NOTE:** If you are trying to install an eShop, Virtual Console, or DLC title, you need to be running the IOSUhax we compiled in the last section. It will not run otherwise.
+
 **Step 8)** Launch 'WUP Installer Mod'
 
 **Step 9)** You'll see a black screen with white text. Pressing A will install your game onto the system memory, and pressing X will install your game to your USB HDD. Read the below note first, and then press one of those buttons depending on what you want to do.
@@ -111,6 +113,14 @@ If everything went well, you'll see your new game installed on the menu ready to
 
 * Yes I do. I'll be adding that in once I find WUD files to play with.
 
+
+> I installed an eShop, Virtual Console, or a DLC title and it's not working. Help!
+
+* You need to compile and run IOSUhax before installing or even running the game from the system menu.
+
+> Can I install an eShop, Virtual Console, or a DLC title if I already bought it?
+
+* You can, just as long as it's **not** fake signed. It might screw up other things if you do.
 
 > **I get this error in WUP Installer: 0xFFFBF440. What does this mean?**
 
