@@ -301,6 +301,8 @@ And so on with lines **85** and **97**.
 
 When you turn on the Wii U again, you should be greeted with a real good looking Haxchi button! 
 
+* **NOTE:** If an unexpected error occurs at some point during the transfers and the Haxchi title ceases to work, you will have to re-download the chosen DS virtual console game from the eShop and start over with the last section from **Step 8**
+
 &nbsp;
 
 ## Regionhax [Optional]
