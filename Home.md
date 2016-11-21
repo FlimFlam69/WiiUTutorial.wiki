@@ -37,7 +37,8 @@ This part of the guide contains the following sections:
    * Running IOSUhax
    * Finding your Wii U's IP address
    * Using Haxchi
-   * Regionhax
+   * Making Your Haxchi Title Look Good [Optional]
+   * Regionhax [Optional]
 
 ### 4) [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)
 
