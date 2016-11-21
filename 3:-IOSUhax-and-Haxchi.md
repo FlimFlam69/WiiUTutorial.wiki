@@ -217,7 +217,7 @@ So now you've gotten Haxchi all set. Just one problem... it still looks like a D
 
 **Step 2)** Download these [replacement graphics](https://drive.google.com/open?id=0BzJAGHWBJ_5sTDVRWFJzZ0FTa1E) (When I find out who made these I'll give them credit) and unzip the contents of **either** the 'hbl' folder or the 'cfw' folder into the 'wupserver' folder.
 
-**NOTE:** I'm talking about the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from [dimok's fork of IOSUhax.](https://github.com/dimok789/iosuhax/archive/master.zip)
+* **NOTE:** I'm talking about the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from [dimok's fork of IOSUhax.](https://github.com/dimok789/iosuhax/archive/master.zip)
 
 **Step 3)** Turn on your Wii U, get to the Homebrew Launcher using your preferred method, and launch CFW Booter. When the system menu pops up, hop onto the computer you're working on.
 
