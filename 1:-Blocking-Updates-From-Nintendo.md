@@ -1,16 +1,15 @@
-## **Dualhax (Tubehax + Chncdcksn hax)**
+## **Chncdcksn hax**
+(Previously known as **Dualhax**)
 
-Tubehax & chncdcksn hax are two different DNS servers that are used for the purpose of preventing updates through Nintendo. Before we do anything, we need to make sure that your Wii U will remain on 5.5.1 - and this is one of the best/ most popular ways of doing so while still being connected online.
-
-This method sets up both *'Tubehax'* and *'chncdcksn hax'* DNS servers. In the event that Tubehax goes down, the Wii U will automatically use chncdcksn hax instead. You will not be able to access the eShop through this. If you want eShop access, check out the ['And Other Various Things...'](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-And-Other-Various-Things...) section.
+Let's set up the *'chncdcksn hax'* DNS server. This will block incoming updates from Nintendo. You will not be able to access the eShop through this. If you want eShop access, check out the ['And Other Various Things...'](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-And-Other-Various-Things...) section.
 
 * Turn Auto-Obtain DNS **OFF**
-* Set Primary DNS to **107.211.140.065** (*Tubehax*)
+* Set Primary DNS to **104.236.072.203** (*chncdcksn hax*)
 * Set Secondary DNS to **104.236.072.203** (*chncdcksn hax*)
 
-**Note:** If you still want YouTube access on your Wii U, set Tubehax as your 'Secondary DNS' and chncdcksn hax as your 'Primary DNS'.
-
 Thanks to /u/chncdcksn for the DNS server. The community absolutely appreciates it!
+
+* Previously known as **Dualhax**. Tubehax is down for good.
 
 &nbsp;
 
