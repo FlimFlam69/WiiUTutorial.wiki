@@ -48,9 +48,11 @@ Within those parenthesis, enter in the Wii U Common Key and Starbuck Ancast Key.
 
 **Step 10)** Type 'make cfw' into the command prompt. This will give you a compiled 'fw.img' in the root directory.
 
-* **NOTE:** Use the command 'make rednand' to make a version for redNAND. If you don't know what that is, ignore this. If you want a more in depth guide on redNAND, you can [check this guide out here](https://gbatemp.net/threads/how-to-setup-rednand-w-sigpatches.446818/) by iAqua of GBATemp.
+* **NOTE:** Use the command 'make rednand' to make a version for redNAND. If you don't know what that is, ignore this note. If you want a more in depth guide on redNAND, you can [check this guide out here](https://gbatemp.net/threads/how-to-setup-rednand-w-sigpatches.446818/) by iAqua of GBATemp.
 
 And with that, you have successfully compiled your own IOSUhax. Let's move on and use it!
+
+* **NOTE:** To be clear, this guide is written with the assumption that you *did not* compile the redNAND version of IOSUhax. Again, if you don't know what I'm talking about - please ignore this note.
 
 &nbsp;
 
