@@ -239,6 +239,15 @@ You should be seeing 3 lines of numbers that look something like this:
 
 The Xs being whatever number, this is normal and that means you've successfully connected to your Wii U.
 
+**Step 6)** Use the following command to grab the Haxchi title's 'meta.xml':
+
+> If the title is on the system memory: w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
+
+> If the title is USB HDD: w.dl("/vol/storage_ucb01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
+ 
+Replace the X's with the **last 8 digits** of the game's title ID.
+
+* **NOTE:** Do a simple google search to find your games title ID. Do not share or link to them on /r/WiiUHacks. Failing to comply will result in a ban, no exceptions.
 
 
 
