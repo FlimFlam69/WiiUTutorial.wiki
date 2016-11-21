@@ -147,7 +147,7 @@ If everything went well, you'll see your new game installed on the menu ready to
 
 > **Can I update my games?**
 
-* Yes, it's perfectly safe to update your games via the Wii U. Turn on nnupatcher before updating to make it work. In some cases, nnupatcher is not enough. In these cases, remove dualhax, update your games, and then put dualhax back on.
+* Yes, it's perfectly safe to update your games via the Wii U. Turn on nnupatcher before updating to make it work. In some cases, nnupatcher is not enough. In these cases, remove Chncdcksn hax, update your games, and then put Chncdcksn hax back on. (That last bit is seen as bad advice, just remember to put Chncdcksn hax back on.)
 
 > **Can I hold you responsible if my Wii U bricks?**
 
