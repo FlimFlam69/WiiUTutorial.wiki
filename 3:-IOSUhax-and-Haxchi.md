@@ -273,16 +273,24 @@ And so on with lines **85** and **97**.
 
 * If the title is on the system memory: 
 > w.up("meta.xml", "/vol/storage_mlc01/usr/title/00050000/10179b00/meta/meta.xml")
+
 > w.up("bootTvTex.tga", "/vol/storage_mlc01/usr/title/00050000/10179b00/meta/bootTvTex.tga")
+
 > w.up("bootSound.btsnd", "/vol/storage_mlc01/usr/title/00050000/10179b00/meta/bootSound.btsnd")
+
 > w.up("iconTex.tga", "/vol/storage_mlc01/usr/title/00050000/10179b00/meta/iconTex.tga")
+
 > w.up("bootDrcTex.tga", "/vol/storage_mlc01/usr/title/00050000/10179b00/meta/bootDrcTex.tga")
 
 * If the title is on USB: 
 > w.up("meta.xml", "/vol/storage_usb01/usr/title/00050000/10179b00/meta/meta.xml")
+
 > w.up("bootTvTex.tga", "/vol/storage_usb01/usr/title/00050000/10179b00/meta/bootTvTex.tga")
+
 > w.up("bootSound.btsnd", "/vol/storage_usb01/usr/title/00050000/10179b00/meta/bootSound.btsnd")
+
 > w.up("iconTex.tga", "/vol/storage_usb01/usr/title/00050000/10179b00/meta/iconTex.tga")
+
 > w.up("bootDrcTex.tga", "/vol/storage_usb01/usr/title/00050000/10179b00/meta/bootDrcTex.tga")
 
 
