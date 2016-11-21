@@ -28,7 +28,7 @@ We will be grabbing the game of your choice from Nintendo directly in the format
 
 * **NOTE:** The directory/ folder you made in **Step 2** must be empty. uTikDownloadHelper will tell you if the folder isn't empty and ask you to select another folder that is.
 
-* **NOTE 2:** The game you pick needs to have been released on the eShop, and also must have seen a retail (physical copy) release. For example, Call of Duty: Ghosts **won't** work because it has never been released on the eShop. Toki Tori 2 **won't** work because it only saw an eShop release. Splatoon **will** work because it saw a physical release and was digitally sold on the eShop.
+* **NOTE 2:** Games like 'Call of Duty: Ghosts' or 'Mass Effect 3' won't work because they never saw a release on the eShop. The eShop and Virtual Console games can only be installed/ ran if you are running the IOSUhax we made in the [last section.](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi)
 
 **Step 6)** The bar mentioned in **Step 5** will begin to fill. Depending on how big the game is, it might take a while. When it's completed the download, a prompt will appear letting you know the game finished successfully. You can click 'Okay' here and close uTikDownloadHelper.
 
