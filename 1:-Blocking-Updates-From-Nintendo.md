@@ -4,8 +4,8 @@
 Let's set up the *'chncdcksn hax'* DNS server. This will block incoming updates from Nintendo. You will not be able to access the eShop through this. If you want eShop access, check out the ['And Other Various Things...'](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-And-Other-Various-Things...) section.
 
 * Turn Auto-Obtain DNS **OFF**
-* Set Primary DNS to **104.236.072.203** (*chncdcksn hax*)
-* Set Secondary DNS to **104.236.072.203** (*chncdcksn hax*)
+* Set Primary DNS to **104.236.072.203**
+* Set Secondary DNS to **104.236.072.203**
 
 Thanks to /u/chncdcksn for the DNS server. The community absolutely appreciates it!
 
