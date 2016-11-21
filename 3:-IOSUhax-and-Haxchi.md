@@ -5,7 +5,7 @@ Now let's get our hands a little dirtier! Now that we can get into the Homebrew 
 
 ## Compiling IOSUhax
 
-Right off the bat, I want to let everyone know that I am basically retelling [FIX94's guide on building IOSUhax](http://gbatemp.net/threads/building-iosuhax-on-windows.447023/). Not only has he done so much for the scene, he has also done a very good job at explaining how to compile his fork of Smea's IOSUhax. If you would like to go check out his guide, I've already linked you to the original thread two sentences ago. If you like the format I've been writing this guide in, keep reading!
+Right off the bat, I want to let everyone know that I am basically retelling [FIX94's guide on building IOSUhax](http://gbatemp.net/threads/building-iosuhax-on-windows.447023/). Not only has he done so much for the scene, he has also done a very good job at explaining how to compile IOSUhax. If you would like to go check out his guide, I've already linked you to the original thread two sentences ago. If you like the format I've been writing this guide in, keep reading!
 
 **Step 1)** [Download & Install Python 3.5.](https://www.python.org/ftp/python/3.5.2/python-3.5.2.exe) Before installation, you will see a checkbox next to some text that says '**Add Python 3.5 to PATH**'. Make sure that checkbox is clicked/ checked, and you can proceed with the installation.
 
@@ -27,7 +27,7 @@ This will install pycrypto automatically to your computer. You can close the com
 
 * C:\devkitPro\msys\bin
 
-**Step 6)** [Download FIX94's fork of IOSUhax.](https://github.com/FIX94/iosuhax/archive/master.zip) Extract the contents of this zip into an empty directory, but make sure the directory's name does not contain any empty spaces. For example:
+**Step 6)** [Download dimok's fork of IOSUhax.](https://github.com/dimok789/iosuhax/archive/master.zip) Extract the contents of this zip into an empty directory, but make sure the directory's name does not contain any empty spaces. For example:
 
 * 'C:\my folder\iosuhax' is **INCORRECT**
 * 'C:\my_folder\iosuhax' is **CORRECT**
@@ -46,7 +46,9 @@ Within those parenthesis, enter in the Wii U Common Key and Starbuck Ancast Key.
 
 **Step 9)** Get to the root directory of the folder you extracted IOSUhax to. Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select, 'Open command Window Here'. A command prompt will pop up.
 
-**Step 10)** Type 'make' into the command prompt. This will give you a compiled 'fw.img' in the root directory.
+**Step 10)** Type 'make cfw' into the command prompt. This will give you a compiled 'fw.img' in the root directory.
+
+* **NOTE:** Use the command 'make rednand' to make a version for redNAND. If you don't know what that is, ignore this.
 
 And with that, you have successfully compiled your own IOSUhax. Let's move on and use it!
 
