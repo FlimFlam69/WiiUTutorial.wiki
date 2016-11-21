@@ -26,9 +26,7 @@ We will be grabbing the game of your choice from Nintendo directly in the format
 
 **Step 5)** Select the game of your choice and click 'Download Selected'. A window will pop up with an empty bar and a big button that says 'Download'. Hit 'Download' and it'll ask you what folder you want the game to go in. Find and select the folder we made back in **Step 2**. 
 
-* **NOTE:** The directory/ folder you made in **Step 2** must be empty. uTikDownloadHelper will tell you if the folder isn't empty and ask you to select another folder that is.
-
-* **NOTE 2:** Games like 'Call of Duty: Ghosts' or 'Mass Effect 3' won't work because they never saw a release on the eShop, so they're not available to download.
+* **NOTE:** Games like 'Call of Duty: Ghosts' or 'Mass Effect 3' won't work because they never saw a release on the eShop, so they're not available to download.
 
 **Step 6)** The bar mentioned in **Step 5** will begin to fill. Depending on how big the game is, it might take a while. When it's completed the download, a prompt will appear letting you know the game finished successfully. You can click 'Okay' here and close uTikDownloadHelper.
 
