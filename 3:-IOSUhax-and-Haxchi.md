@@ -205,8 +205,6 @@ Otherwise, if you installed the DS virtual console game to the USB HDD, copy/ pa
 
 **Step 15)** Test your chosen DS virtual console game on the Wii U. If it all went well, you should be booting right into the homebrew launcher!
 
-* **NOTE:** When you run the Homebrew Launcher and go back to the system menu, using the modified DS Virtual Console game will crash/ freeze the Wii U. Use Mii Maker to get back into the Homebrew Launcher.
-
 &nbsp;
 
 ## Regionhax
