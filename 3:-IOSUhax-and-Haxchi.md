@@ -241,9 +241,11 @@ The Xs being whatever number, this is normal and that means you've successfully 
 
 **Step 6)** Use the following command to grab the Haxchi title's 'meta.xml':
 
-> If the title is on the system memory: w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
+* If the title is on the system memory: 
+> w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
 
-> If the title is USB HDD: w.dl("/vol/storage_ucb01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
+* If the title is on USB HDD: 
+> w.dl("/vol/storage_ucb01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
  
 Replace the X's with the **last 8 digits** of the game's title ID.
 
