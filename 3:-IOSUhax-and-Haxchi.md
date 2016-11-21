@@ -263,7 +263,28 @@ And you can actually change it to this:
 
 And so on with lines **85** and **97**.
 
-* **NOTE:** Don't edit anything else, or else this won't work.
+* **NOTE:** Don't edit anything else, or this won't work.
+
+**Step 9)** When you're done, click on 'File', then 'Save'. You can now exit this window.
+
+**Step 10)** Get back to the command prompt. (If you've exited the command prompt, or the connection timed out for whatever reason, just repeat **Step 4** and **Step 5**)
+
+**Step 11)** Enter in the following commands:
+
+* If the title is on the system memory: 
+> w.up("meta.xml", "/vol/storage_mlc01/usr/title/00050000/10179b00/meta/meta.xml")
+> w.up("bootTvTex.tga", "/vol/storage_mlc01/usr/title/00050000/10179b00/meta/bootTvTex.tga")
+> w.up("bootSound.btsnd", "/vol/storage_mlc01/usr/title/00050000/10179b00/meta/bootSound.btsnd")
+> w.up("iconTex.tga", "/vol/storage_mlc01/usr/title/00050000/10179b00/meta/iconTex.tga")
+> w.up("bootDrcTex.tga", "/vol/storage_mlc01/usr/title/00050000/10179b00/meta/bootDrcTex.tga")
+
+* If the title is on USB: 
+> w.up("meta.xml", "/vol/storage_usb01/usr/title/00050000/10179b00/meta/meta.xml")
+> w.up("bootTvTex.tga", "/vol/storage_usb01/usr/title/00050000/10179b00/meta/bootTvTex.tga")
+> w.up("bootSound.btsnd", "/vol/storage_usb01/usr/title/00050000/10179b00/meta/bootSound.btsnd")
+> w.up("iconTex.tga", "/vol/storage_usb01/usr/title/00050000/10179b00/meta/iconTex.tga")
+> w.up("bootDrcTex.tga", "/vol/storage_usb01/usr/title/00050000/10179b00/meta/bootDrcTex.tga")
+
 
 &nbsp;
 
