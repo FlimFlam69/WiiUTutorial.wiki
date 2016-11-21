@@ -22,7 +22,7 @@ We will be grabbing the game of your choice from Nintendo directly in the format
 
 * **NOTE:** You don't have to worry about filtering games by region if you have made your Wii U region free, because anything you download regardless of region will run. Learn how to apply [regionhax here.](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi#regionhax)
 
-* **NOTE 2:** The titles in red (eShop, Virtual Console, and DLC) can only be installed and ran if you are running the IOSUhax we made in the last section.
+* **NOTE 2:** The titles in red (eShop, Virtual Console, and DLC) can only be installed and ran if you are running the IOSUhax we made in the [last section.](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi)
 
 **Step 5)** Select the game of your choice and click 'Download Selected'. A window will pop up with an empty bar and a big button that says 'Download'. Hit 'Download' and it'll ask you what folder you want the game to go in. Find and select the folder we made back in **Step 2**. 
 
@@ -82,7 +82,7 @@ I'm assuming you've already followed the '*Kernel Exploit Prep Work: Setting up 
 
 **Step 7)** Get into the homebrew launcher with your preferred method.
 
-* **NOTE:** If you are trying to install an eShop, Virtual Console, or DLC title, you need to be running the IOSUhax we compiled in the last section. It will not run otherwise.
+* **NOTE:** If you are trying to install an eShop, Virtual Console, or DLC title, you need to be running the IOSUhax we compiled in [the last section.](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi) It will not run otherwise.
 
 **Step 8)** Launch 'WUP Installer Mod'
 
