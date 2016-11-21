@@ -217,7 +217,7 @@ So now you've gotten Haxchi all set. Just one problem... it still looks like a D
  
 **Step 1)** Install [Notepad++](https://notepad-plus-plus.org/download/v7.2.html) You'll need this later.
 
-**Step 2)** Download these [replacement graphics]() (When I find out who made these I'll give them credit) and unzip the contents of **either** the 'hbl' folder or the 'cfw' folder into the 'wupserver' folder.
+**Step 2)** Download these [replacement graphics](https://drive.google.com/open?id=0BzJAGHWBJ_5sTDVRWFJzZ0FTa1E) (When I find out who made these I'll give them credit) and unzip the contents of **either** the 'hbl' folder or the 'cfw' folder into the 'wupserver' folder.
 
 **NOTE:** I'm talking about the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from [dimok's fork of IOSUhax.](https://github.com/dimok789/iosuhax/archive/master.zip)
 
@@ -244,14 +244,26 @@ The Xs being whatever number, this is normal and that means you've successfully 
 * If the title is on the system memory: 
 > w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
 
-* If the title is on USB HDD: 
+* If the title is on USB: 
 > w.dl("/vol/storage_ucb01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
  
 Replace the X's with the **last 8 digits** of the game's title ID.
 
 * **NOTE:** Do a simple google search to find your games title ID. Do not share or link to them on /r/WiiUHacks. Failing to comply will result in a ban, no exceptions.
 
+**Step 7)** Get to the 'wupserver' folder. Right-click 'meta.xml' and click 'Edit with Notepad++'
 
+**Step 8)** On Lines **73**, **85**, and **97** - you can edit the titles to whatever you want. So, for example on Line 73, you will see something like this:
+
+> longname_en type="string" length="512">Mario Kart DS</longname_en
+
+And you can actually change it to this:
+
+> longname_en type="string" length="512">Homebrew Launcher</longname_en
+
+And so on with lines **85** and **97**.
+
+* **NOTE:** Don't edit anything else, or else this won't work.
 
 &nbsp;
 
