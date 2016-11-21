@@ -211,8 +211,6 @@ Otherwise, if you installed the DS virtual console game to the USB HDD, copy/ pa
 
 ## Making Your Haxchi Title Look *Good* [Optional]
 
-~**Under Construction**~
-
 So now you've gotten Haxchi all set. Just one problem... it still looks like a DS virtual console game. Lets fix it!
  
 **Step 1)** Install [Notepad++](https://notepad-plus-plus.org/download/v7.2.html) You'll need this later.
@@ -269,7 +267,7 @@ And so on with lines **85** and **97**.
 
 **Step 10)** Get back to the command prompt. (If you've exited the command prompt, or the connection timed out for whatever reason, just repeat **Step 4** and **Step 5**)
 
-**Step 11)** Enter in the following commands:
+**Step 11)** Enter in the following commands **one at a time**:
 
 * If the title is on the system memory: 
 
@@ -295,6 +293,13 @@ And so on with lines **85** and **97**.
 
 > w.up("bootDrcTex.tga", "/vol/storage_usb01/usr/title/00050000/10179b00/meta/bootDrcTex.tga")
 
+* **NOTE:** This won't work unless you've followed **Step 2**
+
+* **NOTE 2:** Each file, besides 'meta.xml' may take a few minutes to complete. If you see a number that starts with '0x' that keeps rising, that means the file is currently being uploaded. When you finally see a (random) solid number like 567 or 33, that file is done uploading and it's safe to enter in the next command (or exit the command prompt when you're done.)
+
+**Step 12)** Reboot you're Wii U.
+
+When you turn on the Wii U again, you should be greeted with a real good looking Haxchi button! 
 
 &nbsp;
 
