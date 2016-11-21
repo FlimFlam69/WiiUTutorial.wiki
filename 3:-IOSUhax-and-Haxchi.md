@@ -209,21 +209,40 @@ Otherwise, if you installed the DS virtual console game to the USB HDD, copy/ pa
 
 &nbsp;
 
-## Making Your Haxchi Title Look *Good*
+## Making Your Haxchi Title Look *Good* [Optional]
 
 ~**Under Construction**~
 
 So now you've gotten Haxchi all set. Just one problem... it still looks like a DS virtual console game. Lets fix it!
-
  
+**Step 1)** Install [Notepad++](https://notepad-plus-plus.org/download/v7.2.html) if you haven't already. You'll need this later.
+
+**Step 2)** Turn on your Wii U, get to the Homebrew Launcher using your preferred method, and launch CFW Booter. When the system menu pops up, hop onto the computer you're working on.
+
+**Step 3)** Get into the 'wupserver' folder (*it's the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from [dimok's fork of IOSUhax](https://github.com/dimok789/iosuhax/archive/master.zip)*). Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
+
+* **NOTE:** If you haven't edited 'wupclient.py' to include your Wii U's IP address, this won't work. I've outlined this in the previous two sections.
+
+**Step 4)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
+
+> python -i wupclient.py
+
+You should be seeing 3 lines of numbers that look something like this:
+
+* 0x1XXXXX
+* 0x0
+* 0x0
+
+The Xs being whatever number, this is normal and that means you've successfully connected to your Wii U.
+
 
 
 
 &nbsp;
 
-## Regionhax
+## Regionhax [Optional]
 
-Before we move on to talking about the [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method), you might want to look into making your Wii U region free. [Ne2buntu of GBATemp](http://gbatemp.net/threads/regionhax-how-to-get-regionfree-on-wiiu.448468/) figured out how to do just that, and it's pretty simple! I'm pretty much just retelling how [Ne2buntu](http://gbatemp.net/threads/regionhax-how-to-get-regionfree-on-wiiu.448468/) explained it, but again - if you're into following my format... keep on reading! (By the way, if it wasn't clear already... this is totally optional.)
+Before we move on to talking about the [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method), you might want to look into making your Wii U region free. [Ne2buntu of GBATemp](http://gbatemp.net/threads/regionhax-how-to-get-regionfree-on-wiiu.448468/) figured out how to do just that, and it's pretty simple! I'm pretty much just retelling how [Ne2buntu](http://gbatemp.net/threads/regionhax-how-to-get-regionfree-on-wiiu.448468/) explained it, but again - if you're into following my format... keep on reading!
 
 ----------------------------------------------------------------------------------------------------------------------
 
@@ -233,7 +252,7 @@ Before we move on to talking about the [Brazillian Title Install Method](https:/
 
 ----------------------------------------------------------------------------------------------------------------------
 
-**Step 1)** Install [Notepad++](https://notepad-plus-plus.org/download/v7.2.html). You'll need this later.
+**Step 1)** Install [Notepad++](https://notepad-plus-plus.org/download/v7.2.html) if you haven't already. You'll need this later.
 
 **Step 2)** Turn on your Wii U, get to the Homebrew Launcher using your preferred method, and launch CFW Booter. When the system menu pops up, hop onto the computer you're working on.
 
