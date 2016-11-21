@@ -72,7 +72,7 @@ And with that, you have successfully compiled your own IOSUhax. Let's move on an
 
 **Step 6)** Run 'CFW Booter' from the Homebrew Launcher.
 
-If all goes well, you should be seeing some red screens - but ultimately you will be brought back to the system menu. Congratulations, you are now running FIX94's branch of IOSUhax! Now that we know the 'fw.img' works, we know that something called 'wupserver' is running in the background on your Wii U. This allows us to modify stuff on the Wii U over a network, so you can imagine this is dangerous if you don't know what you're doing... but we'll get back to this later.
+If all goes well, you should be seeing a screen that says 'IOSUHAX' - but ultimately you will be brought back to the system menu. Congratulations, you are now running dimok's branch of IOSUhax! Now that we know the 'fw.img' works, we know that something called 'wupserver' is running in the background on your Wii U. This allows us to modify stuff on the Wii U over a network, so you can imagine this is dangerous if you don't know what you're doing... but we'll get back to this later.
 
 &nbsp;
 
@@ -225,7 +225,7 @@ Before we move on to talking about the [Brazillian Title Install Method](https:/
 
 **Step 2)** Turn on your Wii U, get to the Homebrew Launcher using your preferred method, and launch CFW Booter. When the system menu pops up, hop onto the computer you're working on.
 
-**Step 3)** Get into the 'wupserver' folder (*it's the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from [FIX94's fork of IOSUhax](https://github.com/FIX94/iosuhax/archive/master.zip)*). Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
+**Step 3)** Get into the 'wupserver' folder (*it's the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from [dimok's fork of IOSUhax](https://github.com/dimok789/iosuhax/archive/master.zip)*). Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
 
 * **NOTE:** If you haven't edited 'wupclient.py' to include your Wii U's IP address, this won't work. I've outlined this in the previous two sections.
 
