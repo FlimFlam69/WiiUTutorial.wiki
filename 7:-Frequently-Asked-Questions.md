@@ -48,11 +48,11 @@
 
 > **Nintendo scheduled maintenance for this time. Does that mean we're getting an update?**
 
-* Consider that Nintendo does this every week. Just because they're doing maintenance, doesn't mean we're getting an update. However, they *have* released updates in this fashion before, more traditionally with 3DS. No one can tell you when an update will be pushed, but as long as you've taken precautions (Dualhax, self-host offline, etc) - you should be fine. 
+* Consider that Nintendo does this every week. Just because they're doing maintenance, doesn't mean we're getting an update. However, they *have* released updates in this fashion before, more traditionally with 3DS. No one can tell you when an update will be pushed, but as long as you've taken precautions (Chncdcksn hax, self-host offline, etc) - you should be fine. 
 
 > **My Wii U says it failed to download something/ a system update. Is there one out?**
 
-* No, this means Dualhax is working. The Wii U may think it's trying to update, but in reality it's unsure because it can't talk to Nintendo's servers. 
+* No, this means Chncdcksn hax is working. The Wii U may think it's trying to update, but in reality it's unsure because it can't talk to Nintendo's servers. 
 
 > **How do I mod Super Smash Bros. for Wii U?**
 
