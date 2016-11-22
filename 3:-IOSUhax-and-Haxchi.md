@@ -184,7 +184,9 @@ When you see your system menu again, your haxchi title should be ready to go! If
 
 Regionhax is a mod we can perform in order to make our Wii U console region free. If you plan on regularly using the IOSUhax we compiled earlier, then you already will be able to run any game from any region. For people who would rather have the Wii U region free in sysNAND (without IOSUhax) then keep reading!
 
-* **NOTE** For those who have installed regionhax in the past and wish to uninstall it in favor of using IOSUhax, I have included instructions on how to uninstall Regionhax as well.
+* **NOTE:** For those who have installed regionhax in the past and wish to uninstall it in favor of using IOSUhax, I have included instructions on how to uninstall Regionhax as well.
+
+* **NOTE 2:** As of right now, having regionhax installed while also running IOSUhax will not conflict in any way.
 
 ----------------------------------------------------------------------------------------------------------------------
 
