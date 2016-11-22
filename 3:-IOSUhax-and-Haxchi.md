@@ -146,7 +146,9 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 **Step 3)** Now that IOSUhax is on and running, this means wupserver is running in the background. Hop back over to your computer. 
 
-**Step 4)** Download & extract the latest version of [Haxchi_Installer.](https://github.com/vickdu31/Haxchi_Installer/releases) 
+**Step 4)** Download & extract the latest version of vickdu31's [Haxchi_Installer.](https://github.com/vickdu31/Haxchi_Installer/releases) 
+
+* **NOTE:** Thank you [vickdu31](https://github.com/vickdu31) for this awesome tool! 
 
 **Step 5)** Open 'haxchi_installer_v1.1.1.py' (or whatever the current release is named).
 
@@ -190,9 +192,20 @@ Regionhax is a mod we can perform in order to make our Wii U console region free
 
 ----------------------------------------------------------------------------------------------------------------------
 
-### **[Installing Regionhax]** 
+### **Installing Regionhax** 
 
-**Step 1)** 
+**Step 1)** Download and extract vickdu31's [Regionhax Installer](https://drive.google.com/open?id=0BzJAGHWBJ_5sZmthZXRxWFFUOUk)
+
+**Step 2)** Run 'regionhax_installer_v1.0.py'
+
+* **NOTE:** This requires Python 2.7 to be installed.
+
+**Step 3)** Follow the prompts and answer each question as accurately as possible. You will not be asked anything complicated.
+
+**Step 4)** It will ask you for your Wii U's IP address. Enter this information in and proceed.
+
+* **NOTE:** If you don't have that information, then you need to review [this section.]()
+
 
 &nbsp;
 
