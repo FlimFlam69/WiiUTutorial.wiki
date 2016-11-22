@@ -153,7 +153,7 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 **Step 5)** Open 'haxchi_installer_v1.1.1.py' (or whatever the current release is named).
 
-* **NOTE:** The requires that python 2.7, along with the correct pycrypto, to be installed. I will have a guide for Python 3.5 users up soon.
+* **NOTE:** The requires that python 2.7, along with the correct pycrypto, to be installed.
 
 **Step 6)** Follow the on screen prompts. 
 
