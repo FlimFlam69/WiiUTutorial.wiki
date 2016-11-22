@@ -80,7 +80,7 @@ And with that, you have successfully compiled your own IOSUhax. Let's move on an
 
 **Step 6)** Run 'CFW Booter' from the Homebrew Launcher.
 
-If all goes well, you should be seeing a screen that says 'IOSUHAX' - but ultimately you will be brought back to the system menu. Congratulations, you are now running dimok's branch of IOSUhax! Now that we know the 'fw.img' works, we know that something called 'wupserver' is running in the background on your Wii U. This allows us to modify stuff on the Wii U over a network, so you can imagine this is dangerous if you don't know what you're doing... but we'll get back to this later.
+If all goes well, you should be seeing a screen that says 'IOSUHAX' - but ultimately you will be brought back to the system menu. Congratulations, you are now running dimok's branch of IOSUhax! Now that we know the 'fw.img' works, we know that something called 'wupserver' is running in the background on your Wii U. This allows us to modify stuff on the Wii U over a network, so we'll get back to this later.
 
 &nbsp;
 
