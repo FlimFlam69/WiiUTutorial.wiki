@@ -1,8 +1,9 @@
-Now let's get our hands a little dirtier! Now that we can get into the Homebrew Launcher, lets install it to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew.
+Now let's get our hands a little dirtier! Now that we can get into the Homebrew Launcher, lets install Haxchi to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew.
 
 * *This is written with the assumption that you are running Windows.*
 * *This is written with the assumption that you have set up your SD card as instructed by the [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) section. I specifically want the Homebrew Launcher in the correct spot on your SD card*
-
+* If you've come looking for information on redNAND, you should read up on it [here.](https://gbatemp.net/threads/how-to-setup-rednand-w-sigpatches.446818/
+)
 ## Compiling IOSUhax
 
 Right off the bat, I want to let everyone know that I am basically retelling [FIX94's guide on building IOSUhax](http://gbatemp.net/threads/building-iosuhax-on-windows.447023/). Not only has he done so much for the scene, he has also done a very good job at explaining how to compile IOSUhax. If you would like to go check out his guide, I've already linked you to the original thread two sentences ago. If you like the format I've been writing this guide in, keep reading!
