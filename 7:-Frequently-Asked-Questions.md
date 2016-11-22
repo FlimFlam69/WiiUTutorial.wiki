@@ -32,7 +32,7 @@
 
 > **Can I play EU backups on US consoles and vice versa?**
 
-* Loadiine has this ability, but some games may not work properly without some modifications. You can play games from any region using the Brazilian Title Install Method **if** you compile and run [Dimok's latest IOSUhax.](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi#compiling-iosuhax)
+* Loadiine has this ability, but some games may not work properly without some modifications. You can play games from any region using the Brazilian Title Install Method **if** you compile and run [Dimok's latest IOSUhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi#compiling-iosuhax) or install [Regionhax.](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi#installing-uninstalling-regionhax-optional)
 
 > **XXXXX game won't work/ run correctly in Loadiine. How do I make it work?**
 
