@@ -7,15 +7,21 @@ Now let's get our hands a little dirtier! Now that we can get into the Homebrew 
 
 Right off the bat, I want to let everyone know that I am basically retelling [FIX94's guide on building IOSUhax](http://gbatemp.net/threads/building-iosuhax-on-windows.447023/). Not only has he done so much for the scene, he has also done a very good job at explaining how to compile IOSUhax. If you would like to go check out his guide, I've already linked you to the original thread two sentences ago. If you like the format I've been writing this guide in, keep reading!
 
-**Step 1)** [Download & Install Python 3.5.](https://www.python.org/ftp/python/3.5.2/python-3.5.2.exe) Before installation, you will see a checkbox next to some text that says '**Add Python 3.5 to PATH**'. Make sure that checkbox is clicked/ checked, and you can proceed with the installation.
+**Step 1)** [Download & Install Python 2.7.](https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi) Before installation, you will see a window with the text, "Customize Python 2". In that window you'll see a scrollable box. Navigate to the very bottom until you see a box that says '**Add python.exe to PATH**'. Make sure that checkbox is clicked/ checked, and you can proceed with the installation.
 
-* **NOTE:** This will work with [Python 2.7](https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi) as well if you already have that installed. You just need to find and enable the '**Add python.exe to PATH**' function if you didn't do that.
+* **NOTE:** This process (in particular) will work with [Python 3.5.](https://www.python.org/ftp/python/3.5.2/python-3.5.2.exe) as well if you already have that installed. You just need to find and enable the '**Add Python 3.5 to PATH**' function if you didn't do that.
 
 **Step 2)** Open a command prompt. 
 * You can do this by using the Windows + R shortcut for 'Run'. A textbox should appear, type 'cmd' and hit enter.
 * You can also hit the 'Start' button in Windows and find 'Run' that way. A textbox should appear, type 'cmd' and hit enter.
 
 **Step 3)** If you installed Python from the provided link from **Step 1**, copy and paste the following into the command prompt using the CTRL+C and CTRL+V commands.
+
+* Python 2.7
+
+> pip install --use-wheel --no-index --find-links=https://bitbucket.org/alexandrul/wheels/downloads/pycrypto-2.6.1-cp27-none-win32.whl pycrypto
+
+* Python 3.5 (just in case)
 
 >pip install --use-wheel --no-index --find-links=https://github.com/sfbahr/PyCrypto-Wheels/raw/master/pycrypto-2.6.1-cp35-none-win32.whl pycrypto
 
