@@ -9,7 +9,7 @@ Right off the bat, I want to let everyone know that I am basically retelling [FI
 
 **Step 1)** [Download & Install Python 3.5.](https://www.python.org/ftp/python/3.5.2/python-3.5.2.exe) Before installation, you will see a checkbox next to some text that says '**Add Python 3.5 to PATH**'. Make sure that checkbox is clicked/ checked, and you can proceed with the installation.
 
-* **NOTE:** This will work with [Python 2.7](https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi) as well if you already have that installed. You just need to find and enable the '**Add Python 2.7 to PATH**' function if you didn't do that.
+* **NOTE:** This will work with [Python 2.7](https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi) as well if you already have that installed. You just need to find and enable the '**Add python.exe to PATH**' function if you didn't do that.
 
 **Step 2)** Open a command prompt. 
 * You can do this by using the Windows + R shortcut for 'Run'. A textbox should appear, type 'cmd' and hit enter.
