@@ -106,7 +106,7 @@ Now that we know the compiled 'fw.img' works, we need to find the IP address of 
 
 &nbsp;
 
-## Using Haxchi
+## Installing Haxchi
 
 Now that we got all that stuff out of the way, let's use Haxchi to install the Homebrew Launcher from the System Menu!
 
