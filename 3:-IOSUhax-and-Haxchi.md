@@ -172,9 +172,9 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 **Step 13)** It'll confirm that it has connected to the Wii U. You can press **'enter'** to proceed.
 
-**Step 14)** t might take a little bit to transfer everything depending on what you chose to do. But the prompt will let you know when it's done. When it is, close the prompt and restart the Wii U.
+**Step 14)** It may take a little bit to transfer everything depending on what you chose to do, but the prompt will let you know when it's done. When it is, close the 'Haxchi_Installer' and restart the Wii U.
 
-When you see your system menu again, your haxchi title should be ready to go! If you changed the icons, you'll notice immediately.
+When you see your system menu again, your haxchi title should be ready to go! If you changed the icon, you'll notice immediately.
 
 &nbsp;
 
