@@ -16,9 +16,7 @@ Right off the bat, I want to let everyone know that I am basically retelling [FI
 * You can do this by using the Windows + R shortcut for 'Run'. A textbox should appear, type 'cmd' and hit enter.
 * You can also hit the 'Start' button in Windows and find 'Run' that way. A textbox should appear, type 'cmd' and hit enter.
 
-**Step 3)** If you installed Python from the provided link from **Step 1**, copy and paste the following into the command prompt using the CTRL+C and CTRL+V commands.
-
-* Python 2.7
+**Step 3)** If you installed Python 2.7 from the provided link from **Step 1**, copy and paste the following into the command prompt using the CTRL+C and CTRL+V commands.
 
 > pip install --use-wheel --no-index --find-links=https://bitbucket.org/alexandrul/wheels/downloads/pycrypto-2.6.1-cp27-none-win32.whl pycrypto
 
