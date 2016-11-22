@@ -309,6 +309,8 @@ When you turn on the Wii U again, you should be greeted with a real good looking
 
 ## Regionhax [Optional]
 
+**UPDATE:** Regionhax is now only good for making your sysNAND region free. Compiling Dimok's latest IOSUhax and using it via 'CFW Booter' will allow you to launch games from any region.
+
 Before we move on to talking about the [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method), you might want to look into making your Wii U region free. [Ne2buntu of GBATemp](http://gbatemp.net/threads/regionhax-how-to-get-regionfree-on-wiiu.448468/) figured out how to do just that, and it's pretty simple! I'm pretty much just retelling how [Ne2buntu](http://gbatemp.net/threads/regionhax-how-to-get-regionfree-on-wiiu.448468/) explained it, but again - if you're into following my format... keep on reading!
 
 ----------------------------------------------------------------------------------------------------------------------
