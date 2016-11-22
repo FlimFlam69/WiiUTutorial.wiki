@@ -146,170 +146,35 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 **Step 3)** Now that IOSUhax is on and running, this means wupserver is running in the background. Hop back over to your computer. 
 
-**Step 4)** Go to the IOSUhax folder, where you compiled 'fw.img' in the first section. Go into the wupserver folder.
+**Step 4)** Download & extract the latest version of [Haxchi_Installer.](https://github.com/vickdu31/Haxchi_Installer/releases) 
 
-**Step 5)** Right-click the 'wupclient.py' file and under the 'Edit with IDLE' option, click 'Edit with IDLE'.
+**Step 5)** Open 'haxchi_installer_v1.1.1.py' (or whatever the current release is named).
 
-**Step 6)** An editable notepad-like window will pop up. On line 29, you will see an IP address. Replace this address with the one you found in the last section. (The one I told you to write down.)
+* **NOTE:** The requires that python 2.7, along with the correct pycrypto, to be installed. I will have a guide for Python 3.5 users up soon.
 
-* **NOTE:** Don't change the port number. If you don't know what I'm talking about, ignore this note.
+**Step 6)** Follow the on screen prompts. 
 
-**Step 7)** When you're done, click on 'File', then 'Save'. You can now exit this window.
+* **NOTE:** It will ask you questions like, "What is your console region", "What NDS game do you want to hack", and "where is your game located". Answer everything as accurately as possible.
 
-**Step 8)** Download one of the files below that corresponds to the game you chose to use from **Step 1**
+**Step 7)** It'll ask you "Which icon do you want to use for... ?". This will actually be changing the look of the chosen haxchi title, so it doesn't look like a DS virtual console game. This question is purely for aesthetic purposes, so choose which ever one you want.
 
-* [Brain Age/ Brain Training](https://github.com/FIX94/haxchi/releases/download/v1.7/brainage.zip)
-* [Kirby: Squeak Squad /Kirby: Mouse Attack](https://github.com/FIX94/haxchi/releases/download/v1.7/kirby.zip)
-* [Legend of Zelda: Phantom Hourglass, The](https://github.com/FIX94/haxchi/releases/download/v1.7/zeldaph.zip)
-* [Mario Kart DS](https://github.com/FIX94/haxchi/releases/download/v1.7/mariokartds.zip)
-* [New Super Mario Bros.](https://github.com/FIX94/haxchi/releases/download/v1.7/newsmb.zip)
-* [Starfox Command](https://github.com/FIX94/haxchi/releases/download/v1.7/sfcommand.zip)
-* [Super Mario 64 DS](https://github.com/FIX94/haxchi/releases/download/v1.7/sm64ds.zip)
-* [WarioWare: Touched](https://github.com/FIX94/haxchi/releases/download/v1.7/wwtouched.zip)
-* [Yoshi's Island DS](https://github.com/FIX94/haxchi/releases/download/v1.7/yoshids.zip)
-* [Yoshi's Touch & Go](https://github.com/FIX94/haxchi/releases/download/v1.7/yoshitouchandgo.zip)
+**Step 8)** It'll ask you if you want to edit the game name. For example, instead of the Haxhi title be identified as 'Mario Kart DS' on the system menu, we can change that to, 'Homebrew Loader' or 'Custom Firmware'. Again, this is optional and you do not have to change this.
 
-**Step 9)** Rename the file you chose to download to 'rom.zip'. *(Don't rename the file in the .zip, you just need to rename the .zip file itself.)*
+**Step 9)** It'll ask you, "Do you want to use the Wii Homebrew Channel Boot Sound?". If you say yes, it will change the boot sound of the chosen Haxchi title. Once again, you do not have to change this if you don't want to.
 
-* brainage.zip ---> rom.zip
-* kirby.zip ---> rom.zip
-* wwtouched.zip ---> rom.zip
-* yoshids.zip ---> rom.zip
-* etc
+**Step 10)** It'll ask you if you have your Wii U IP address. After confirming that you do, type in your Wii U's IP address (the address I told you to write down at the end of the last section).
 
-**Step 10)** Put 'rom.zip' into the 'wupserver' folder.
+**Step 11)** It'll ask, "Would you like to use current config.txt?" The 'config.txt' sets the default app Haxchi will boot into on the SD card, and what it will boot into if a certain button is held. It doesn't say immediately, but the 'config.txt' is set to boot into the Homebrew Launcher by default. If the presented setup looks okay with you, then you can continue. 
 
-**Step 11)** Get back into the 'wupserver' folder. Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
+* **NOTE:** If you want to change the configuration, type '**n**' then '**enter**' to make the actual 'config.txt' open up. Here you can set paths to whatever you want on the SD card. If you want to make something boot into the compiled 'fw.img' (IOSUhax) do not set it to boot the 'CFW booter'. Instead, point the path to the fw.img. When you're done here, hit 'file', then 'save'. Get back to the 'Haxchi_Installer' and press **'enter'** to continue
 
-**Step 12)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
+**Step 12)** It'll present everything you chose to set. If you're okay, you can proceed.
 
-> python -i wupclient.py
+**Step 13)** It'll confirm that it has connected to the Wii U. You can press **'enter'** to proceed.
 
-You should be seeing 3 lines of numbers that look something like this:
+**Step 14)** t might take a little bit to transfer everything depending on what you chose to do. But the prompt will let you know when it's done. When it is, close the prompt and restart the Wii U.
 
-* 0x1XXXXX
-* 0x0
-* 0x0
-
-The Xs being whatever number, this is normal and that means you've successfully connected to your Wii U.
-
-* **NOTE:** People have been reporting that the Wii U might freeze/ hang at this point when the wupclient makes the connection. /u/mbaran has solved this by compiling the 'fw.img' again with [Python 2.7](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi#compiling-iosuhax).
-
-**Step 13)** If your DS virtual console game has been installed to the internal storage, copy/ paste (using the CTRL+C and CTRL+V commands) the following:
-
-> w.up("rom.zip", "/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/content/0010/rom.zip")
-
-* Replace the X's with the **last 8 digits** of the game's title ID.
-
-Otherwise, if you installed the DS virtual console game to the USB HDD, copy/ paste (using the CTRL+C and CTRL+V commands) the following:
-
-> w.up("rom.zip", "/vol/storage_usb01/usr/title/00050000/XXXXXXXX/content/0010/rom.zip")
-
-* Replace the X's with the **last 8 digits** of the game's title ID.
-
-* **NOTE:** Do a simple google search to find your games title ID. Do not share or link to them on /r/WiiUHacks. Failing to comply will result in a ban, no exceptions.
-
-**Step 14)** Hit enter in the command prompt. Give it about 10-20 seconds. Exit the command prompt. 
-
-**Step 15)** Test your chosen DS virtual console game on the Wii U. If it all went well, you should be booting right into the homebrew launcher!
-
-&nbsp;
-
-## Making Your Haxchi Title Look *Good* [Optional]
-
-So now you've gotten Haxchi all set. Just one problem... it still looks like a DS virtual console game. Lets fix it!
- 
-**Step 1)** Install [Notepad++](https://notepad-plus-plus.org/download/v7.2.html) You'll need this later.
-
-**Step 2)** Download these [replacement graphics](https://drive.google.com/open?id=0BzJAGHWBJ_5sTDVRWFJzZ0FTa1E) (When I find out who made these I'll give them credit) and unzip the contents of **either** the 'hbl' folder or the 'cfw' folder into the 'wupserver' folder.
-
-* **NOTE:** I'm talking about the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from [dimok's fork of IOSUhax.](https://github.com/dimok789/iosuhax/archive/master.zip)
-
-**Step 3)** Turn on your Wii U, get to the Homebrew Launcher using your preferred method, and launch CFW Booter. When the system menu pops up, hop onto the computer you're working on.
-
-**Step 4)** Get into the 'wupserver' folder. Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
-
-* **NOTE:** If you haven't edited 'wupclient.py' to include your Wii U's IP address, this won't work. I've outlined this in the previous two sections.
-
-**Step 5)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
-
-> python -i wupclient.py
-
-You should be seeing 3 lines of numbers that look something like this:
-
-* 0x1XXXXX
-* 0x0
-* 0x0
-
-The Xs being whatever number, this is normal and that means you've successfully connected to your Wii U.
-
-**Step 6)** Use the following command to grab the Haxchi title's 'meta.xml':
-
-* If the title is on the system memory: 
-> w.dl("/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
-
-* If the title is on USB: 
-> w.dl("/vol/storage_ucb01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
- 
-Replace the X's with the **last 8 digits** of the game's title ID.
-
-* **NOTE:** Do a simple google search to find your games title ID. Do not share or link to them on /r/WiiUHacks. Failing to comply will result in a ban, no exceptions.
-
-**Step 7)** Get to the 'wupserver' folder. Right-click 'meta.xml' and click 'Edit with Notepad++'
-
-**Step 8)** On Lines **73**, **85**, and **97** - you can edit the titles to whatever you want. So, for example on Line 73, you will see something like this:
-
-> longname_en type="string" length="512">Mario Kart DS</longname_en
-
-And you can actually change it to this:
-
-> longname_en type="string" length="512">Homebrew Launcher</longname_en
-
-And so on with lines **85** and **97**.
-
-* **NOTE:** Don't edit anything else, or this won't work.
-
-**Step 9)** When you're done, click on 'File', then 'Save'. You can now exit this window.
-
-**Step 10)** Get back to the command prompt. (If you've exited the command prompt, or the connection timed out for whatever reason, just repeat **Step 4** and **Step 5**)
-
-**Step 11)** Enter in the following commands **one at a time**:
-
-* If the title is on the system memory: 
-
-> w.up("meta.xml", "/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
-
-> w.up("bootTvTex.tga", "/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/bootTvTex.tga")
-
-> w.up("bootSound.btsnd", "/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/bootSound.btsnd")
-
-> w.up("iconTex.tga", "/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/iconTex.tga")
-
-> w.up("bootDrcTex.tga", "/vol/storage_mlc01/usr/title/00050000/XXXXXXXX/meta/bootDrcTex.tga")
-
-* If the title is on USB: 
-
-> w.up("meta.xml", "/vol/storage_usb01/usr/title/00050000/XXXXXXXX/meta/meta.xml")
-
-> w.up("bootTvTex.tga", "/vol/storage_usb01/usr/title/00050000/XXXXXXXX/meta/bootTvTex.tga")
-
-> w.up("bootSound.btsnd", "/vol/storage_usb01/usr/title/00050000/XXXXXXXX/meta/bootSound.btsnd")
-
-> w.up("iconTex.tga", "/vol/storage_usb01/usr/title/00050000/XXXXXXXX/meta/iconTex.tga")
-
-> w.up("bootDrcTex.tga", "/vol/storage_usb01/usr/title/00050000/XXXXXXXX/meta/bootDrcTex.tga")
-
-Replace the X's with the **last 8 digits** of the game's title ID.
-
-* **NOTE:** This won't work unless you've followed **Step 2**
-
-* **NOTE 2:** Each file, besides 'meta.xml' may take a few minutes to complete. If you see a number that starts with '0x' that keeps rising, that means the file is currently being uploaded. When you finally see a (random) solid number like 567 or 33, that file is done uploading and it's safe to enter in the next command (or exit the command prompt when you're done.)
-
-**Step 12)** Reboot you're Wii U.
-
-When you turn on the Wii U again, you should be greeted with a real good looking Haxchi button! 
-
-* **NOTE:** If an unexpected error occurs at some point during the transfers and the Haxchi title ceases to work, you will have to re-download the chosen DS virtual console game from the eShop and start over with the last section from **Step 8**
+When you see your system menu again, your haxchi title should be ready to go! If you changed the icons, you'll notice immediately.
 
 &nbsp;
 
