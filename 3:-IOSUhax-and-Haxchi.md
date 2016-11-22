@@ -103,7 +103,7 @@ Now that we know the compiled 'fw.img' works, we need to find the IP address of 
 
 ## Installing Haxchi
 
-Now that we got all that stuff out of the way, let's use Haxchi to install the Homebrew Launcher from the System Menu!
+Now that we got all that stuff out of the way, let's use Haxchi to install and launch Homebrew from the System Menu!
 
 * Again, kudos to FIX94 for working on smea's haxchi stuff!
 
@@ -171,7 +171,7 @@ Now that we got all that stuff out of the way, let's use Haxchi to install the H
 
 **Step 14)** It may take a little bit to transfer everything depending on what you chose to do, but the prompt will let you know when it's done. When it is, close the 'Haxchi_Installer' and restart the Wii U.
 
-When you see your system menu again, your haxchi title should be ready to go! If you changed the icon, you'll notice immediately.
+When you see your system menu again, your haxchi title should be ready to go! If you changed the icon, you'll notice it immediately.
 
 &nbsp;
 
