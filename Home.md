@@ -27,7 +27,7 @@ This is where the fun begins! In this section, we'll be setting up the SD card s
 
 ### 3) [IOSUhax and Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi)
 
-Now let's get our hands a little dirtier! Now that we can get into the Homebrew Launcher, lets install it to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew. Also, while were playing with IOSUhax stuff - let's look into making your Wii U region free before we move on. 
+Now let's get our hands a little dirtier! Now that we can get into the Homebrew Launcher, lets install Haxchi to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew.
 
 **Note:** If you've come looking for information on redNAND, you should read up on it [here.](https://gbatemp.net/threads/how-to-setup-rednand-w-sigpatches.446818/)
 
@@ -36,8 +36,8 @@ This part of the guide contains the following sections:
    * Compiling IOSUhax
    * Running IOSUhax
    * Finding your Wii U's IP address
-   * Using Haxchi
-   * Making Your Haxchi Title Look Good **[Optional]**
+   * Installing Haxchi
+   * Installing/ Uninstalling Regionhax
 
 ### 4) [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)
 
