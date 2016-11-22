@@ -178,73 +178,21 @@ When you see your system menu again, your haxchi title should be ready to go! If
 
 &nbsp;
 
-## Regionhax [Optional]
+## Installing/ Uninstalling Regionhax [Optional]
 
-**UPDATE:** Regionhax is now only good for making your sysNAND region free. Compiling Dimok's latest IOSUhax and using it via 'CFW Booter' will allow you to launch games from any region.
-
-Before we move on to talking about the [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method), you might want to look into making your Wii U region free. [Ne2buntu of GBATemp](http://gbatemp.net/threads/regionhax-how-to-get-regionfree-on-wiiu.448468/) figured out how to do just that, and it's pretty simple! I'm pretty much just retelling how [Ne2buntu](http://gbatemp.net/threads/regionhax-how-to-get-regionfree-on-wiiu.448468/) explained it, but again - if you're into following my format... keep on reading!
+Regionhax is a mod we can perform in order to make our Wii U console region free. If you plan on regularly using the IOSUhax we compiled earlier, then you already will be able to run any game from any region. For people who would rather have the Wii U region free in sysNAND (without IOSUhax) then keep reading!
 
 ----------------------------------------------------------------------------------------------------------------------
 
-**BRICK WARNING:** Although simple, this is somewhat of a dangerous procedure. We will be editing a very important file, and if you edit anything other than what I tell you to modify, **you could absolutely brick your Wii U**. Proceed with caution. You have been warned
+**BRICK WARNING:** Although simple, this is somewhat of a dangerous procedure. We will be editing a very important file, and if you answer the questions in the installer/ uninstaller incorrectly, you can absolutely end up bricking your Wii U.
 
-**I am not responsible for any bricks you may cause.**
+**I am not responsible for any bricks that you may cause.**
 
 ----------------------------------------------------------------------------------------------------------------------
 
-**Step 1)** Install [Notepad++](https://notepad-plus-plus.org/download/v7.2.html) if you haven't already. You'll need this later.
+### **[Installing Regionhax]** 
 
-**Step 2)** Turn on your Wii U, get to the Homebrew Launcher using your preferred method, and launch CFW Booter. When the system menu pops up, hop onto the computer you're working on.
-
-**Step 3)** Get into the 'wupserver' folder. Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select 'Open command window here'. A command prompt will pop up.
-
-* **NOTE:** I'm talking about the same 'wupserver' folder we've been using for the last few sections. If you don't have it for whatever reason, you can download it from [dimok's fork of IOSUhax](https://github.com/dimok789/iosuhax/archive/master.zip)
-
-* **NOTE 2:** If you haven't edited 'wupclient.py' to include your Wii U's IP address, this won't work. I've covered this in the previous sections.
-
-**Step 4)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
-
-> python -i wupclient.py
-
-You should be seeing 3 lines of numbers that look something like this:
-
-* 0x1XXXXX
-* 0x0
-* 0x0
-
-The Xs being whatever number, this is normal and that means you've successfully connected to your Wii U.
-
-**Step 5)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
-
-> w.dl("/vol/system_slc/config/sys_prod.xml")
-
-This will download 'sys_prod.xml' to your 'wupserver' folder.
-
-**Step 6)** Right-click 'sys_prod.xml' and select 'Edit with Notepad++'.
-
-**Step 7)** On *line 6* you should see this:
-
-> game_region type="unsignedInt" length="4" access="700">X</game_region
-
-The X represents your region code. Whatever number is there, all you have to do is replace that number with **119**. So now it should look like this:
-
-> game_region type="unsignedInt" length="4" access="700">119</game_region
-
-* **NOTE:** Before proceeding, you need to **TRIPLE CHECK** that you actually changed the number to **119**. If this value is wrong, it could lead to a brick. 
-
-* **NOTE 2:** Did you triple check it? Good. Check it one more time. The number should be **119**.
-
-**Step 8)** When you're done, click on 'File', then 'Save'. You can now exit this window.
-
-**Step 9)** Get back to the command prompt. (If you've exited the command prompt, or the connection timed out for whatever reason, just repeat **Step 3** and **Step 4**)
-
-**Step 10)** Type (or copy/ paste using the CTRL+C and CTRL+V commands) this into the command prompt:
-
-> w.up("sys_prod.xml", "/vol/system_slc/config/sys_prod.xml")
-
-**Step 11)** Wait for it to finish uploading, then reset your Wii U.
-
-If your Wii U boots up to the system menu, congratulations! You've managed to make the Wii U region free, and you didn't brick it. Nice!! 
+**Step 1)** 
 
 &nbsp;
 
