@@ -80,7 +80,7 @@ I'm assuming you've already followed the '*Kernel Exploit Prep Work: Setting up 
 
 **Step 7)** Get into the homebrew launcher with your preferred method.
 
-* **NOTE:** If you are trying to install an out of region, eShop, Virtual Console, or DLC title, you need to be running the IOSUhax we compiled in [the last section.](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi) It will not run otherwise.
+* **NOTE:** If you are trying to install an eShop, Virtual Console, or DLC title, you need to be running the IOSUhax we compiled in [the last section.](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi) It will not run otherwise.
 
 **Step 8)** Launch 'WUP Installer Mod'
 
@@ -112,7 +112,7 @@ If everything went well, you'll see your new game installed on the menu ready to
 * Yes I do. I'll be adding that in once I find WUD files to play with.
 
 
-> I installed an eShop, Virtual Console, out of region, or a DLC title and it's not working. Help!
+> I installed an eShop, Virtual Console, or a DLC title and it's not working. Help!
 
 * You need to compile and run IOSUhax before installing or even running the game from the system menu.
 
