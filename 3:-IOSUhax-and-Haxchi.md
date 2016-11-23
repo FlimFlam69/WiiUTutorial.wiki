@@ -28,7 +28,7 @@ This will install pycrypto automatically to your computer. You can close the com
 
 * C:\devkitPro\msys\bin
 
-**Step 6)** [Download dimok's fork of IOSUhax.](https://github.com/dimok789/iosuhax/archive/master.zip) Extract the contents of this zip into an empty directory, but make sure the directory's name does not contain any empty spaces. For example:
+**Step 6)** [Download dimok's fork of IOSUhax.](https://github.com/dimok789/iosuhax) (Click on 'Clone or Download' and then click 'Download ZIP') Extract the contents of this zip into an empty directory, but make sure the directory's name does not contain any empty spaces. For example:
 
 * 'C:\my folder\iosuhax' is **INCORRECT**
 * 'C:\my_folder\iosuhax' is **CORRECT**
