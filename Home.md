@@ -14,6 +14,7 @@ Before we get started exploiting the Wii U, we should set the console up to bloc
   
 * Chncdcksn hax
 * Router URL Blocking
+* Blocking Updates with a Proxy Server
 * Disable Automatic Software Downloads
 
 ### 2) [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit)
