@@ -109,7 +109,7 @@ Now that we got all that stuff out of the way, let's use Haxchi to install and l
 
 **Step 1)** From the eShop, you will need to *legitamately* own and install one of the following DS virtual console games:
 
-| Tables        |
+| Compatible Haxchi Games        |
 | ------------- |
 | Big Brain Training      
 | Brain Age/ Brain Training|
@@ -119,41 +119,15 @@ Now that we got all that stuff out of the way, let's use Haxchi to install and l
 | Kirby: Squeak Squad /Kirby: Mouse Attack|
 | Legend of Zelda: Phantom Hourglass, The |
 | Legend of Zelda: Spirit Tracks, The |
-
-
-> Big Brain Training
-
-> Brain Age/ Brain Training
-
-> DK: Jungle Climber
-
-> Kirby: Canvas Curse
-
-> Kirby: Mass Attack
-
-> Kirby: Squeak Squad /Kirby: Mouse Attack
-
-> Legend of Zelda: Phantom Hourglass, The
-
-> Legend of Zelda: Spirit Tracks, The
-
-> Mario & Luigi: Partners in Time
-
-> Mario Kart DS
-
-> New Super Mario Bros.
-
-> Starfox Command
-
-> Super Mario 64 DS
-
-> Wario: Master of Disguise
-
-> WarioWare: Touched
-
-> Yoshi's Island DS
-
-> Yoshi's Touch & Go
+| Mario & Luigi: Partners in Time |
+| Mario Kart DS |
+| New Super Mario Bros. |
+| Starfox Command |
+|  Super Mario 64 DS |
+|  Wario: Master of Disguise |
+|  WarioWare: Touched |
+|  Yoshi's Island DS |
+|  Yoshi's Touch & Go |
 
 * **NOTE:** Currently, Brain Age is the cheapest ($6.99) on the eShop. If you already own one of these games, you can proceed. We will be replacing files in the VC game you choose to use, so they will be rendered unplayable. If you wish to play the game again you can delete it and then redownload it from the eShop - though that will completely dismantle the work we accomplish in this section. 
 
