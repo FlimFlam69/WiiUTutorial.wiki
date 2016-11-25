@@ -145,9 +145,7 @@ Now that we got all that stuff out of the way, let's use Haxchi to install and l
 
 * **NOTE:** Thank you [vickdu31](https://github.com/vickdu31) for this awesome tool! 
 
-**Step 5)** Open 'haxchi_installer_v1.1.1.py' (or whatever the current release is named).
-
-* **NOTE:** The requires that python 2.7, along with the correct pycrypto, to be installed.
+**Step 5)** Open 'haxchi_installer_v1.2.py' (or whatever the current release is named).
 
 **Step 6)** Follow the on screen prompts. 
 
