@@ -109,11 +109,23 @@ Now that we got all that stuff out of the way, let's use Haxchi to install and l
 
 **Step 1)** From the eShop, you will need to *legitamately* own and install one of the following DS virtual console games:
 
+> Big Brain Training
+
 > Brain Age/ Brain Training
+
+> DK: Jungle Climber
+
+> Kirby: Canvas Curse
+
+> Kirby: Mass Attack
 
 > Kirby: Squeak Squad /Kirby: Mouse Attack
 
 > Legend of Zelda: Phantom Hourglass, The
+
+> Legend of Zelda: Spirit Tracks, The
+
+> Mario & Luigi: Partners in Time
 
 > Mario Kart DS
 
@@ -122,6 +134,8 @@ Now that we got all that stuff out of the way, let's use Haxchi to install and l
 > Starfox Command
 
 > Super Mario 64 DS
+
+> Wario: Master of Disguise
 
 > WarioWare: Touched
 
