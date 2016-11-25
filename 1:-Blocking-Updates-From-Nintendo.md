@@ -30,6 +30,11 @@ If your router has the option to block certain URLs from passing through, that's
 
 &nbsp;
 
+## **Blocking Updates with a Proxy Server**
+
+Follow this [guide by Tgames of GBATemp](https://gbatemp.net/threads/tutorial-blocking-online-updates-and-play-online-with-ccproxy-easy.369720/) about blocking auto-updates via a proxy server. This will work, however it requires that a computer always be on.
+
+&nbsp;
 
 ## **Disable Automatic Software Downloads**
 
