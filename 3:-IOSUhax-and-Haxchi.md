@@ -110,13 +110,16 @@ Now that we got all that stuff out of the way, let's use Haxchi to install and l
 **Step 1)** From the eShop, you will need to *legitamately* own and install one of the following DS virtual console games:
 
 | Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| Big Brain Training      | Legend of Zelda: Phantom Hourglass, The | $1600 |
-| Brain Age/ Brain Training      | Legend of Zelda: Spirit Tracks, The      |   $12 |
-| DK: Jungle Climber | are neat      |    $1 |
-| Kirby: Canvas Curse     | right-aligned | $1600 |
-| Kirby: Mass Attack      | centered      |   $12 |
-| Kirby: Squeak Squad /Kirby: Mouse Attack | are neat      |    $1 |
+| ------------- |
+| Big Brain Training      
+| Brain Age/ Brain Training|
+| DK: Jungle Climber |
+| Kirby: Canvas Curse     |
+| Kirby: Mass Attack|
+| Kirby: Squeak Squad /Kirby: Mouse Attack|
+| Legend of Zelda: Phantom Hourglass, The |
+| Legend of Zelda: Spirit Tracks, The |
+
 
 > Big Brain Training
 
