@@ -109,6 +109,12 @@ Now that we got all that stuff out of the way, let's use Haxchi to install and l
 
 **Step 1)** From the eShop, you will need to *legitamately* own and install one of the following DS virtual console games:
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| Big Brain Training      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 > Big Brain Training
 
 > Brain Age/ Brain Training
