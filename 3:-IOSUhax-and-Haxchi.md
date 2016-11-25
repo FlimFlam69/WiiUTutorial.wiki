@@ -111,9 +111,12 @@ Now that we got all that stuff out of the way, let's use Haxchi to install and l
 
 | Tables        | Are           | Cool  |
 | ------------- |:-------------:| -----:|
-| Big Brain Training      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Big Brain Training      | Legend of Zelda: Phantom Hourglass, The | $1600 |
+| Brain Age/ Brain Training      | Legend of Zelda: Spirit Tracks, The      |   $12 |
+| DK: Jungle Climber | are neat      |    $1 |
+| Kirby: Canvas Curse     | right-aligned | $1600 |
+| Kirby: Mass Attack      | centered      |   $12 |
+| Kirby: Squeak Squad /Kirby: Mouse Attack | are neat      |    $1 |
 
 > Big Brain Training
 
