@@ -171,6 +171,8 @@ Now that we got all that stuff out of the way, let's use Haxchi to install and l
 
 When you see your system menu again, your haxchi title should be ready to go! If you changed the icon, you'll notice it immediately.
 
+* **NOTE:** If something went wrong and you want to start from the beginning, just delete the chosen DS virtual console game and redownload it from the eShop. This will restore the game to it's original state before anything was modified.
+
 &nbsp;
 
 ## Installing/ Uninstalling Regionhax [Optional]
