@@ -11,10 +11,9 @@ If you have any other questions, check the [F.A.Q.](https://github.com/FlimFlam6
 ### 1) [Blocking Updates From Nintendo](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo)
   
 Before we get started exploiting the Wii U, we should set the console up to block updates from Nintendo. If your Wii U goes above the latest firmware (5.5.1), you may lose your ability to get to the homebrew launcher and all the other fun stuff. This part of the guide contains the following sections:
-  
-* Chncdcksn hax
+
+* Blocking Updates with a Proxy Server  
 * Router URL Blocking
-* Blocking Updates with a Proxy Server
 * Disable Automatic Software Downloads
 
 ### 2) [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit)
