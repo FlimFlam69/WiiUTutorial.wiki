@@ -25,7 +25,7 @@ This is where the fun begins! In this section, we'll be setting up the SD card s
 * **Running the Kernel Exploit:** *The Self-Hosting Way* 
 * **Running the Kernel Exploit:** *Self-Hosting and Taking Your Wii U Offline* 
 
-### 3) [IOSUhax and Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi)
+### 3) [Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi)
 
 Now let's get our hands a little dirtier! Now that we can get into the Homebrew Launcher, lets install Haxchi to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew.
 
@@ -33,10 +33,10 @@ Now let's get our hands a little dirtier! Now that we can get into the Homebrew 
 
 This part of the guide contains the following sections:
    
+   * Installing Haxchi
    * Compiling IOSUhax
    * Running IOSUhax
    * Finding your Wii U's IP address
-   * Installing Haxchi
    * Installing/ Uninstalling Regionhax
 
 ### 4) [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)
