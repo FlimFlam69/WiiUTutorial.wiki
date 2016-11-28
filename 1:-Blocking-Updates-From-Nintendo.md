@@ -1,3 +1,9 @@
+## **Blocking Updates with a Proxy Server**
+
+Follow this [guide by Tgames of GBATemp](https://gbatemp.net/threads/tutorial-blocking-online-updates-and-play-online-with-ccproxy-easy.369720/) about blocking auto-updates via a proxy server. This will work, however it requires that a computer always be on.
+
+&nbsp;
+
 ## **Router URL Blocking**
 
 If your router has the option to block certain URLs from passing through, that's a way better way of keeping your Wii U safe and connected. After setting this up, I *don't think* you will be able to access the eShop, but you should be able to play games online just fine. (*If you still want eShop access, check out the ['And Other Various Things...'](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-And-Other-Various-Things...) section.*) Here are the URLs to block if you can:
@@ -15,17 +21,9 @@ If your router has the option to block certain URLs from passing through, that's
 
 &nbsp;
 
-## **Blocking Updates with a Proxy Server**
-
-Follow this [guide by Tgames of GBATemp](https://gbatemp.net/threads/tutorial-blocking-online-updates-and-play-online-with-ccproxy-easy.369720/) about blocking auto-updates via a proxy server. This will work, however it requires that a computer always be on.
-
-&nbsp;
-
 ## **Disable Automatic Software Downloads**
 
 As an added precaution, you can also do as the header says: disable automatic software downloads. If you go into internet settings, the option to enable/ disable is below the 'View Mac Address' button. (Thanks /u/KingGhidorah01)
-
-* **Note:** Do NOT use this as a substitute for chncdcksn hax, or Router URL Blocking. This is only something you should do IN ADDITION to chncdcksn hax, or Router URL Blocking. 
 
 &nbsp;
 
