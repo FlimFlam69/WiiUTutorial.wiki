@@ -6,7 +6,7 @@ Now that we can get into the Homebrew Launcher, lets install Haxchi to the Syste
 
 ## Installing Haxchi
 
-Let's use Haxchi to install and launch Homebrew from the System Menu!
+Let's install Haxchi to launch Homebrew from the System Menu!
 
 **Step 1)** From the eShop, you will need to *legitamately* own and install one of the following DS virtual console games:
 
