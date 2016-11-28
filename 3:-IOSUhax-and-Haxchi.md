@@ -35,8 +35,7 @@ This will install pycrypto automatically to your computer. You can close the com
 
 **Step 7)** In the directory you just unzipped IOSUhax to, go into the 'bin' folder. Right-click the 'getfwimg.py' file and under the new 'Edit with IDLE' option, click 'Edit with IDLE'.
 
-**Step 8)** Towards the top of the editable notepad-like window that pops up, you will see this:
-
+**Step 8)** Towards the top of the editable notepad-like window that pops up, you will see (on lines 5 and 6 from the top) this:
 >wiiu_common_key = "you have to insert this yourself"
 
 >starbuck_ancast_key = "you have to insert this yourself"
