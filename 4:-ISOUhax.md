@@ -48,7 +48,7 @@ In the last section, we installed Haxchi and it was configured by default to loa
 
 &nbsp;
 
-## Running IOSUhax Homebrew Launcher
+## Running IOSUhax from Homebrew Launcher
 
 If you prefer to keep Haxchi as a way to boot the Homebrew Launcher, than you can still but CFW or redNAND from that.
 
