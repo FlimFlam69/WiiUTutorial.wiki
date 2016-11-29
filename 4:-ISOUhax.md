@@ -26,7 +26,7 @@ Above, I've linked you to pre-compiled images for both CFW and redNAND. Choose w
 
 In the last section, we installed Haxchi and it was configured by default to load the Homebrew Launcher. We're going to change that to load into either CFW or redNAND (whatever you chose).
 
-* I'm writing this assuming that you have already installed Haxchi and still have the tools that were used.
+* *I'm writing this assuming that you have already installed Haxchi and still have the tools that were used.*
 
 **Step 1)** Put the fw.img you just downloaded into the root of your SD card.
 
