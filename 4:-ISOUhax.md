@@ -1,5 +1,3 @@
-* *This is written with the assumption that you are running Windows.*
-
 ## Choosing CFW or redNAND
 
 So now that we have installed Haxchi, it's now much easier to boot whatever homebrew we want. For some people, just having the homebrew launcher accessible through the system menu is enough, but you're here because you want to go a bit deeper down this rabbit hole. Instead of the homebrew channel, let's boot IOSUhax!
@@ -76,6 +74,8 @@ And it'll boot you right into CFW or redNAND!
  
 
 ## Compiling IOSUhax
+
+* *This is written with the assumption that you are running Windows.*
 
 Right off the bat, I want to let everyone know that I am basically retelling [FIX94's guide on building IOSUhax](http://gbatemp.net/threads/building-iosuhax-on-windows.447023/). Not only has he done so much for the scene, he has also done a very good job at explaining how to compile IOSUhax. If you would like to go check out his guide, I've already linked you to the original thread two sentences ago. If you like the format I've been writing this guide in, keep reading!
 
