@@ -32,7 +32,7 @@ Now let's get our hands a little dirtier! Now that we can get into the Homebrew 
    
    * Installing Haxchi
 
-### 4) [Installing IOSUhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-ISOUhax)
+### 4) [Installing IOSUhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)
 
 We have homebrew launching from our unmodified system menu, let's take it a step further and run Custom Firmware (CFW)! This will let us play games from outside of our region, and signature patches (WIP). This part of the guide contains the following sections:
    
