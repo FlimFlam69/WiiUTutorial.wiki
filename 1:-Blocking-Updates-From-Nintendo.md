@@ -1,3 +1,12 @@
+## **Blocking Updates with DNS Servers**
+
+The listed DNS servers will block various Nintendo URLs that the Wii U communicates with. In other words, these servers are built to prevent updates to your Wii U. Pick **Two** of the following DNS servers and set them to the 'Primary' and 'Secondary' DNS servers in 'System Settings'
+
+* 107.211.140.065 (*Tubehax*)
+* 52.40.86.243 (*DNS-U*)
+* 168.235.092.108 (*ns3.titledb.com*)
+* 081.004.127.020 (*ns2.titledb.com*)
+
 ## **Blocking Updates with a Proxy Server**
 
 Follow this [guide by Tgames of GBATemp](https://gbatemp.net/threads/tutorial-blocking-online-updates-and-play-online-with-ccproxy-easy.369720/) about blocking auto-updates via a proxy server. This will work, however it requires that a computer always be on.
