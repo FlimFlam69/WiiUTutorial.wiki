@@ -26,6 +26,8 @@ Above, I've linked you to pre-compiled images for both CFW and redNAND. Choose w
 
 In the last section, we installed Haxchi and it was configured by default to load the Homebrew Launcher. We're going to change that to load into either CFW or redNAND (whatever you chose).
 
+* I'm writing this assuming that you have already installed Haxchi and still have the tools that were used.
+
 **Step 1)** Put the fw.img you just downloaded into the root of your SD card.
 
 * SD:\fw.img
@@ -36,7 +38,17 @@ In the last section, we installed Haxchi and it was configured by default to loa
 
 * **NOTE:** (redNAND users only) Backup all of the contents of your SD card now.
 
+**Step 4)** Put the SD card into the SD Card slot in your Wii U.
 
+**Step 5)** Run Haxchi to get into the Homebrew Launcher.
+
+**Step 6)** Run the Haxchi Installer
+
+**Step 7)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
+
+* **For CFW users:** If successful, you won't be booting into the homebrew launcher anymore. You should see a White screen that says 'Wii U' as if it's loading something. On the tablet, you'll briefly see an image flash that says 'IOSUhax'. It will proceed to launch the system menu. Congratulations, you've launched CFW!
+
+ 
 
 ## Compiling IOSUhax
 
