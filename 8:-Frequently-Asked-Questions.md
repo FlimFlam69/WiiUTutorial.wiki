@@ -52,7 +52,11 @@
 
 > **My Wii U says it failed to download something/ a system update. Is there one out?**
 
-* No, this means Chncdcksn hax is working. The Wii U may think it's trying to update, but in reality it's unsure because it can't talk to Nintendo's servers. 
+* No, this means Dualhax is working. The Wii U may think it's trying to update, but in reality it's unsure because it can't talk to Nintendo's servers. 
+
+> **How many people have reported a brick?**
+
+* [See for yourself!](http://www.wiiubru.com/rip/) **Spoiler Alert:** Not many.
 
 > **How do I mod Super Smash Bros. for Wii U?**
 
