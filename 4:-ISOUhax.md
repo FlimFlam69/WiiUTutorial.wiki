@@ -20,6 +20,24 @@ redNAND is short for 'Redirected NAND'. Simply put, it's your system menu runnin
 
 Above, I've linked you to pre-compiled images for both CFW and redNAND. Choose which one you'd like to go with and keep reading! (If you would like to compile an image yourself, I've included instructions on how to do that below.)
 
+&nbsp;
+
+## Modifying Haxchi
+
+In the last section, we installed Haxchi and it was configured by default to load the Homebrew Launcher. We're going to change that to load into either CFW or redNAND (whatever you chose).
+
+**Step 1)** Put the fw.img you just downloaded into the root of your SD card.
+
+* SD:\fw.img
+
+**Step 2)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sRlhjMG41QVhqTEE)
+
+**Step 3)** Replace the 'config.txt' located in the 'haxchi' folder on the root of the SD card with the one you just downloaded.
+
+* **NOTE:** (redNAND users only) Backup all of the contents of your SD card now.
+
+
+
 ## Compiling IOSUhax
 
 Right off the bat, I want to let everyone know that I am basically retelling [FIX94's guide on building IOSUhax](http://gbatemp.net/threads/building-iosuhax-on-windows.447023/). Not only has he done so much for the scene, he has also done a very good job at explaining how to compile IOSUhax. If you would like to go check out his guide, I've already linked you to the original thread two sentences ago. If you like the format I've been writing this guide in, keep reading!
