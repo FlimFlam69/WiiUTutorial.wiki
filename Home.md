@@ -32,7 +32,7 @@ Now let's get our hands a little dirtier! Now that we can get into the Homebrew 
    
    * Installing Haxchi
 
-### 4) [Installing IOSUhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-ISOUhax)
+### 4) [Installing IOSUhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-ISOUhax)
 
 We have homebrew launching from our unmodified system menu, let's take it a step further and run Custom Firmware (CFW)! This will let us play games from outside of our region, and signature patches (WIP). This part of the guide contains the following sections:
    
@@ -41,7 +41,7 @@ We have homebrew launching from our unmodified system menu, let's take it a step
    * Running IOSUhax from Homebrew Launcher
    * Compiling IOSUhax (optional)
 
-### 5) [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)
+### 5) [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Brazillian-Title-Install-Method)
 
 This is an alternative to loadiine. In a nutshell, we will be installing any game of your choosing to the Wii U itself. This means that if you have an external USB HDD formatted to the Wii U's file format, then you will be able to install whatever game to that USB drive and run it. Going online with these titles **will** work.
 
@@ -54,7 +54,7 @@ This part of the guide contains the following sections:
    * **Phase 3:** Setting up the SD card and Installing our Game
    * Additional Notes
    
-### 6) [And Other Various Things...](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-And-Other-Various-Things...)
+### 6) [And Other Various Things...](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-And-Other-Various-Things...)
 
 In this section, we'll be exploring miscellaneous procedures that will either solve some problems, or enhance the overall user experience. This part of the guide contains the following sections:
    
@@ -72,4 +72,4 @@ In this section, we'll be exploring miscellaneous procedures that will either so
 
 vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very moddable, and the methods we use today haven't changed very much. (There is currently a new way to mod the vWii via IOSU hacks outside of vWii functionality, and if you want to try that then [here's FIX94's guide.](http://gbatemp.net/threads/wuphax-v1-1-hacking-vwii-from-wiiu-mode.446786/)) This guide was written by [Truth] of GBATemp, and I used this guide to hack my own vWii.
 
-### 8) [Frequently Asked Questions](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-Frequently-Asked-Questions)
+### 8) [Frequently Asked Questions](https://github.com/FlimFlam69/WiiUTutorial/wiki/8:-Frequently-Asked-Questions)
