@@ -4,7 +4,7 @@
 
 > **Now that Nintendo is ending production of the Wii U, does that mean no more updates?**
 
-* On one hand, what would be the point of Nintendo releasing updates for a console that they wont support anymore? On the other hand, Nintendo did issue and update for the Nintendo DSi 2 years after it ended production... so, my answer is that we don't know. You should always have [Chncdcksn hax](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo#chncdcksn-hax) on.
+* On one hand, what would be the point of Nintendo releasing updates for a console that they wont support anymore? On the other hand, Nintendo did issue and update for the Nintendo DSi 2 years after it ended production... so, my answer is that we don't know. You should always have [Dualhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo#dualhax) on.
 
 > **What is Homebrew Launcher?**
 
