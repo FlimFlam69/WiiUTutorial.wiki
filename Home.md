@@ -41,7 +41,7 @@ We have homebrew launching from our unmodified system menu, let's take it a step
    * Running IOSUhax from Homebrew Launcher
    * Compiling IOSUhax (optional)
 
-### 5) [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Brazillian-Title-Install-Method)
+### 5) [Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Brazilian-Title-Install-Method)
 
 This is an alternative to loadiine. In a nutshell, we will be installing any game of your choosing to the Wii U itself. This means that if you have an external USB HDD formatted to the Wii U's file format, then you will be able to install whatever game to that USB drive and run it. Going online with these titles **will** work.
 
