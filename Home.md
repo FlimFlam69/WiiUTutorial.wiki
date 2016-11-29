@@ -27,7 +27,7 @@ This is where the fun begins! In this section, we'll be setting up the SD card s
 * **Running the Kernel Exploit:** *The Self-Hosting Way* 
 * **Running the Kernel Exploit:** *Self-Hosting and Taking Your Wii U Offline* 
 
-### 3) [Installing Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi)
+### 3) [Installing Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-Haxchi)
 
 **~UNDER CONSTRUCTION~**
 
