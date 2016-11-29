@@ -1,6 +1,6 @@
 * *This is written with the assumption that you are running Windows.*
 
-## Choosing Custom Firmware or redNAND
+## Choosing CFW or redNAND
 
 ~**Under Construction**~~
 
