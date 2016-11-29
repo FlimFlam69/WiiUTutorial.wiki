@@ -48,8 +48,33 @@ In the last section, we installed Haxchi and it was configured by default to loa
 
 * **For CFW users:** If successful, you won't be booting into the homebrew launcher anymore. You should see a White screen that says 'Wii U' as if it's loading something. On the tablet, you'll briefly see an image flash that says 'IOSUhax'. It will proceed to launch the system menu. Congratulations, you've launched CFW!
 
-* **For redNAND users:** If successful, you'll eventually come to a black screen. It will ask you to confirm if you would like to format your SD card and dump your NAND (which is why I had you backup your SD card earlier). Tap the '**power**' button on your Wii U (*not the tablet*). It will begin to format and dump the NAND. Have patience, as this can take a while depending on what is installed onto the internal memory. When it's done, it'll bring you to the system menu. But this time, it's running off of your SD card! Copy the contents back to your SD card from your computer and you're good to go!
+* **For redNAND users:** If successful, you'll eventually come to a black screen. It will ask you to confirm if you would like to format your SD card and dump your NAND (which is why I had you backup your SD card earlier). Tap the '**power**' button on your Wii U (*not the tablet*). It will begin to format and dump the NAND. Have patience, as this can take a while depending on what is installed onto the internal memory (this is a one time procedure). When it's done, it'll bring you to the system menu. But this time, it's running off of your SD card! Copy the contents back to your SD card from your computer and you're good to go!
 
+&nbsp;
+
+## Running IOSUhax Homebrew Launcher
+
+If you prefer to keep Haxchi as a way to boot the Homebrew Launcher, than you can still but CFW or redNAND from that.
+
+**Step 1)** Make sure your 'fw.img' is on the root of your SD card.
+
+**Step 2)** Download the latest [CFW Booter.](http://wiiubru.com/appstore/zips/cfwbooter.zip)
+
+**Step 3)** Set things up in the SD card like this:
+
+* SD:/wiiu/apps/cfwbooter/cfwboot.elf
+* SD:/wiiu/apps/cfwbooter/icon.png
+* SD:/wiiu/apps/cfwbooter/meta.xml
+
+**Step 4)** Put the SD card into the SD Card slot in your Wii U.
+
+**Step 5)** Get into the homebrew launcher with your [preferred method.](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) (Haxchi is a valid way to do this)
+
+**Step 6)** Run 'CFW Booter' from the Homebrew Launcher.
+
+And it'll boot you right into CFW or redNAND!
+
+&nbsp;
  
 
 ## Compiling IOSUhax
@@ -104,27 +129,7 @@ And with that, you have successfully compiled your own IOSUhax. Let's move on an
 
 &nbsp;
 
-## Running IOSUhax
 
-**Step 1)** In the last section, we compiled a file called 'fw.img'. Put this file onto the root of your SD card.
-
-**Step 2)** Download the latest [CFW Booter.](http://wiiubru.com/appstore/zips/cfwbooter.zip)
-
-**Step 3)** Set things up in the SD card like this:
-
-* SD:/wiiu/apps/cfwbooter/cfwboot.elf
-* SD:/wiiu/apps/cfwbooter/icon.png
-* SD:/wiiu/apps/cfwbooter/meta.xml
-
-**Step 4)** Put the SD card into the SD Card slot in your Wii U.
-
-**Step 5)** Get into the homebrew launcher with your [preferred method.](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit)
-
-**Step 6)** Run 'CFW Booter' from the Homebrew Launcher.
-
-If all goes well, you should be seeing a screen that says 'IOSUHAX' - but ultimately you will be brought back to the system menu. Congratulations, you are now running dimok's branch of IOSUhax! Now that we know the 'fw.img' works, we know that something called 'wupserver' is running in the background on your Wii U. This allows us to modify stuff on the Wii U over a network, so we'll get back to this later.
-
-&nbsp;
 
 ## Finding your Wii U's IP address
 
