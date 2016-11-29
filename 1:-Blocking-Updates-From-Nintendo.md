@@ -24,9 +24,9 @@ The listed DNS servers will block various Nintendo URLs that the Wii U communica
 * 168.235.092.108 (*ns3.titledb.com*)
 * 081.004.127.020 (*ns2.titledb.com*)
 
-**Step 10) Hit 'Confirm'
+**Step 10)** Hit 'Confirm'
 
-**Step 11) Press '**B**' to save
+**Step 11)** Press '**B**' to save
 
 &nbsp;
 
