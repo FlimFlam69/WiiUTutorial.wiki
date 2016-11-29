@@ -28,6 +28,7 @@ This is where the fun begins! In this section, we'll be setting up the SD card s
 ### 3) [Installing Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi)
 
 **~UNDER CONSTRUCTION~**
+
 Now let's get our hands a little dirtier! Now that we can get into the Homebrew Launcher, lets install Haxchi to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew.
 
 This part of the guide contains the following sections:
@@ -37,6 +38,7 @@ This part of the guide contains the following sections:
 ### 4) [IOSUhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi)
 
 **~UNDER CONSTRUCTION~**
+
 We have homebrew launching from our unmodified system menu, let's take it a step further and run Custom Firmware (CFW)! This will let us play games from outside of our region, and signature patches (WIP). This part of the guide contains the following sections:
    
    * Compiling IOSUhax
