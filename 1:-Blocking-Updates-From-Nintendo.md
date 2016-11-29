@@ -1,11 +1,35 @@
 ## **Blocking Updates with DNS Servers**
 
-The listed DNS servers will block various Nintendo URLs that the Wii U communicates with. In other words, these servers are built to prevent updates to your Wii U. Pick **Two** of the following DNS servers and set them to the 'Primary' and 'Secondary' DNS servers in 'System Settings'
+The listed DNS servers will block various Nintendo URLs that the Wii U communicates with. In other words, these servers are built to prevent updates to your Wii U. We need to set two of these 
+
+**Step 1)** Enter Sytem Settings from the system menu.
+
+**Step 2)** Select 'Internet' for internet settings.
+
+**Step 3)** Select 'Connect to the Internet'
+
+**Step 4)** Connect to the internet. If you have already configured an internet connection, Press '**X**' to display connections.
+
+**Step 5)** Select your default connection  
+
+**Step 6)** Select 'Change Settings'
+
+**Step 7)** Find the DNS section and select it.
+
+**Step 8)** Select 'Don't Auto-obtain'.
+
+**Step 9)** Set any **two** of the following to the 'Primary DNS' and 'Secondary DNS'.
 
 * 107.211.140.065 (*Tubehax*)
 * 52.40.86.243 (*DNS-U*)
 * 168.235.092.108 (*ns3.titledb.com*)
 * 081.004.127.020 (*ns2.titledb.com*)
+
+**Step 10) Hit 'Confirm'
+
+**Step 11) Press '**B**' to save
+
+&nbsp;
 
 ## **Blocking Updates with a Proxy Server**
 
