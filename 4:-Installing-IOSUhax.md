@@ -16,7 +16,7 @@ redNAND is short for 'Redirected NAND'. Simply put, it's your system menu runnin
 
 --------------------------------------------------------------------------
 
-**Odds are low, but you can potentially brick your Wii U by attempting to dump redNAND. Proceed with caution.**
+**Odds are low, but you can potentially brick your Wii U by attempting to use redNAND. Proceed with caution.**
 
 --------------------------------------------------------------------------
 
