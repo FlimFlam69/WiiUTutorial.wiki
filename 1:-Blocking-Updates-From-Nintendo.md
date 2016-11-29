@@ -1,6 +1,6 @@
 ## **Blocking Updates with DNS Servers**
 
-The listed DNS servers will block various Nintendo URLs that the Wii U communicates with. In other words, these servers are built to prevent updates to your Wii U. We need to set two of these 
+The listed DNS servers will block various Nintendo URLs that the Wii U communicates with. In other words, these servers are built to prevent updates to your Wii U. You need to set two of them, because if one goes down - the other will kick in and work.
 
 **Step 1)** Enter Sytem Settings from the system menu.
 
