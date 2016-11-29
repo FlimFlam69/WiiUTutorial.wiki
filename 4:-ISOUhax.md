@@ -10,9 +10,13 @@ IOSUhax let's us do a lot of things. For advanced users, this is a great tool to
 
 So let's get down to it. We can either go one of two ways with this: 
 
-### Custom Firmware
+### Custom Firmware (CFW)
+This will patch the system menu so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions. 
 
-
+### redNAND
+redNAND is short for 'Redirected NAND'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as CFW. This means if you install something bad or screw up royally, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card.
+* For 8gb Wii U models, this requires a 16gb SD card
+* For 32gb Wii U models, this requires a 64gb SD card
 
 ## Compiling IOSUhax
 
