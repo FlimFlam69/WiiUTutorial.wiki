@@ -124,3 +124,6 @@ Within those parenthesis, enter in the Wii U Common Key and Starbuck Ancast Key.
 Either command will give you a compiled 'fw.img' in the root directory.
 
 &nbsp;
+
+## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
+## *Continue to [Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)*
