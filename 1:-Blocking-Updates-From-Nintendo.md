@@ -1,4 +1,4 @@
-## **Dualhax 2.0**
+## **Dualhax**
 
 The listed DNS servers will block various Nintendo URLs that the Wii U communicates with. In other words, these servers are built to prevent updates to your Wii U. You need to set two of them, because if one goes down - the other will kick in and work.
 
