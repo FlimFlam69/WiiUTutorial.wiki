@@ -37,7 +37,7 @@ This part of the guide contains the following sections:
    
    * Installing Haxchi
 
-### 4) [IOSUhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi)
+### 4) [Installing IOSUhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi)
 
 **~UNDER CONSTRUCTION~**
 
