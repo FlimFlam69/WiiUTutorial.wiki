@@ -35,7 +35,7 @@ Now let's get our hands a little dirtier! Now that we can get into the Homebrew 
    
    * Installing Haxchi
 
-### 4) [Installing IOSUhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-IOSUhax-and-Haxchi)
+### 4) [Installing IOSUhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-ISOUhax)
 
 **~UNDER CONSTRUCTION~**
 
