@@ -14,6 +14,12 @@ redNAND is short for 'Redirected NAND'. Simply put, it's your system menu runnin
 * For 8gb Wii U models, this requires a 16gb+ SD card
 * For 32gb Wii U models, this requires a 64gb+ SD card
 
+--------------------------------------------------------------------------
+
+**Odds are low, but you can potentially brick your Wii U by attempting to dump redNAND. Proceed with caution.**
+
+--------------------------------------------------------------------------
+
 Above, I've linked you to pre-compiled images for both CFW and redNAND. Choose which one you'd like to go with and keep reading! (If you would like to compile an image yourself, I've included instructions on [how to do that below.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-ISOUhax#compiling-iosuhax))
 
 &nbsp;
