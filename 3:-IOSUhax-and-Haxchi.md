@@ -1,8 +1,6 @@
 Now that we can get into the Homebrew Launcher, lets install Haxchi to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew.
 
-* *This is written with the assumption that you are running Windows.*
 * *This is written with the assumption that you have set up your SD card as instructed by the [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) section. I specifically want the Homebrew Launcher in the correct spot on your SD card*
-* If you've come looking for information on redNAND, you should read up on it [here.](https://gbatemp.net/threads/how-to-setup-rednand-w-sigpatches.446818/)
 
 ## Installing Haxchi
 
