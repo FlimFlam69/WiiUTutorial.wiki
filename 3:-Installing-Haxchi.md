@@ -1,0 +1,68 @@
+Now that we can get into the Homebrew Launcher, lets install Haxchi to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew.
+
+* *This is written with the assumption that you have set up your SD card as instructed by the [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) section. I specifically want the Homebrew Launcher in the correct spot on your SD card*
+
+## Installing Haxchi
+
+Let's install Haxchi to launch Homebrew from the System Menu!
+
+**Step 1)** From the eShop, you will need to *legitamately* own and install one of the following DS virtual console games:
+
+| Compatible Haxchi Games        |
+| ------------- |
+| Big Brain Training      
+| Brain Age/ Brain Training|
+| DK: Jungle Climber |
+| Kirby: Canvas Curse     |
+| Kirby: Mass Attack|
+| Kirby: Squeak Squad /Kirby: Mouse Attack|
+| Legend of Zelda: Phantom Hourglass, The |
+| Legend of Zelda: Spirit Tracks, The |
+| Mario & Luigi: Partners in Time |
+| Mario Kart DS |
+| New Super Mario Bros. |
+| Starfox Command |
+|  Super Mario 64 DS |
+|  Wario: Master of Disguise |
+|  WarioWare: Touched |
+|  Yoshi's Island DS |
+|  Yoshi's Touch & Go |
+
+* **NOTE:** Currently, Brain Age is the cheapest ($6.99) on the eShop. If you already own one of these games, you can proceed. We will be replacing files in the VC game you choose to use, so they will be rendered unplayable. If you wish to play the game again you can delete it and then redownload it from the eShop - though that will completely dismantle the work we accomplish in this section. 
+
+* **NOTE 2:** In order for this to work, the game **MUST** be on the Wii U internal storage. After we're done creating Haxchi, you can move it to your USB device if you choose to do so.
+
+* **NOTE 3:** If you don't already own one of these games, you need to remove any kind of update-blocking precautions you may be using.
+
+**Step 2)** You need to download the latest releases of 'haxchi.elf' and 'haxchi.zip' [here.](https://github.com/FIX94/haxchi/releases)
+
+**Step 3)** Make a folder in the following directory on your SD card:
+
+* SD:\wiiu\apps
+
+Name it 'haxchi_installer' or whatever you want it to be called. Put the 'haxchi.elf' you downloaded in the last step in this new folder you just made. Now your SD card should look like this: 
+
+* SD:\wiiu\apps\haxchi_installer\haxchi.elf
+
+**Step 4)** Unzip the contents of the 'haxchi.zip' into the root directory of your SD card.
+
+* SD:\haxchi
+
+**Step 5)** Put the SD card into the SD Card slot in your Wii U
+
+**Step 6)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method, and launch the 'haxchi.elf'
+
+**Step 7)** A black screen will appear with the name of the app, and credits on the top. It will automatically detect compatible Haxchi titles installed on your Wii U's internal storage. Select the game and press '**A**'.
+
+**Step 8)** It will give you a message that reads:
+
+> This will install Haxchi. To remove it you have to delete and re-install the game. If you are sure press A, else press HOME.
+
+Press 'A' to install Haxchi.
+
+This will proceed to install Haxchi, and it will then reboot to the system menu. If it worked, you should be seeing the Haxchi icon instead of the chosen DS virtual console game! 
+
+&nbsp;
+
+## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
+## *Continue to [Brazillian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Brazillian-Title-Install-Method)*
