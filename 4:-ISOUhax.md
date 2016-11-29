@@ -15,8 +15,8 @@ This will patch the system menu so we can do all sorts of cool stuff. More speci
 
 ### [redNAND](https://drive.google.com/open?id=0BzJAGHWBJ_5sejkycGdDemQtc3M)
 redNAND is short for 'Redirected NAND'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as CFW. This means if you install something bad or screw up royally, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card.
-* For 8gb Wii U models, this requires a 16gb SD card
-* For 32gb Wii U models, this requires a 64gb SD card
+* For 8gb Wii U models, this requires a 16gb+ SD card
+* For 32gb Wii U models, this requires a 64gb+ SD card
 
 Above, I've linked you to pre-compiled images for both CFW and redNAND. Choose which one you'd like to go with and keep reading! (If you would like to compile an image yourself, I've included instructions on how to do that below.)
 
