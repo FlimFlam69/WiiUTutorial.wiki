@@ -40,7 +40,7 @@ So now that we have installed Haxchi, it's now much easier to boot whatever home
    * Modifying Haxchi
 * Haxchi for Dimok's Simple Signature Check Patcher
 * Haxchi for redNAND
-   * Running IOSUhax from Homebrew Launcher
+   * Running redNAND from Homebrew Launcher
    * Compiling IOSUhax (optional)
 
 ### 5) [Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Brazilian-Title-Install-Method)
