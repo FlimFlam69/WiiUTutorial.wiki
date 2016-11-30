@@ -49,11 +49,9 @@ Name it 'sigpatcher2sysmenu'. Put the 'sign_patcher.elf' you downloaded in the l
 
 * SD:\wiiu\apps\sigpatcher2sysmenu\sign_patcher.elf
 
-**Step 2)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sRlhjMG41QVhqTEE)
+**Step 2)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sa2dTdDVfdDY0V0U)
 
 **Step 3)** Replace the 'config.txt' located in the 'haxchi' folder on the root of the SD card with the one you just downloaded.
-
-* **NOTE:** (redNAND users only) Backup all of the contents of your SD card to your computer **now.**
 
 **Step 4)** Put the SD card into the SD Card slot in your Wii U.
 
@@ -63,9 +61,29 @@ Name it 'sigpatcher2sysmenu'. Put the 'sign_patcher.elf' you downloaded in the l
 
 **Step 7)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
 
-* **For CFW users:** If successful, you won't be booting into the homebrew launcher anymore. You should see a White screen that says 'Wii U' as if it's loading something. On the tablet, you'll briefly see an image flash that says 'IOSUhax'. It will proceed to launch the system menu. Congratulations, you've launched CFW!
+* If successful, you won't be booting into the homebrew launcher anymore. It will proceed to launch the system menu. Congratulations, you've launched Dimok's Simple Signature Check Patcher!
 
-* **For redNAND users:** If successful, you'll eventually come to a black screen. It will ask you to confirm if you would like to format your SD card and dump your NAND (which is why I had you backup your SD card earlier). Tap the '**power**' button on your Wii U (*not the tablet*). It will begin to format and dump the NAND. Have patience, as this can take a while depending on what is installed onto the internal memory (this is a one time procedure). When it's done, it'll bring you to the system menu. But this time, it's running off of your SD card! Copy the contents back to your SD card from your computer and you're good to go!
+### Haxchi for redNAND
+
+* **NOTE:** If you have downloaded and extracted the starter pack to the root of your SD card, you can skip to **Step ??**
+
+**Step 1)** Put the 'fw.img' you downloaded above onto the root of your SD card.
+
+**Step 2)** Download my modified [config.txt for redNAND](https://drive.google.com/open?id=0BzJAGHWBJ_5sRlhjMG41QVhqTEE)
+
+**Step 3)** Replace the 'config.txt' located in the 'haxchi' folder on the root of the SD card with the one you just downloaded.
+
+**Step 4)** Backup all of the contents of your SD card to your computer **now.**
+
+**Step 5)** Put the SD card into the SD Card slot in your Wii U.
+
+**Step 6)** Run Haxchi to get into the Homebrew Launcher.
+
+**Step 7)** Run the Haxchi Installer
+
+**Step 8)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
+
+* If successful, you'll eventually come to a black screen. It will ask you to confirm if you would like to format your SD card and dump your NAND (which is why I had you backup your SD card earlier). Tap the '**power**' button on your Wii U (*not the tablet*). It will begin to format and dump the NAND. Have patience, as this can take a while depending on what is installed onto the internal memory (this is a one time procedure). When it's done, it'll bring you to the system menu. But this time, it's running off of your SD card! Copy the contents back to your SD card from your computer and you're good to go!
 
 &nbsp;
 
@@ -93,7 +111,6 @@ And it'll boot you right into CFW or redNAND!
 
 &nbsp;
  
-
 ## Compiling IOSUhax
 
 * *This is written with the assumption that you are running Windows.*
