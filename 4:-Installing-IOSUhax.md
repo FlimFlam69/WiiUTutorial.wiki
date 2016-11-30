@@ -39,7 +39,7 @@ In the last section, we installed Haxchi and it was configured by default to loa
 
 ### Haxchi for Dimok's Simple Signature Check Patcher
 
-* **NOTE:** If you have downloaded and extracted the starter pack to the root of your SD card, you can skip to **Step ??**
+* **NOTE:** If you have downloaded and extracted the starter pack to the root of your SD card, you can skip to **Step 4**
 
 **Step 1)** Make a folder in the following directory on your SD card:
 
