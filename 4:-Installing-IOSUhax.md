@@ -17,7 +17,7 @@ redNAND is short for 'Redirected NAND'. Simply put, it's your system menu runnin
 * For 32gb Wii U models, this requires a 64gb+ SD card
 
 
-* **NOTE:** vWii **will not work** if you try to access it from redNAND. Also, vWii virtual console games **will not work** on redNAND. However, you can access vWii and play vWii virtual console games on CFW.
+* **NOTE:** vWii **will not work** if you try to access it from redNAND. Also, vWii virtual console games **will not work** on redNAND. However, you can access vWii and play vWii virtual console games when using Dimok's Simple Signature Check Patcher.
 
 ###### *Last Compiled: 11/28/2016*
 
