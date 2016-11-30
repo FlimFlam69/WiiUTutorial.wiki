@@ -116,7 +116,7 @@ If everything went well, you'll see your new game installed on the menu ready to
 
 > I installed an eShop, Virtual Console, or a DLC title and it's not working. Help!
 
-* You need to compile and run IOSUhax before installing or even running the game from the system menu.
+* You need to configure and run IOSUhax before installing or even running the game from the system menu.
 
 > Can I install an eShop, Virtual Console, or a DLC title if I already bought it?
 
