@@ -37,6 +37,8 @@ In the last section, we installed Haxchi and it was configured by default to loa
 
 * *I'm writing this assuming that you have already installed Haxchi and still have the tools that were used. If not, you can extract my [starter pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) to the root of you SD card.*
 
+&nbsp;
+
 ### Haxchi for Dimok's Simple Signature Check Patcher
 
 * **NOTE:** If you have downloaded and extracted the starter pack to the root of your SD card, you can skip to **Step 2**
@@ -62,6 +64,8 @@ Name it 'sigpatcher2sysmenu'. Put the 'sign_patcher.elf' you downloaded in the l
 **Step 7)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
 
 * If successful, you won't be booting into the homebrew launcher anymore. It will proceed to launch the system menu. Congratulations, you've launched Dimok's Simple Signature Check Patcher!
+
+&nbsp;
 
 ### Haxchi for redNAND
 
