@@ -65,7 +65,7 @@ Name it 'haxchi_installer' or whatever you want it to be called. Put the 'haxchi
 
 > This will install Haxchi. To remove it you have to delete and re-install the game. If you are sure press A, else press HOME.
 
-Press 'A' to install Haxchi.
+Press '**A**' to install Haxchi.
 
 This will proceed to install Haxchi, and it will then reboot to the system menu. If it worked, you should be seeing the Haxchi icon instead of the chosen DS virtual console game! 
 
