@@ -24,7 +24,7 @@
 
 > **What's redNAND?**
 
-* redNAND is short for 'Redirected NAND'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U. This is a great thing to have, because it paves the way for a custom firmware (CFW), and if you install something bad on redNAND and end up bricking it... your console it totally fine (because it's not messing with your actual NAND (sysNAND)). Right now, the redNAND stuff thats out in the wild is **not ready** for the end user and is still labeled as a development tool. If you have to try it, please make sure you know what you're doing. I will *not* be writing a guide on it until it is ready for the end user. If you insist on finding more about it, you can read [this tutorial](https://gbatemp.net/threads/how-to-setup-rednand-w-sigpatches.446818/) by iAqua of GBATemp.
+* redNAND is short for 'Redirected NAND'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U. This is a great thing to have, because it paves the way for a custom firmware (CFW), and if you install something bad on redNAND and end up bricking it... your console it totally fine (because it's not messing with your actual NAND (sysNAND)). Right now, the redNAND stuff thats out in the wild is **not ready** for the end user and is still labeled as a development tool. If you have to try it, please make sure you know what you're doing.
 
 > **What kind of SD card can I use?**
 
