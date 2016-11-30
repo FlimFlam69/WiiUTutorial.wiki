@@ -41,7 +41,7 @@ Let's install Haxchi to launch Homebrew from the System Menu!
 
 **Step 2)** You need to download the latest releases of 'haxchi.elf' and 'haxchi.zip' [here.](https://github.com/FIX94/haxchi/releases)
 
-* **NOTE:** If you downloaded my [starter pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) and extracted all **3** folders to the root of the SD card, you can skip to **Step 5**.
+* **NOTE:** If you downloaded my [starter pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) and extracted all **3** folders to the root of the SD card, you already have the latest releases of 'haxchi.elf' and 'haxchi.zip'. You can skip to **Step 5**.
 
 **Step 3)** Make a folder in the following directory on your SD card:
 
