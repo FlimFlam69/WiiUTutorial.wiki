@@ -7,7 +7,7 @@ So, you're looking for eShop access with update blocking procedures on? That's w
 
 **Step 1)** Download the latest [nnupatcher](https://github.com/dibas/nnupatcher-hbl/releases/tag/0.1). 
 
-* **Note:** If you've already downloaded my [Starter Pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sOXdIUU9XeF9HUTA) from the *Setting up Your SD Card* section, then you already have nnupatcher. You can skip to Step 4.
+* **Note:** If you've already downloaded my [Starter Pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sOXdIUU9XeF9HUTA) from the *Setting up Your SD Card* section, then you already have nnupatcher. You can skip to **Step 4**.
 
 **Step 2)** Set things up in the SD card like this:
 
@@ -17,7 +17,7 @@ So, you're looking for eShop access with update blocking procedures on? That's w
 
 **Step 3)** Put the SD card back into the SD Card slot
 
-**Step 4)** Get to the Homebrew Launcher using your preferred exploit method. (*The Easy Way* or *The Self-Hosting Way*) 
+**Step 4)** Get to the Homebrew Launcher using your preferred exploit method. 
 
 **Step 5)** If you installed nnupatcher correctly, you'll see it pop up on the Homebrew Launcher on screen. Select it!
 
