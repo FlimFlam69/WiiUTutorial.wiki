@@ -32,7 +32,7 @@ Let's install Haxchi to launch Homebrew from the System Menu!
 
 * **NOTE 2:** In order for this to work, the game **MUST** be on the Wii U internal storage. After we're done creating Haxchi, you can move it to your USB device if you choose to do so.
 
-* **NOTE 3:** If you don't already own one of these games, you need to remove any kind of update-blocking precautions you may be using.
+* **NOTE 3:** If you don't already own one of these games, you need to remove any kind of update-blocking precautions you may be using to access the eShop. Once you're done, make sure to reapply update-blocking precautions.
 
 **Step 2)** You need to download the latest releases of 'haxchi.elf' and 'haxchi.zip' [here.](https://github.com/FIX94/haxchi/releases)
 
