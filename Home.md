@@ -36,8 +36,10 @@ Now let's get our hands a little dirtier! Now that we can get into the Homebrew 
 
 So now that we have installed Haxchi, it's now much easier to boot whatever homebrew we want (from the system menu). For some people, just having the homebrew launcher accessible through the system menu is enough, but you're here because you want to go a bit deeper down this rabbit hole. Instead of the homebrew channel, let's boot IOSUhax! This part of the guide contains the following sections:
    
-   * Choosing CFW or redNAND
+   * Choosing Dimok's Patcher or redNAND
    * Modifying Haxchi
+* Haxchi for Dimok's Simple Signature Check Patcher
+* Haxchi for redNAND
    * Running IOSUhax from Homebrew Launcher
    * Compiling IOSUhax (optional)
 
