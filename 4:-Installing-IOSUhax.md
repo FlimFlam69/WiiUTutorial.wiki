@@ -93,7 +93,7 @@ Name it 'sigpatcher2sysmenu'. Put the 'sign_patcher.elf' you downloaded in the l
 
 ## Running IOSUhax from Homebrew Launcher
 
-If you prefer to keep Haxchi as a way to boot the Homebrew Launcher, than you can still but CFW or redNAND from that.
+If you prefer to keep Haxchi as a way to boot the Homebrew Launcher, than you can still boot redNAND from that.
 
 **Step 1)** Make sure your '[fw.img](https://drive.google.com/open?id=0BzJAGHWBJ_5sejkycGdDemQtc3M)' is on the root of your SD card.
 
