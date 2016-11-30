@@ -57,7 +57,7 @@ Name it 'haxchi_installer' or whatever you want it to be called. Put the 'haxchi
 
 **Step 5)** Put the SD card into the SD Card slot in your Wii U
 
-**Step 6)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method, and launch the 'haxchi.elf'
+**Step 6)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method, and launch 'HAXCHI' (or  'haxchi.elf').
 
 **Step 7)** A black screen will appear with the name of the app, and credits on the top. It will automatically detect compatible Haxchi titles installed on your Wii U's internal storage. Select the game and press '**A**'.
 
