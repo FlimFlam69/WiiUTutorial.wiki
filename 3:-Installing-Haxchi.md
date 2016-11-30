@@ -2,6 +2,8 @@ Now that we can get into the Homebrew Launcher, lets install Haxchi to the Syste
 
 * *This is written with the assumption that you have set up your SD card as instructed by the [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) section. I specifically want the Homebrew Launcher in the correct spot on your SD card*
 
+* *This will be using tools found in my [starter pack.](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) If you haven't done so already, it's suggested that you extract all three folder in the .zip to the root of your SD card.*
+
 ## Installing Haxchi
 
 Let's install Haxchi to launch Homebrew from the System Menu!
