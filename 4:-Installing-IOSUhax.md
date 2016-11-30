@@ -41,7 +41,7 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 ### Haxchi for Dimok's Simple Signature Check Patcher
 
-* **NOTE:** If you have downloaded and extracted the starter pack to the root of your SD card, you can skip to **Step 2**
+* **NOTE:** If you have downloaded and extracted the [starter pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) to the root of your SD card, you can skip to **Step 2**
 
 **Step 1)** Make a folder in the following directory on your SD card:
 
