@@ -95,7 +95,7 @@ If successful, you'll eventually come to a black screen. It will ask you to conf
 
 &nbsp;
 
-## Running IOSUhax from Homebrew Launcher
+## Running redNAND from Homebrew Launcher
 
 If you prefer to keep Haxchi as a way to boot the Homebrew Launcher, than you can still boot redNAND from that.
 
