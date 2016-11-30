@@ -67,7 +67,7 @@ Name it 'sigpatcher2sysmenu'. Put the 'sign_patcher.elf' you downloaded in the l
 
 * *I'm writing this assuming that you have already installed Haxchi and still have the tools that were used. If not, you can extract my [starter pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) to the root of you SD card.*
 
-**Step 1)** Put the 'fw.img' you downloaded above onto the root of your SD card.
+**Step 1)** Put the '[fw.img](https://drive.google.com/open?id=0BzJAGHWBJ_5sejkycGdDemQtc3M)' you downloaded above onto the root of your SD card.
 
 **Step 2)** Download my modified [config.txt for redNAND](https://drive.google.com/open?id=0BzJAGHWBJ_5sRlhjMG41QVhqTEE)
 
