@@ -99,6 +99,8 @@ If you prefer to keep Haxchi as a way to boot the Homebrew Launcher, than you ca
 
 **Step 2)** Download the latest [CFW Booter.](http://wiiubru.com/appstore/zips/cfwbooter.zip)
 
+* If you already downloaded and extracted my [starter pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) to the root of your SD card, then you already have this tool and can skip to **Step 4**.
+
 **Step 3)** Set things up in the SD card like this:
 
 * SD:/wiiu/apps/cfwbooter/cfwboot.elf
