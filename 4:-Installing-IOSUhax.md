@@ -7,12 +7,12 @@ IOSUhax let's us do a lot of things. For advanced users, this is a great tool to
 So let's get down to it. We can either go one of two ways with this: 
 
 ### [Dimok's Simple Signature Check Patcher](http://www96.zippyshare.com/v/y4nR0uy8/file.html)
-This will patch the system menu so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions.
+This will patch the system menu (sysNAND) so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions.
 
 * If you already downloaded and extracted my [starter pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) to the root of your SD card, then you already have this tool. 
 
 ### [redNAND](https://drive.google.com/open?id=0BzJAGHWBJ_5sejkycGdDemQtc3M) 
-redNAND is short for 'Redirected NAND'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as CFW. This means if you install something bad or screw up royally, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card.
+redNAND is short for 'Redirected NAND'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as Dimok's Simple Signature Check Patcher. This means if you install something bad or screw up royally, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card.
 * For 8gb Wii U models, this requires a 16gb+ SD card
 * For 32gb Wii U models, this requires a 64gb+ SD card
 
