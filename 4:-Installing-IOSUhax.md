@@ -37,9 +37,17 @@ In the last section, we installed Haxchi and it was configured by default to loa
 
 * *I'm writing this assuming that you have already installed Haxchi and still have the tools that were used. If not, you can extract my [starter pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) to the root of you SD card.*
 
-**Step 1)** Put the fw.img you just downloaded into the root of your SD card.
+### Haxchi for Dimok's Simple Signature Check Patcher
 
-* SD:\fw.img
+* **NOTE:** If you have downloaded and extracted the starter pack to the root of your SD card, you can skip to **Step ??**
+
+**Step 1)** Make a folder in the following directory on your SD card:
+
+* SD:\wiiu\apps
+
+Name it 'sigpatcher2sysmenu'. Put the 'sign_patcher.elf' you downloaded in the last step in this new folder you just made. Now your SD card should look like this:
+
+* SD:\wiiu\apps\sigpatcher2sysmenu\sign_patcher.elf
 
 **Step 2)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sRlhjMG41QVhqTEE)
 
