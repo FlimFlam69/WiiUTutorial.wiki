@@ -64,6 +64,8 @@ I'm assuming you've already followed the '*Kernel Exploit Prep Work: Setting up 
 
 **Step 1)** Download the latest [Modified WUP Installer](https://github.com/Yardape8000/wupinstaller/releases)
 
+* **NOTE:** If you already downloaded and extracted my [starter pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) to the root of your SD card, then you already have this tool and can skip to **Step 4**. 
+
 **Step 2)** Set things up in the SD card like this:
 
 * SD:/wiiu/apps/wupinstaller/wupinstaller.elf
@@ -74,7 +76,7 @@ I'm assuming you've already followed the '*Kernel Exploit Prep Work: Setting up 
 
 * SD:/install
 
-**Step 4)** Navigate to the folder/ directory we created in **Phase 1, Step 2**. Copy **all** of the contents from this folder into the 'install' folder we just created in the root of the SD card from **Step 3**.
+**Step 4)** Navigate to the folder/ directory we created in **Phase 1, Step 2**. Copy **all** of the contents from this folder into the 'install' folder on the (root of the) SD card.
 
 **Step 6)** Put the SD card into the SD Card slot in your Wii U.
 
