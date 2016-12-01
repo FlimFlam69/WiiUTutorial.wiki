@@ -117,7 +117,7 @@ If you prefer to keep Haxchi as a way to boot the Homebrew Launcher, than you ca
 
 **Step 6)** Run 'CFW Booter' from the Homebrew Launcher.
 
-And it'll boot you right into CFW or redNAND!
+And it'll boot you right into redNAND!
 
 &nbsp;
  
