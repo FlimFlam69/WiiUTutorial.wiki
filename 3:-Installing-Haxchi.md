@@ -12,6 +12,7 @@ Let's install Haxchi to launch Homebrew from the System Menu!
 
 | Compatible Haxchi Games        |
 | ------------- |
+| Animal Crossing: Wild World 
 | Big Brain Training      
 | Brain Age/ Brain Training|
 | DK: Jungle Climber |
