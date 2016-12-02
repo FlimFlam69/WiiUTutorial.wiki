@@ -24,6 +24,9 @@ Let's install Haxchi to launch Homebrew from the System Menu!
 | Mario & Luigi: Partners in Time |
 | Mario Kart DS |
 | New Super Mario Bros. |
+| Pokemon Mystery Dungeon: Explorers of the Sky
+| Pokemon Ranger |
+| Pokemon Ranger: Guardian Signs | 
 | Pokemon Ranger: Shadows of Almia |
 | Starfox Command |
 |  Super Mario 64 DS |
