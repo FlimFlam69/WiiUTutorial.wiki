@@ -81,4 +81,34 @@ When prompted to fakesign the ticket or TMD, say No to both.
 
 ## **cIOS Installation**
 
-* This process assumes you have already downloaded and extracted [this package](http://www.mediafire.com/?n2zl8v5kn288j9d) from the second section of this vWii guide.
+* *This process assumes you have already downloaded and extracted [this package](http://www.mediafire.com/?n2zl8v5kn288j9d) from the [second section](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-vWii-Modding#dumping-the-vwiis-nand) of this vWii guide*
+
+**Step 1)** Get to the vWii Menu and launch the Homebrew Channel.
+
+**Step 2)** Launch the 'd2x cIOS installer'
+
+**Step 3)** On the top of the screen, we can choose/ change a couple of options. Set them to what I have: 
+
+* Select cIOS : <d2x-v10-beta53-alt-vWii>
+* Select cIOS base : <56>
+* Select cIOS slot : <249>
+
+**Step 4)** Press '**A**' to install and wait for installation to finish. When it's done, Press '**A**' to continue.
+
+**Step 5)** Again - on the top of the screen, we can choose/ change a couple of options. Set them to what I have: 
+
+* Select cIOS : <d2x-v10-beta53-alt-vWii> (Alternative: beta52)
+* Select cIOS base : <57>
+* Select cIOS slot : <250>
+
+**Step 6)** Press '**A**' to install and wait for installation to finish. When it's done, Press '**A**' to continue.
+
+**Step 7)** Again - on the top of the screen, we can choose/ change a couple of options. Set them to what I have: 
+
+* Select cIOS : <d2x-v10-beta53-alt-vWii> (Alternative: beta52)
+* Select cIOS base : <58>
+* Select cIOS slot : <251>
+
+**Step 8)** Press '**A**' to install and wait for installation to finish. When it's done, Press '**B**' to exit.
+
+And you're done! You can now use USB Loader GX, Wiiflow, CFG USB Loader, and all the emulators made for vWii.
