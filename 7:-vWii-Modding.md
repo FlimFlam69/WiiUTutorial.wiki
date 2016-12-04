@@ -2,8 +2,6 @@ vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very m
 
 You can access the guide [here.](http://gbatemp.net/threads/simple-guide-to-install-cios-on-vwii-backup-nand-and-keys.339890/)
 
-#~**Under Construction**~
-
 ## **Wuphax**
 
 The first thing we have to do is get the Homebrew Channel onto the vWii. Wuphax is the simplest tool to do that with, but we have to run it through the Wii U first. *Just to be clear, this will not work if you're running on redNAND.*
