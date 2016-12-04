@@ -70,7 +70,7 @@ In this section, we'll be exploring miscellaneous procedures that will either so
    * Virtual Console Manual Crash Fix
    * Importing and Exporting DS Saves from VC
 
-### 7) [vWii Modding](http://gbatemp.net/threads/simple-guide-to-install-cios-on-vwii-backup-nand-and-keys.339890/)
+### 7) [vWii Modding](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-vWii-Modding)
 
 vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very moddable, and the methods we use today have changed a little bit! It's much more painless than what it used to be from a couple of years ago, and I've written this section to make it as easy as possible! This part of the guide contains the following sections:
 
