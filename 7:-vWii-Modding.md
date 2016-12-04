@@ -79,7 +79,7 @@ When prompted to fakesign the ticket or TMD, say No to both.
 
 * *This process assumes you have already downloaded and extracted [this package](http://www.mediafire.com/?n2zl8v5kn288j9d) from the [second section](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-vWii-Modding#dumping-the-vwiis-nand) of this vWii guide*
 
-* You need to make sure that there are no folders called 'wads' or 'wad' in the root directory of the SD card. Additionally, make sure there are no other .wad files on the SD card other than the ones that are provided for you in the package you [downloaded](http://www.mediafire.com/?n2zl8v5kn288j9d) above.
+* *You need to make sure that there are no folders called 'wads' or 'wad' in the root directory of the SD card. Additionally, make sure there are no other .wad files on the SD card other than the ones that are provided for you in the package you [downloaded](http://www.mediafire.com/?n2zl8v5kn288j9d) above.*
 
 **Step 1)** Get to the vWii Menu and launch the Homebrew Channel.
 
