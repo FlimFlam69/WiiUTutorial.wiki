@@ -2,7 +2,7 @@ vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very m
 
 You can access the guide [here.](http://gbatemp.net/threads/simple-guide-to-install-cios-on-vwii-backup-nand-and-keys.339890/)
 
-## **wuphax**
+## **Wuphax**
 
 The first thing we have to do is get the Homebrew Channel onto the vWii. Wuphax is the simplest tool to do that with, but we have to run it through the Wii U first.
 
@@ -18,5 +18,8 @@ Name it 'wuphax' or whatever you want it to be called. Put the 'wuphax.elf' you 
 
 **Step 3)** Download the latest [Hackmii Installer.](https://bootmii.org/get.php?file=hackmii_installer_v1.2.zip&key=4b63af570211c78d03b1fe73e14bc7be02709b33) Take the '**boot.elf**' from this download and place it into the root of your SD card.
 
-* SD:boot.elf
+**Step 4)** Put the SD card into the SD Card slot in your Wii U
 
+**Step 5)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method, and launch 'wuphax'.
+
+**Step 6)** When your options appear, press '**A**' to backup your Mii Channel and inject the Hackmii Installer.
