@@ -120,3 +120,5 @@ And you're done! You can now use USB Loader GX, Wiiflow, CFG USB Loader, all tho
 * Do not attempt to uninstall .wad files unless you know what you're doing. You should be deleting things from the vWii's data management.
 
 * If you want to install Virtual Console games and WiiWare, you need to patch IOS80. [Start here](http://gbatemp.net/threads/patched-ios80-installer-for-vwii-allows-sd-menu-custom-channels.344882/) to look into that. This is dangerous, and if you configure IOS80 incorrectly - you may brick your vWii. 
+
+* Don't install Priiloader, you'll brick your vWii.
