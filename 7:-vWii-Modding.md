@@ -70,11 +70,11 @@ Now that we're playing around with the vWii, we should backup the NAND in case a
 ## **IOS One-by-one Dumping (Optional)**
 I have to be honest, this is something that I personally haven't done. This step is only to backup files to recover from a semi-brick, which I'm not expecting to happen. Though to be safe, I've listed what [Truth] wrote about on the subject here. Maybe I'm not the one who should be saying this because of my opinion on the matter but... better to be safe than sorry!
 
-**I.)** Download YetAnotherBlueDumpMod from [here.](https://code.google.com/p/bluedump-mod/)
+**Step 1)** Download YetAnotherBlueDumpMod from [here.](https://code.google.com/p/bluedump-mod/)
 
-**II.)** Copy the files to your SD card sd:/apps/YetAnotherBlueDumpMod and launch the app from the Homebrew Channel.
+**Step 2)** Copy the files to your SD card sd:/apps/YetAnotherBlueDumpMod and launch the app from the Homebrew Channel.
 
-**III.)** Go to System Titles and dump each IOS individually to a wad.
+**Step 3)** Go to System Titles and dump each IOS individually to a wad.
 When prompted to fakesign the ticket or TMD, say No to both.
 
 &nbsp;
