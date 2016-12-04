@@ -50,3 +50,17 @@ Now that we're playing around with the vWii, we should backup the NAND in case a
 
 **Step 1)** Download [this package.](http://www.mediafire.com/?n2zl8v5kn288j9d) (*Updated as of April 2016*)
 
+**Step 2)** Extract the 'apps' folder to the root of your SD card.
+
+**Step 3)** Put the SD card into the SD Card slot in your Wii U
+
+**Step 4)** Launch the vWii, and get into the Homebrew Channel.
+
+**Step 5)** Launch 'Dump Mii NAND'
+
+**Step 6)** It will automatically start to dump the NAND. When it's done (depending on the speed of your SD card) it will reboot the Wii U and you'll have a NAND dump in the root of your SD card:
+
+* SD:\nand.bin
+* SD:\keys.bin
+
+Awesome, we're making some good progress! Let start installing some Custom IOSs!
