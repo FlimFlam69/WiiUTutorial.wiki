@@ -90,24 +90,24 @@ When prompted to fakesign the ticket or TMD, say No to both.
 **Step 3)** On the top of the screen, we can choose/ change a couple of options. Set them to what I have: 
 
 * Select cIOS : **d2x-v10-beta53-alt-vWii**
-* Select cIOS base : **<56>**
-* Select cIOS slot : **<249>**
+* Select cIOS base : **56**
+* Select cIOS slot : **249**
 
 **Step 4)** Press '**A**' to install and wait for installation to finish. When it's done, Press '**A**' to continue.
 
 **Step 5)** Again - on the top of the screen, we can choose/ change a couple of options. Set them to what I have: 
 
 * Select cIOS : **d2x-v10-beta53-alt-vWii**
-* Select cIOS base : **<57>**
-* Select cIOS slot : **<250>**
+* Select cIOS base : **57**
+* Select cIOS slot : **250**
 
 **Step 6)** Press '**A**' to install and wait for installation to finish. When it's done, Press '**A**' to continue.
 
 **Step 7)** Again - on the top of the screen, we can choose/ change a couple of options. Set them to what I have: 
 
 * Select cIOS : **d2x-v10-beta53-alt-vWii**
-* Select cIOS base : **<58>**
-* Select cIOS slot : **<251>**
+* Select cIOS base : **58**
+* Select cIOS slot : **251**
 
 **Step 8)** Press '**A**' to install and wait for installation to finish. When it's done, Press '**B**' to exit.
 
