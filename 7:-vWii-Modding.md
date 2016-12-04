@@ -23,3 +23,19 @@ Name it 'wuphax' or whatever you want it to be called. Put the 'wuphax.elf' you 
 **Step 5)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method, and launch 'wuphax'.
 
 **Step 6)** When your options appear, press '**A**' to backup your Mii Channel and inject the Hackmii Installer.
+
+**Step 7)** It will kick you back into the Homebrew Launcher. Get back to the Wii U system Menu.
+
+**Step 8)** Boot up the vWii.
+
+**Step 9)** Launch the Mii Channel
+
+**Step 10)** It will boot the Hackmii Installer. You'll see a screen talking about how you were scammed if you payed for this. Eventually you'll see a "Press 1 to Continue" pop up. (It might take a little bit). Press 1 when that pops up.
+
+**Step 11)** Go through the prompts to get the Homebrew Channel installed. Once you do that, Follow the onscreen prompts to get back to the vWii.
+
+**Step 12)** You should see the Homebrew Channel on the vWii menu. We're not done yet, as the Mii Channel still directs to the Hackmii installer. Go back to the Wii U system menu.
+
+**Step 13)** Get to the Homebrew Launcher using your preferred method, and launch 'wuphax'.
+
+**Step 14)** When your options appear, press '**B**' to restore your Mii Channel.
