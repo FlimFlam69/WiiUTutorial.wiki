@@ -4,7 +4,7 @@ You can access the guide [here.](http://gbatemp.net/threads/simple-guide-to-inst
 
 ## **Wuphax**
 
-The first thing we have to do is get the Homebrew Channel onto the vWii. Wuphax is the simplest tool to do that with, but we have to run it through the Wii U first.
+The first thing we have to do is get the Homebrew Channel onto the vWii. Wuphax is the simplest tool to do that with, but we have to run it through the Wii U first. *Just to be clear, this will not work if you're running on redNAND.*
 
 **Step 1)** Download the latest [wuphax.elf.](https://github.com/FIX94/wuphax/releases)
 
@@ -32,10 +32,12 @@ Name it 'wuphax' or whatever you want it to be called. Put the 'wuphax.elf' you 
 
 **Step 10)** It will boot the Hackmii Installer. You'll see a screen talking about how you were scammed if you payed for this. Eventually you'll see a "Press 1 to Continue" pop up. (It might take a little bit). Press 1 when that pops up.
 
-**Step 11)** Go through the prompts to get the Homebrew Channel installed. Once you do that, Follow the onscreen prompts to get back to the vWii.
+**Step 11)** Go through the prompts to get the Homebrew Channel installed. Once you do that, follow the onscreen prompts to get back to the vWii.
 
 **Step 12)** You should see the Homebrew Channel on the vWii menu. We're not done yet, as the Mii Channel still directs to the Hackmii installer. Go back to the Wii U system menu.
 
 **Step 13)** Get to the Homebrew Launcher using your preferred method, and launch 'wuphax'.
 
 **Step 14)** When your options appear, press '**B**' to restore your Mii Channel.
+
+And with that, you've painlessly installed the Homebrew Channel onto your vWii and restored the Mii Channel. Now let's play around with it a little more.
