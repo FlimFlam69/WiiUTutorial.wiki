@@ -18,6 +18,10 @@
 
 * You can load games via USB when you install games via the **[Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Brazilian-Title-Install-Method)**, though you can't load games through USB via loadiine.
 
+> **What is the *root* of the SD card?**
+
+* When I say to put something in the root directory, I'm saying to put the file on the SD card, but don't put it in a folder. Wikipedia describes it as, *"the root directory is the first or top-most directory in a hierarchy. It can be likened to the trunk of a tree, as the starting point where all branches originate from."*
+
 > **When are we getting an IOSU exploit?**
 
 * We have one! Team SALT is working on there own IOSU exploit with a suite of tools to be released. We have no ETA on it's release, however, please be patient and send positive support in their direction. There are others working in the background as well. Team WiiUBrew is working publicly and is periodically releasing tools, though many of which are not ready for general use as of yet.
