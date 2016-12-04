@@ -46,7 +46,7 @@ And with that, you've painlessly installed the Homebrew Channel onto your vWii a
 
 ## **Dumping the vWii's NAND**
 
-Now that we're playing around with the vWii, we should backup the NAND in case anything goes wrong. (Just to be clear, I'm retelling [[Truth]'s guide from GBATemp](http://gbatemp.net/threads/simple-guide-to-install-cios-on-vwii-backup-nand-and-keys.339890/) and using his starter pack.
+Now that we're playing around with the vWii, we should backup the NAND in case anything goes wrong. (Just to be clear, I'm retelling [[Truth]'s guide from GBATemp](http://gbatemp.net/threads/simple-guide-to-install-cios-on-vwii-backup-nand-and-keys.339890/) and using his starter pack. Thanks for the awesome guide!)
 
+**Step 1)** Download [this package.](http://www.mediafire.com/?n2zl8v5kn288j9d) (*Updated as of April 2016*)
 
-http://www.mediafire.com/?n2zl8v5kn288j9d
