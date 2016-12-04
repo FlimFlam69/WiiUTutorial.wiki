@@ -50,7 +50,7 @@ And with that, you've painlessly installed the Homebrew Channel onto your vWii a
 
 Now that we're playing around with the vWii, we should backup the NAND in case anything goes wrong. (Just to be clear, I'm retelling [[Truth]'s guide from GBATemp](http://gbatemp.net/threads/simple-guide-to-install-cios-on-vwii-backup-nand-and-keys.339890/) and using his starter pack. Thanks for the awesome guide!)
 
-**Step 1)** Download [this package.](http://www.mediafire.com/?n2zl8v5kn288j9d) (*Updated as of April 2016*)
+**Step 1)** Download [this package.](http://www.mediafire.com/?n2zl8v5kn288j9d) (*Updated as of April 29th, 2016*)
 
 **Step 2)** Extract the 'apps' folder to the root of your SD card.
 
@@ -76,3 +76,9 @@ I have to be honest, this is something that I personally haven't done. This step
 
 **III.)** Go to System Titles and dump each IOS individually to a wad.
 When prompted to fakesign the ticket or TMD, say No to both.
+
+&nbsp;
+
+## **cIOS Installation**
+
+* This process assumes you have already downloaded and extracted [this package](http://www.mediafire.com/?n2zl8v5kn288j9d) from the second section of this vWii guide.
