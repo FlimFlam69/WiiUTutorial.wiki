@@ -63,7 +63,7 @@ Now that we're playing around with the vWii, we should backup the NAND in case a
 
 &nbsp;
 
-## **IOS One-by-one Dumping (Optional)**
+## **IOS One-by-One Dumping (Optional)**
 I have to be honest, this is something that I personally haven't done. This step is only to backup files to recover from a semi-brick, which I'm not expecting to happen. Though to be safe, I've listed what [Truth] wrote about on the subject here. Maybe I'm not the one who should be saying this because of my opinion on the matter but... better to be safe than sorry!
 
 **Step 1)** Download YetAnotherBlueDumpMod from [here.](https://code.google.com/p/bluedump-mod/)
