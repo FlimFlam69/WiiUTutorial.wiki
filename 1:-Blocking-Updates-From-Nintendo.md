@@ -20,7 +20,7 @@ The listed DNS servers will block various Nintendo URLs that the Wii U communica
 
 **Step 9)** Set any **two** of the following to the 'Primary DNS' and 'Secondary DNS'.
 
-* 052.040.086.243 (*DNS-U*)
+* 035.164.240.189 (*DNS-U*)
 * 168.235.092.108 (*ns3.titledb.com, hosted in LA*)
 * 081.004.127.020 (*ns2.titledb.com, hosted in Netherlands*)
 
