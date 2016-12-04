@@ -89,7 +89,7 @@ When prompted to fakesign the ticket or TMD, say No to both.
 
 **Step 3)** On the top of the screen, we can choose/ change a couple of options. Set them to what I have: 
 
-* Select cIOS : <d2x-v10-beta53-alt-vWii>
+* Select cIOS : d2x-v10-beta53-alt-vWii
 * Select cIOS base : <56>
 * Select cIOS slot : <249>
 
@@ -97,7 +97,7 @@ When prompted to fakesign the ticket or TMD, say No to both.
 
 **Step 5)** Again - on the top of the screen, we can choose/ change a couple of options. Set them to what I have: 
 
-* Select cIOS : <d2x-v10-beta53-alt-vWii> (Alternative: beta52)
+* Select cIOS : d2x-v10-beta53-alt-vWii
 * Select cIOS base : <57>
 * Select cIOS slot : <250>
 
@@ -105,7 +105,7 @@ When prompted to fakesign the ticket or TMD, say No to both.
 
 **Step 7)** Again - on the top of the screen, we can choose/ change a couple of options. Set them to what I have: 
 
-* Select cIOS : <d2x-v10-beta53-alt-vWii> (Alternative: beta52)
+* Select cIOS : d2x-v10-beta53-alt-vWii
 * Select cIOS base : <58>
 * Select cIOS slot : <251>
 
