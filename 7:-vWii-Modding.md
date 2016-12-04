@@ -109,6 +109,10 @@ When prompted to fakesign the ticket or TMD, say No to both.
 
 And you're done! You can now use USB Loader GX, Wiiflow, CFG USB Loader, all those emulators made for vWii, and everything else.
 
+&nbsp;
+
+## **Additional Information**
+
 * If you're installing .wad files (channels, forwarders, games, etc) make sure they are designed to work with vWii first. If you install a wad formatted for a regular Wii console, you *will brick* the vWii.
 
 * Do not to attempt to install custom themes. You *will brick* your vWii.
