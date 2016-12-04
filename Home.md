@@ -76,7 +76,7 @@ vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very m
 
 * Wuphax - Installing the Homebrew Channel
 * Dumping the vWii's NAND
-* IOS One-by-one Dumping (Optional)
+* IOS One-by-One Dumping (Optional)
 * cIOS Installation
 * Additional Information
 
