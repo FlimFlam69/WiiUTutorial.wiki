@@ -44,7 +44,7 @@ And with that, you've painlessly installed the Homebrew Channel onto your vWii a
 
 ## **Dumping the vWii's NAND**
 
-Now that we're playing around with the vWii, we should backup the NAND in case anything goes wrong. (Just to be clear, I'm retelling [[Truth]'s guide from GBATemp](http://gbatemp.net/threads/simple-guide-to-install-cios-on-vwii-backup-nand-and-keys.339890/) and using his starter pack. Thanks for the awesome guide!)
+Now that we're playing around with the vWii, we should backup the NAND in case anything goes wrong. (Just to be clear, I'm retelling [[Truth]'s guide from GBATemp](http://gbatemp.net/threads/simple-guide-to-install-cios-on-vwii-backup-nand-and-keys.339890/) and using his starter pack for the remaining sections. Thanks for the awesome guide!)
 
 **Step 1)** Download [this package.](http://www.mediafire.com/?n2zl8v5kn288j9d) (*Updated as of April 29th, 2016*)
 
@@ -116,3 +116,7 @@ And you're done! You can now use USB Loader GX, Wiiflow, CFG USB Loader, all tho
 * If you're installing .wad files (channels, forwarders, games, etc) make sure they are designed to work with vWii first. If you install a wad formatted for a regular Wii console, you *will brick* the vWii.
 
 * Do not to attempt to install custom themes. You *will brick* your vWii.
+
+* Do not attempt to uninstall .wad files unless you know what you're doing. You should be deleting installed wads from the vWii's data management.
+
+* If you want to install Virtual Console games and WiiWare, you need to patch IOS80. [Start here](http://gbatemp.net/threads/patched-ios80-installer-for-vwii-allows-sd-menu-custom-channels.344882/) to look into that. This is dangerous, and if you configure IOS80 incorrectly - you may brick your vWii. 
