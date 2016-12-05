@@ -109,7 +109,7 @@ When prompted to fakesign the ticket or TMD, say No to both.
 
 **Step 8)** Press '**A**' to install and wait for installation to finish. When it's done, Press '**B**' to exit.
 
-And you're done! You can now use USB Loader GX, Wiiflow, CFG USB Loader, all those emulators made for vWii, and everything else.
+You now have the ability to use USB Loader GX, Wiiflow, CFG USB Loader, all those emulators made for vWii, and everything else.
 
 &nbsp;
 
