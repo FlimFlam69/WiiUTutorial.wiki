@@ -52,7 +52,7 @@ Now that we're playing around with the vWii, we should backup the NAND in case a
 
 **Step 3)** Put the SD card into the SD Card slot in your Wii U
 
-**Step 4)** Launch the vWii, and get into the Homebrew Channel.
+**Step 4)** Turn on the Wii U, launch the vWii, and get into the Homebrew Channel.
 
 **Step 5)** Launch 'Dump Mii NAND'
 
@@ -113,6 +113,34 @@ And you're done! You can now use USB Loader GX, Wiiflow, CFG USB Loader, all tho
 
 &nbsp;
 
+## **Patching IOS80**
+
+One last thing... we need to patch the vWii to skip signature checks so we can install virtual console titles, Wiiware titles, and forwarders
+
+---------------------------------------------------------
+
+**Warning:** This could potentially brick your vWii if the installation fails at anytime. Make sure you're installing this patch when you know the power won't go out, or anything like that.
+
+---------------------------------------------------------
+
+**Step 1)** Download this [IOS80 Patcher](http://www.mediafire.com/?457nxn2ow8apb5s) from GBATemp's damysteryman. (Thanks for this!)
+
+**Step 2)** Extract the contents of this download to the root of the SD card. It should contain an 'apps' folder, and an 'src' folder.
+ 
+**Step 3)** Put the SD card into the SD Card slot in your Wii U
+
+**Step 4)** Turn on the Wii U, launch the vWii, and get into the Homebrew Channel.
+
+**Step 5)** Run the 'Patched IOS80 Installer for vWii'.
+
+**Step 6)** A black screen with a big warning will pop up. You can't do anything for 30 seconds. After that 30 seconds, you can press '**A**' to run the installer. It's a very quick installation.
+
+**Step 7)** Once it's done, you can press any button to exit. This will kick you out to the Homebrew Channel. Exit to the system menu.
+
+If you can boot into the system menu, congratulations! You're officially done modding your vWii. Go install some stuff!
+
+&nbsp;
+
 ## **Additional Information**
 
 * If you're installing .wad files (channels, forwarders, games, etc) make sure they are designed to work with vWii first. If you install a wad formatted for a regular Wii console, you *will brick* the vWii.
@@ -120,7 +148,5 @@ And you're done! You can now use USB Loader GX, Wiiflow, CFG USB Loader, all tho
 * Do not to attempt to install custom themes. You *will brick* your vWii.
 
 * Do not attempt to uninstall .wad files unless you know what you're doing. You should be deleting things from the vWii's data management.
-
-* If you want to install Virtual Console games and WiiWare, you need to patch IOS80. [Start here](http://gbatemp.net/threads/patched-ios80-installer-for-vwii-allows-sd-menu-custom-channels.344882/) to look into that. This is dangerous, and if you configure IOS80 incorrectly - you may brick your vWii. 
 
 * Don't install Priiloader, you'll brick your vWii.
