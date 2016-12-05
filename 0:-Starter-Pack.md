@@ -1,7 +1,5 @@
 ## Guide Prep Work: *Making Your Own Starter Pack*
 
-**(Under Construction)**
-
 To prevent everyone from downloading an out-of-date starter pack, I'm going to show you how to make you're own. If you plan on going through the whole guide - this is where you want to start.
 
 If you prefer to have the Starter Pack already done for you, [here it is.](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) Use it with caution, because as I said - it may contain out-of-date software.
