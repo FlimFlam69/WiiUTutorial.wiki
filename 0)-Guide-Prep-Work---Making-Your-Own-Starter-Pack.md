@@ -1,1 +1,35 @@
-Test
+## Guide Prep Work: *Making Your Own Starter Pack*
+
+**(Under Construction)**
+
+To prevent everyone from downloading an out-of-date starter pack, I'm going to show you how to make you're own. If you plan on going through the whole guide - this is where you want to start.
+
+* [Format your SD card to FAT32.](http://www.wikihow.com/Format-an-SD-Card) If the linked method doesn't work for your OS (or if FAT32 isn't listed as an option), you need additional software. /u/LightPrism suggests [fat32format.](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) If you're using a MAC, you might need [something like this.](https://www.sdcard.org/downloads/formatter_4/)
+
+     * **Note:** Windows 10 has a... funny way of formatting devices. If you're on Windows 10, just use [fat32format](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) to prevent future problems.
+
+     * **Note 2:** If you can, use 64kb clusters. If that ends up not working, try 32kb clusters. I've gotten them both working on Wii U, but people have been saying they have better luck with one or the other.
+
+     * **Note 3:** If you have to name your SD card, do not name it "wiiu". It's been reported that this will **not** work for whatever reason. (Thanks /u/unfortunate_timing, I should've added this tidbit a while ago!)
+
+* Create a folder called '**install**' in the root of your SD card.
+
+* Create a folder called '**wiiu**' in the root of your SD card
+
+* Download the latest version of the [Homebrew App Store](https://github.com/vgmoose/hbas/releases). Extract the '**apps**' folder into the '**wiiu**' folder.
+
+* Download the latest version of the [CFW Booter](http://wiiubru.com/appstore/zips/cfwbooter.zip). Extract the '**apps**' folder into the '**wiiu**' folder.
+
+* Download the latest version of the [Haxchi Installer](https://github.com/FIX94/haxchi/releases). Extract the '**haxchi**' folder and '**wiiu'** folder into the root of your SD card.
+
+* Download version 1.4 of the [Homebrew Launcher](https://github.com/dimok789/homebrew_launcher/releases/download/1.4/homebrew_launcher.v1.4.zip). Extract the '**wiiu'** folder into the root of your SD card.
+
+* Download the latest version of the [Dimok's Simple Signature Check Patcher](http://wiiubru.com/appstore/zips/sigpatcher2sysmenu.zip). Extract the '**apps**' folder into the '**wiiu**' folder.
+
+* Download version 1.4 of the [Modified WUP Installer](https://github.com/Yardape8000/wupinstaller/releases). Extract the '**wiiu'** folder into the root of your SD card.
+
+* Download the latest version of [Loadiine](https://github.com/dimok789/loadiine_gx2/releases). Extract the '**wiiu'** folder into the root of your SD card. **(Optional)**
+
+* Download the latest version of [nnupatcher](https://github.com/dibas/nnupatcher-hbl/releases/tag/0.1). Extract the '**nnupatcher'** folder into the '**apps**' folder inside of the '**wiiu**' folder. **(Optional)**
+
+* Download the latest version of [Saviine](https://github.com/Maschell/saviine/releases). Extract the '**wiiu'** folder into the root of your SD card. Save the '**server**' folder elsewhere on your computer. **(Optional)**
