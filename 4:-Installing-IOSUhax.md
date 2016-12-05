@@ -71,7 +71,7 @@ If successful, you won't be booting into the homebrew launcher anymore. It will 
 
 ### Haxchi for redNAND
 
-* *I'm writing this assuming that you have already installed Haxchi and still have the tools that were used. If not, you can extract my [starter pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) to the root of you SD card.*
+* **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
 
 **Step 1)** Put the '[fw.img](https://drive.google.com/open?id=0BzJAGHWBJ_5sejkycGdDemQtc3M)' you downloaded above onto the root of your SD card.
 
