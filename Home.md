@@ -8,6 +8,11 @@ If you have any other questions, check the [F.A.Q.](https://github.com/FlimFlam6
 
 ## **Table of Contents**
 
+### 0) [Starter Pack Setup Guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack)
+If you plan on going through the whole guide, this should be your first stop. This section shows you how to setup your SD card correctly, what software to download, and where said software should go. It is not required to start here, but I would recommend it. This part of the guide contains the following sections:
+
+* **Guide Prep Work:** *Making Your Own Starter Pack*
+
 ### 1) [Blocking Updates From Nintendo](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo)
 
 Before we get started exploiting the Wii U, we should set the console up to block updates from Nintendo. If your Wii U goes above the latest firmware (5.5.1), you may lose your ability to get to the homebrew launcher and all the other fun stuff. This part of the guide contains the following sections:
