@@ -45,27 +45,17 @@ Let's install Haxchi to launch Homebrew from the System Menu!
 
 **Step 2)** You need to download the latest release of the [**Haxchi Installer**](https://github.com/FIX94/haxchi/releases)
 
-* **NOTE:** If you took the time to go through the [starter pack set-up tutorial](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack) you already have the latest release of the Haxchi Installer in the correct directory. You can skip to **Step 5**.
+* **NOTE:** If you took the time to go through the [starter pack set-up tutorial](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack) you already have the latest release of the Haxchi Installer in the correct directory. You can skip to **Step 4**.
 
-**Step 3)** Make a folder in the following directory on your SD card:
+**Step 3)** Extract the 'haxchi' folder and 'wiiu' folder into the root of your SD card.
 
-* SD:\wiiu\apps
+**Step 4)** Put the SD card into the SD Card slot in your Wii U
 
-Name it 'haxchi_installer' or whatever you want it to be called. Put the 'haxchi.elf' you downloaded in the last step in this new folder you just made. Now your SD card should look like this: 
+**Step 5)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method, and launch 'HAXCHI' (or  'haxchi.elf').
 
-* SD:\wiiu\apps\haxchi_installer\haxchi.elf
+**Step 6)** A black screen will appear with the name of the app, and credits on the top. It will automatically detect compatible Haxchi titles installed on your Wii U's internal storage. Select the game and press '**A**'.
 
-**Step 4)** Unzip the contents of the 'haxchi.zip' into the root directory of your SD card.
-
-* SD:\haxchi
-
-**Step 5)** Put the SD card into the SD Card slot in your Wii U
-
-**Step 6)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method, and launch 'HAXCHI' (or  'haxchi.elf').
-
-**Step 7)** A black screen will appear with the name of the app, and credits on the top. It will automatically detect compatible Haxchi titles installed on your Wii U's internal storage. Select the game and press '**A**'.
-
-**Step 8)** It will give you a message that reads:
+**Step 7)** It will give you a message that reads:
 
 > This will install Haxchi. To remove it you have to delete and re-install the game. If you are sure press A, else press HOME.
 
