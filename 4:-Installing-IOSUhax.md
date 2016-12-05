@@ -41,8 +41,6 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 ### Haxchi for Dimok's Simple Signature Check Patcher
 
-* **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
-
 **Step 1)** Make a folder in the following directory on your SD card:
 
 * SD:\wiiu\apps
