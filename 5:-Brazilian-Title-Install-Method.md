@@ -84,7 +84,7 @@ I'm assuming you've already followed the '*Kernel Exploit Prep Work: Setting up 
 
 * **NOTE:** If you are trying to install an eShop, Virtual Console, or DLC title, you need to be running the IOSUhax we configured in [the last section.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax) It will not work otherwise.
 
-**Step 8)** Launch 'WUP Installer Mod'
+**Step 8)** Launch '**WUP Installer - Mod**'
 
 **Step 9)** You'll see a black screen with white text. Pressing A will install your game onto the system memory, and pressing X will install your game to your USB HDD. Read the below note first, and then press one of those buttons depending on what you want to do.
 
