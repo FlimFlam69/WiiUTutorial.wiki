@@ -36,5 +36,5 @@ If you prefer to have the Starter Pack already done for you, [here it is.](https
 
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
-## *Continue to [Blocking Updates From Nintendo](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit)*
+## *Continue to [Blocking Updates From Nintendo](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo)*
 
