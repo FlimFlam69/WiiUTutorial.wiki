@@ -45,7 +45,7 @@ Let's install Haxchi to launch Homebrew from the System Menu!
 
 * **NOTE:** If you took the time to go through the [starter pack set-up tutorial](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), you already have the necessary software required in the correct directories. You can skip to **Step 4**.
 
-**Step 3)** Extract the 'haxchi' folder and 'wiiu' folder into the root of your SD card.
+**Step 3)** Extract the '**haxchi**' folder and '**wiiu**' folder into the root of your SD card.
 
 **Step 4)** Put the SD card into the SD Card slot in your Wii U
 
