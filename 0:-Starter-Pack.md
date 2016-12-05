@@ -33,3 +33,8 @@ If you prefer to have the Starter Pack already done for you, [here it is.](https
 * **(Optional)** Download the latest version of [**nnupatcher**](https://github.com/dibas/nnupatcher-hbl/releases/tag/0.1). Extract the '**nnupatcher'** folder into the '**apps**' folder inside of the '**wiiu**' folder.
 
 * **(Optional)** Download the latest version of [**Saviine**](https://github.com/Maschell/saviine/releases). Extract the '**wiiu'** folder into the root of your SD card. Save the '**server**' folder elsewhere on your computer.
+
+&nbsp;
+## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
+## *Continue to [Blocking Updates From Nintendo](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit)*
+
