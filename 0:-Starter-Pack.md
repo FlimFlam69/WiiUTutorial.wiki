@@ -18,7 +18,7 @@ If you prefer to have the Starter Pack already done for you, [here it is.](https
 
 * Create a folder called '**wiiu**' in the root of your SD card
 
-* Download the latest version of the [Homebrew App Store](https://github.com/vgmoose/hbas/releases). Extract the '**apps**' folder into the '**wiiu**' folder.
+* Download the latest version of the [**Homebrew App Store**](https://github.com/vgmoose/hbas/releases). Extract the '**apps**' folder into the '**wiiu**' folder.
 
 * Download the latest version of the [CFW Booter](http://wiiubru.com/appstore/zips/cfwbooter.zip). Extract the '**apps**' folder into the '**wiiu**' folder.
 
