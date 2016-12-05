@@ -4,7 +4,7 @@
 
 To prevent everyone from downloading an out-of-date starter pack, I'm going to show you how to make you're own. If you plan on going through the whole guide - this is where you want to start.
 
-If you prefer to have the Starter Pack already done for you, here it is. Use it with caution, as it might contain out-of-date software.
+If you prefer to have the Starter Pack already done for you, [here it is.](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) Use it with caution, as it might contain out-of-date software.
 
 * [Format your SD card to FAT32.](http://www.wikihow.com/Format-an-SD-Card) If the linked method doesn't work for your OS (or if FAT32 isn't listed as an option), you need additional software. /u/LightPrism suggests [fat32format.](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) If you're using a MAC, you might need [something like this.](https://www.sdcard.org/downloads/formatter_4/)
 
