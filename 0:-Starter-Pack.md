@@ -4,7 +4,7 @@ To prevent everyone from downloading an out-of-date starter pack, I'm going to s
 
 If you prefer to have the Starter Pack already done for you, [here it is.](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) Use it with caution, because as I said - it may contain out-of-date software.
 
-* [Format your SD card to FAT32.](http://www.wikihow.com/Format-an-SD-Card) If the linked method doesn't work for your OS (or if FAT32 isn't listed as an option), you need additional software. /u/LightPrism suggests [fat32format.](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) If you're using a MAC, you might need [something like this.](https://www.sdcard.org/downloads/formatter_4/)
+* [**Format your SD card to FAT32.**](http://www.wikihow.com/Format-an-SD-Card) If the linked method doesn't work for your OS (or if FAT32 isn't listed as an option), you need additional software. /u/LightPrism suggests [fat32format.](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) If you're using a MAC, you might need [something like this.](https://www.sdcard.org/downloads/formatter_4/)
 
      * **Note:** Windows 10 has a... funny way of formatting devices. If you're on Windows 10, just use [fat32format](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) to prevent future problems.
 
