@@ -35,7 +35,7 @@ Above, I've linked you to Dimok's Simple Signature Check Patcher and a pre-compi
 
 In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-Haxchi), we installed Haxchi and it was configured by default to load the Homebrew Launcher. We're going to change that to load into either [Dimok's Simple Signature Check Patcher](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax#haxchi-for-dimoks-simple-signature-check-patcher) or [redNAND](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax#haxchi-for-rednand) (whatever you chose).
 
-* *I'm writing this assuming that you have already installed Haxchi and still have the tools that were used. If not, take the time to set up your SD card as instructed by the [starter pack set-up guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack).*
+* *I'm writing this assuming that you have already installed Haxchi and still have the tools that were used. If not, take the time to set up your SD card with the Haxchi Installer as instructed by the [starter pack set-up guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack).*
 
 &nbsp;
 
