@@ -7,7 +7,7 @@ So, you're looking for eShop access with update blocking procedures on? That's w
 
 **Step 1)** Download the latest [nnupatcher](https://github.com/dibas/nnupatcher-hbl/releases/tag/0.1). 
 
-* **Note:** If you've already downloaded my [Starter Pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sOXdIUU9XeF9HUTA) from the *Setting up Your SD Card* section, then you already have nnupatcher. You can skip to **Step 4**.
+* **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 4**
 
 **Step 2)** Set things up in the SD card like this:
 
