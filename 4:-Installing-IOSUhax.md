@@ -57,7 +57,7 @@ Name it 'sigpatcher2sysmenu'. Put the 'sign_patcher.elf' you downloaded in the l
 
 **Step 4)** Put the SD card into the SD Card slot in your Wii U.
 
-**Step 5)** Run Haxchi to get into the Homebrew Launcher.
+**Step 5)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method. (If you've been following the guide up until this point, yous should be able to use Haxchi to get to the Homebrew Launcher.)
 
 **Step 6)** Run the Haxchi Installer
 
@@ -83,7 +83,7 @@ If successful, you won't be booting into the homebrew launcher anymore. It will 
 
 **Step 5)** Put the SD card into the SD Card slot in your Wii U.
 
-**Step 6)** Run Haxchi to get into the Homebrew Launcher.
+**Step 6)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method. (If you've been following the guide up until this point, yous should be able to use Haxchi to get to the Homebrew Launcher.)
 
 **Step 7)** Run the Haxchi Installer
 
