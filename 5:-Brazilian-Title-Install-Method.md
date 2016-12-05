@@ -109,18 +109,13 @@ If everything went well, you'll see your new game installed on the menu ready to
 * Websites where they provide these things for you
 * Copyrighted content in general
 
-> **Did you know you can make games that weren't on the eShop installable using DiscU?**
-
-* Yes I do. I'll be adding that in once I find WUD files to play with.
-
-
 > I installed an eShop, Virtual Console, or a DLC title and it's not working. Help!
 
 * You need to configure and run IOSUhax before installing or even running the game from the system menu.
 
 > Can I install an eShop, Virtual Console, or a DLC title if I already bought it?
 
-* You can, just as long as it's **not** fake signed. It might screw up other things if you do.
+* You absolutely can, as long as you've already bought it. If not, you have to be running IOSuhax from the last section.
 
 > **I get this error in WUP Installer: 0xFFFBF440. What does this mean?**
 
