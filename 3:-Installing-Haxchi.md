@@ -43,9 +43,9 @@ Let's install Haxchi to launch Homebrew from the System Menu!
 
 * **NOTE 4:** If you don't already own one of these games, you need to remove any kind of update-blocking precautions you may be using to access the eShop. Once you're done, make sure to reapply update-blocking precautions.
 
-**Step 2)** You need to download the latest releases of 'haxchi.elf' and 'haxchi.zip' [here.](https://github.com/FIX94/haxchi/releases)
+**Step 2)** You need to download the latest release of the [**Haxchi Installer**](https://github.com/FIX94/haxchi/releases)
 
-* **NOTE:** If you downloaded my [starter pack](https://drive.google.com/open?id=0BzJAGHWBJ_5sZzlqMVdGRmExeEk) and extracted all **3** folders to the root of the SD card, you already have the latest releases of 'haxchi.elf' and 'haxchi.zip'. You can skip to **Step 5**.
+* **NOTE:** If you took the time to go through the [starter pack set-up tutorial](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack) you already have the latest release of the Haxchi Installer in the correct directory. You can skip to **Step 5**.
 
 **Step 3)** Make a folder in the following directory on your SD card:
 
