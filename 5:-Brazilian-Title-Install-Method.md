@@ -62,7 +62,7 @@ And that's it! Onto **Phase 3**.
 
 I'm assuming you've already followed the '*Kernel Exploit Prep Work: Setting up Your SD Card*' guide from above.
 
-**Step 1)** Download the latest [Modified WUP Installer](https://github.com/Yardape8000/wupinstaller/releases)
+**Step 1)** Download the latest [**Modified WUP Installer**](https://github.com/Yardape8000/wupinstaller/releases)
 
 * **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 4**
  
