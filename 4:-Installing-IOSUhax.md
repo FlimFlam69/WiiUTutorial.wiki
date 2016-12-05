@@ -6,7 +6,7 @@ IOSUhax let's us do a lot of things. For advanced users, this is a great tool to
 
 So let's get down to it. We can either go one of two ways with this: 
 
-### [Dimok's Simple Signature Check Patcher](http://www96.zippyshare.com/v/y4nR0uy8/file.html)
+### [Dimok's Simple Signature Check Patcher](http://wiiubru.com/appstore/zips/sigpatcher2sysmenu.zip)
 This uses IOSUhax to patch the system menu (sysNAND) so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions. Games that don't match your Wii U's region will also run!
 
 * If you have already took the time to go through my [starter pack set-up guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you already have the latest version of Dimok's Simple Signature Check Patcher.
