@@ -1,1 +1,9 @@
-Test
+## Guide Updates
+
+* Instead of running IOSUhax CFW, we're going to be running Dimok's Simple Signature Check Patcher from now on. Also, I've updated the starter pack to include all the tools used throughout the guide. If you read it, I emphasize using the starter pack more. This makes the process way faster, as in, if you have used the starter pack - you can skip steps. I'm going through the guide now for any *glaring* inconsistencies, but nothing else will majorly change. I'm hoping to work in the official HBL title at some point.
+
+* The IP address for DNS-U changed so make sure you've tweeked your Wii U internet connection settings with this new information.
+
+* It's been a long time coming, but I've finally written a vWii guide. Everything from installing the Homebrew Channel to installing a patched IOS80 is outlined in the guide.
+
+* As per suggestion, I've added an extra section on making your own **Starter Pack.** This should prevent users from accidentally using outdated software.
