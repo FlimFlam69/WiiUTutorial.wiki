@@ -4,9 +4,9 @@
 
 Your Wii U is in no danger if you decide to run an exploit. This is a very safe procedure, and a relatively simple one at that. Were not soldering anything, or preforming kind of hardware mods; all you need is an **SD card**, your **computer** (with the ability to write to an SD card), the **internet** (with a wireless router), and a **Wii U**.
 
-If you have any other questions, check the [F.A.Q.](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-Frequently-Asked-Questions) first before you ask in the Q&A thread! I will try my best to answer any questions.
+If you have any other questions, check the [**F.A.Q.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-Frequently-Asked-Questions) first before you ask in the Q&A thread! I will try my best to answer any questions.
 
-If you're a returning user, [check this section](https://github.com/FlimFlam69/WiiUTutorial/wiki/Guide-Updates) to see what exactly has been updated!
+If you're a returning user, [**check this section**](https://github.com/FlimFlam69/WiiUTutorial/wiki/Guide-Updates) to see what exactly has been updated!
 * *Last updated: 12/5/2016*
 
 ## **Table of Contents**
