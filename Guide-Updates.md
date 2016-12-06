@@ -1,6 +1,6 @@
 The most recent updates are closer to the top of the page.
 
-* The F.A.Q. and the "And Other Various Things..." section will be included on the /r/WiiUHacks subreddit soon, which means they won't be hosted here much longer. The guide's focus is to get you from a clean 5.5.1 Wii U to a console that can do whatever we want it to.
+* The **"F.A.Q."** and the **"And Other Various Things..."" section will be included on the /r/WiiUHacks subreddit soon, which means they won't be hosted here much longer. The guide's focus is to get you from a clean 5.5.1 Wii U to a console that can do whatever we want it to.
 
 * As per suggestion, I've added an extra section on making your own **Starter Pack.** This should prevent users from accidentally using outdated software.
 
