@@ -6,6 +6,8 @@ Your Wii U is in no danger if you decide to run an exploit. This is a very safe 
 
 If you have any other questions, check the [F.A.Q.](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-Frequently-Asked-Questions) first before you ask in the Q&A thread! I will try my best to answer any questions.
 
+If you're a returning user, [check this page]() to see what exactly has been updated!
+
 ## **Table of Contents**
 
 ### 0) [Starter Pack Setup](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack)
