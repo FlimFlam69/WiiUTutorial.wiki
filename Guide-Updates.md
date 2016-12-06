@@ -9,3 +9,6 @@ The most recent updates are closer to the top of the page.
 * The IP address for DNS-U changed so make sure you've tweeked your Wii U internet connection settings with this new information.
 
 * Instead of running IOSUhax CFW, we're going to be running Dimok's Simple Signature Check Patcher from now on. Also, I've updated the starter pack to include all the tools used throughout the guide. If you read it, I emphasize using the starter pack more. This makes the process way faster, as in, if you have used the starter pack - you can skip steps. I'm going through the guide now for any *glaring* inconsistencies, but nothing else will majorly change. I'm hoping to work in the official HBL title at some point.
+
+&nbsp;
+## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
