@@ -1,5 +1,3 @@
-## Guide Updates
-
 The most recent updates are closer to the top of the page.
 
 * As per suggestion, I've added an extra section on making your own **Starter Pack.** This should prevent users from accidentally using outdated software.
