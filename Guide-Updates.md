@@ -4,6 +4,6 @@
 
 * The IP address for DNS-U changed so make sure you've tweeked your Wii U internet connection settings with this new information.
 
-* It's been a long time coming, but I've finally written a vWii guide. Everything from installing the Homebrew Channel to installing a patched IOS80 is outlined in the guide.
+* It's been a long time coming, but I've finally written a vWii guide. Everything from installing the Homebrew Channel to installing a patched IOS80 has been outlined.
 
 * As per suggestion, I've added an extra section on making your own **Starter Pack.** This should prevent users from accidentally using outdated software.
