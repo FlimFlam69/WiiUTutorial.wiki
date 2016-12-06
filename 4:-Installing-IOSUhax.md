@@ -120,59 +120,6 @@ If you prefer to keep Haxchi as a way to boot the Homebrew Launcher, than you ca
 And it'll boot you right into redNAND!
 
 &nbsp;
- 
-## Compiling IOSUhax
-
-* *This is written with the assumption that you are running Windows.*
-* *If you're using the above methods to use IOSUHax, this step is not required. This is only for people who prefer to independently compile CFW or redNAND.*
-
-Right off the bat, I want to let everyone know that I am basically retelling [FIX94's guide on building IOSUhax](http://gbatemp.net/threads/building-iosuhax-on-windows.447023/). Not only has he done so much for the scene, he has also done a very good job at explaining how to compile IOSUhax. If you would like to go check out his guide, I've already linked you to the original thread two sentences ago. If you like the format I've been writing this guide in, keep reading!
-
-**Step 1)** [Download & Install Python 2.7.](https://www.python.org/ftp/python/2.7.12/python-2.7.12.msi) Before installation, you will see a window with the text, "Customize Python 2". In that window you'll see a scrollable box. Navigate to the very bottom until you see a box that says '**Add python.exe to PATH**'. Make sure that checkbox is clicked/ checked, and you can proceed with the installation.
-
-* **NOTE:** This process (in particular) will work with [Python 3.5](https://www.python.org/ftp/python/3.5.2/python-3.5.2.exe) as well if you already have that installed. You just need to find and enable the '**Add Python 3.5 to PATH**' function if you didn't do that.
-
-**Step 2)** Open a command prompt. 
-* You can do this by using the Windows + R shortcut for 'Run'. A textbox should appear, type 'cmd' and hit enter.
-* You can also hit the 'Start' button in Windows and find 'Run' that way. A textbox should appear, type 'cmd' and hit enter.
-
-**Step 3)** If you installed Python 2.7 from the provided link from **Step 1**, copy and paste the following into the command prompt using the CTRL+C and CTRL+V commands.
-
-> pip install --use-wheel --no-index --find-links=https://bitbucket.org/alexandrul/wheels/downloads/pycrypto-2.6.1-cp27-none-win32.whl pycrypto
-
-This will install pycrypto automatically to your computer. You can close the command prompt now.
-
-**Step 4)** [Download the devkitpro updater.](https://sourceforge.net/projects/devkitpro/files/latest/download) When you initiate the install, you'll come to a window that gives you a bunch of options of what to install. You can uncheck everything *except* for **Minimal System** and **devkitARM**. After that, proceed with the installation until it's finished.
-
-**Step 5)** [Download FIX94's pre-compiled armips.](https://mega.nz/#!Mw5UVTTB!8DFGcSAj5APcYy6nJrwXdLiDITTCJT8xKXAqepXEU-w) Place 'armips.exe' in the following directory:
-
-* C:\devkitPro\msys\bin
-
-**Step 6)** [Download dimok's fork of IOSUhax.](https://github.com/dimok789/iosuhax) (Click on 'Clone or Download' and then click 'Download ZIP') Extract the contents of this zip into an empty directory, but make sure the directory's name does not contain any empty spaces. For example:
-
-* 'C:\my folder\iosuhax' is **INCORRECT**
-* 'C:\my_folder\iosuhax' is **CORRECT**
-
-**Step 7)** In the directory you just unzipped IOSUhax to, go into the 'bin' folder. Right-click the 'getfwimg.py' file and under the new 'Edit with IDLE' option, click 'Edit with IDLE'.
-
-**Step 8)** Towards the top of the editable notepad-like window that pops up, you will see (on lines 5 and 6 from the top) this:
->wiiu_common_key = "you have to insert this yourself"
-
->starbuck_ancast_key = "you have to insert this yourself"
-
-Within those parenthesis, enter in the Wii U Common Key and Starbuck Ancast Key. When you're done, click on 'File', then 'Save'. You can now exit this window.
-
-* **NOTE:** Sharing/ Linking to these keys on /r/WiiUHacks will result in a ban, no exceptions. You can find these keys with a simple Google search.  
-
-**Step 9)** Get to the root directory of the folder you extracted IOSUhax to. Hold the 'Shift' key and right-click somewhere in empty space of the folder. Select, 'Open command Window Here'. A command prompt will pop up.
-
-**Step 10)** Type in one of the following commands:
-* **'make cfw'** will compile a fw.img for custom firmware
-* **'make'** will compile a fw.img for redNAND
-
-Either command will give you a compiled 'fw.img' in the root directory.
-
-&nbsp;
 
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
 ## *Continue to [Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Brazilian-Title-Install-Method)*
