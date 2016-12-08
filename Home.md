@@ -90,3 +90,5 @@ vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very m
 * Additional Information
 
 ### 8) [Frequently Asked Questions](https://github.com/FlimFlam69/WiiUTutorial/wiki/8:-Frequently-Asked-Questions)
+
+**Note:** I will continue to update this section on the [/r/WiiUHacks Wiki.](https://www.reddit.com/r/WiiUHacks/wiki/index)
