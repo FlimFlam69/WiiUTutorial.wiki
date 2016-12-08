@@ -63,7 +63,17 @@ This part of the guide contains the following sections:
    * **Phase 3:** Setting up the SD card and Installing our Game
    * Additional Notes
    
-### 6) [And Other Various Things...](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-And-Other-Various-Things...)
+### 6) [vWii Modding](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-vWii-Modding)
+
+vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very moddable, and the methods we use today have changed a little bit! It's much more painless than what it used to be from a couple of years ago, and I've written this section to make it as easy as possible! This part of the guide contains the following sections:
+
+* Wuphax - Installing the Homebrew Channel
+* Dumping the vWii's NAND
+* IOS One-by-One Dumping (Optional)
+* cIOS Installation
+* Additional Information
+
+### 7) [And Other Various Things...](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-And-Other-Various-Things...)
 
 **Note:** I will continue to update this section on the [/r/WiiUHacks Wiki.](https://www.reddit.com/r/WiiUHacks/wiki/index)
 
@@ -78,16 +88,6 @@ In this section, we'll be exploring miscellaneous procedures that will either so
    * Games Won't Show up in Loadiine
    * Virtual Console Manual Crash Fix
    * Importing and Exporting DS Saves from VC
-
-### 7) [vWii Modding](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-vWii-Modding)
-
-vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very moddable, and the methods we use today have changed a little bit! It's much more painless than what it used to be from a couple of years ago, and I've written this section to make it as easy as possible! This part of the guide contains the following sections:
-
-* Wuphax - Installing the Homebrew Channel
-* Dumping the vWii's NAND
-* IOS One-by-One Dumping (Optional)
-* cIOS Installation
-* Additional Information
 
 ### 8) [Frequently Asked Questions](https://github.com/FlimFlam69/WiiUTutorial/wiki/8:-Frequently-Asked-Questions)
 
