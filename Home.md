@@ -73,7 +73,7 @@ vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very m
 * cIOS Installation
 * Additional Information
 
-### 7) [And Other Various Things...](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-And-Other-Various-Things...)
+### 7) [And Other Various Things...](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-And-Other-Various-Things...)
 
 **Note:** I will continue to update this section on the [/r/WiiUHacks Wiki.](https://www.reddit.com/r/WiiUHacks/wiki/index)
 
