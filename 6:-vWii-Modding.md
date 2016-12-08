@@ -4,6 +4,8 @@ vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very m
 
 The first thing we have to do is get the Homebrew Channel onto the vWii. Wuphax is the simplest tool to do that with, but we have to run it through the Wii U first. *Just to be clear, this will not work if you're running on redNAND.*
 
+* **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 4**
+
 **Step 1)** Download the latest [wuphax.elf.](https://github.com/FIX94/wuphax/releases)
 
 **Step 2)** Make a folder in the following directory on your SD card:
@@ -12,7 +14,7 @@ The first thing we have to do is get the Homebrew Channel onto the vWii. Wuphax 
 
 Name it 'wuphax' or whatever you want it to be called. Put the 'wuphax.elf' you downloaded in the last step in this new folder you just made. Now your SD card should look like this: 
 
-* SD:\wiiu\apps\wuphax\wuphax.elf.elf
+* SD:\wiiu\apps\wuphax\wuphax.elf
 
 **Step 3)** Download the latest [Hackmii Installer.](https://bootmii.org/get.php?file=hackmii_installer_v1.2.zip&key=4b63af570211c78d03b1fe73e14bc7be02709b33) Take the '**boot.elf**' from this download and place it into the root of your SD card.
 
