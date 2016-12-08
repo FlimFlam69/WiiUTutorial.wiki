@@ -10,7 +10,7 @@ If you prefer to have the Starter Pack already done for you, [here it is.](https
 
      * **Note 2:** If you can, use 64kb clusters. If that ends up not working, try 32kb clusters. I've gotten them both working on Wii U, but people have been saying they have better luck with one or the other.
 
-     * **Note 3:** If you have to name your SD card, do not name it "wiiu". It's been reported that this will **not** work for whatever reason. (Thanks /u/unfortunate_timing, I should've added this tidbit a while ago!)
+     * **Note 3:** If you have to name your SD card, do not name it "wiiu". It's been reported that this will **not** work for whatever reason.
 
 * Create a folder called '**install**' in the root of your SD card.
 
