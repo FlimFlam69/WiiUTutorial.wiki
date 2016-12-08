@@ -94,7 +94,7 @@ I'm assuming you've already followed the '*Kernel Exploit Prep Work: Setting up 
 
 If everything went well, you'll see your new game installed on the menu ready to be played! You can make sure it installed into the correct directory by checking where it has installed in 'System Settings' under 'Data Management.'
 
-* **NOTE:** Again, if you're trying to install/ run an eShop, Virtual Console, or DLC - you need to be running IOSUhax. This means that every time you reboot the system, you have to run IOSUhax again to install/ run/ play any kind of eShop, Virtual Console, out of region game, or DLC that you installed.
+* **NOTE:** Again, if you're trying to install/ run an eShop, Virtual Console, or DLC title - you need to be running IOSUhax. This means that every time you reboot the system, you have to run IOSUhax again to install/ run/ play any kind of eShop, Virtual Console, out of region game, or DLC that you installed.
 
 &nbsp;
 
