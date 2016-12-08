@@ -82,7 +82,7 @@ I'm assuming you've already followed the '*Kernel Exploit Prep Work: Setting up 
 
 **Step 7)** Get into the homebrew launcher with your preferred method.
 
-* **NOTE:** If you are trying to install an eShop, Virtual Console, or DLC title, you need to be running the IOSUhax we configured in [the last section.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax) It will not work otherwise.
+* **NOTE:** If you are trying to install/ run an eShop, Virtual Console, or DLC title, you need to be running the IOSUhax we configured in [the last section.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax) It will not work otherwise.
 
 **Step 8)** Launch '**WUP Installer - Mod**'
 
@@ -93,6 +93,8 @@ I'm assuming you've already followed the '*Kernel Exploit Prep Work: Setting up 
 **Step 10)** It'll tell you when it's done with the installation. When it is, press the home button. This will bring you back to the homebrew launcher. From here, get back to the Wii U main menu.
 
 If everything went well, you'll see your new game installed on the menu ready to be played! You can make sure it installed into the correct directory by checking where it has installed in 'System Settings' under 'Data Management.'
+
+**NOTE:** Again, if you're trying to install/ run an eShop, Virtual Console, or DLC - you need to be running IOSUhax. This means that every time you reboot the system, you have to run IOSUhax again to install/ run/ play any kind of eShop, Virtual Console, out of region game, or DLC that you installed.
 
 &nbsp;
 
