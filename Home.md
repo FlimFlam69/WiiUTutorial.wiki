@@ -90,5 +90,3 @@ In this section, we'll be exploring miscellaneous procedures that will either so
    * Importing and Exporting DS Saves from VC
 
 ### 8) [Frequently Asked Questions](https://github.com/FlimFlam69/WiiUTutorial/wiki/8:-Frequently-Asked-Questions)
-
-**Note:** I will continue to update this section on the [/r/WiiUHacks Wiki.](https://www.reddit.com/r/WiiUHacks/wiki/index)
