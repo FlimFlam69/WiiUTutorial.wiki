@@ -1,1 +1,1 @@
-If you appreciate this guide, [I accept donations](paypal.me/FlimFlam69) :)
+If you appreciate this guide, [I accept donations](https://www.paypal.me/FlimFlam69) :)
