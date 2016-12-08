@@ -28,6 +28,8 @@ If you prefer to have the Starter Pack already done for you, [here it is.](https
 
 * Download the latest version of the [**Modified WUP Installer**](https://github.com/Yardape8000/wupinstaller/releases). Extract the '**wiiu'** folder into the root of your SD card.
 
+* Download the latest version of the [**WUPhax**](http://wiiubru.com/appstore/zips/wuphax.zip). Extract the '**apps**' folder into the '**wiiu**' folder.
+
 * **(Optional)** Download the latest version of [**Loadiine**](https://github.com/dimok789/loadiine_gx2/releases). Extract the '**wiiu'** folder into the root of your SD card.
 
 * **(Optional)** Download the latest version of [**nnupatcher**](https://github.com/dibas/nnupatcher-hbl/releases/tag/0.1). Extract the '**nnupatcher'** folder into the '**apps**' folder inside of the '**wiiu**' folder.
