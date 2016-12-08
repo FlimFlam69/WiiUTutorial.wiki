@@ -65,6 +65,8 @@ This part of the guide contains the following sections:
    
 ### 6) [And Other Various Things...](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-And-Other-Various-Things...)
 
+**Note:** I will continue to update this section on the [/r/WiiUHacks Wiki.](https://www.reddit.com/r/WiiUHacks/wiki/index)
+
 In this section, we'll be exploring miscellaneous procedures that will either solve some problems, or enhance the overall user experience. This part of the guide contains the following sections:
    
    * nnupatcher: eShop Access with Dualhax/ Router URL Blocking
