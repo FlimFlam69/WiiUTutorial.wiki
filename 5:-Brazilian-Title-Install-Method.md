@@ -150,4 +150,4 @@ If everything went well, you'll see your new game installed on the menu ready to
 
 &nbsp;
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
-## *Continue to ['And Other Various Things...'](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-And-Other-Various-Things...)*
+## *Continue to [vWii Modding](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-vWii-Modding)*
