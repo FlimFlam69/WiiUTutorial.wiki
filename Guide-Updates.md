@@ -4,7 +4,7 @@ The most recent updates are closer to the top of the page.
 
 * A coldboothax installer was released and I'm a little hesitant to write a guide about it. If the Wii U updates while coldboothax is on, then the Wii U might brick.
 
-* The [**F.A.Q.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/8:-Frequently-Asked-Questions) and the [**And Other Various Things...**](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-And-Other-Various-Things...) section will be included on the [/r/WiiUHacks](https://www.reddit.com/r/WiiUHacks/wiki/index) wiki, which means they won't be hosted here much longer. The guide's focus is to get you from a clean 5.5.1 Wii U to a console booting IOSUhax, so we can install whatever we want. Other topics will be included in the wiki from now on.
+* The [**F.A.Q.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/8:-Frequently-Asked-Questions) and the [**And Other Various Things...**](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-And-Other-Various-Things...) section will be included on the [/r/WiiUHacks](https://www.reddit.com/r/WiiUHacks/wiki/index) wiki, which means they won't be updated here much longer. The guide's focus is to get you from a clean 5.5.1 Wii U to a console booting IOSUhax, so we can install whatever we want. Other topics will be included in the wiki from now on.
 
 * As per suggestion, I've added an extra section on making your own **Starter Pack.** This should prevent users from accidentally using outdated software.
 
