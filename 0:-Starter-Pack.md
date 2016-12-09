@@ -30,7 +30,7 @@ If you prefer to have the Starter Pack already done for you, [here it is.](https
 
 * Download the latest version of the [**WUPhax**](http://wiiubru.com/appstore/zips/wuphax.zip). Extract the '**apps**' folder into the '**wiiu**' folder.
 
-* Download the latest [**Hackmii Installer**](https://bootmii.org/get.php?file=hackmii_installer_v1.2.zip&key=6c8381d3ecd3c93103dcfb2aa9d9d67490b5c5be). Take the '**boot.elf**' from this download and place it into the root of your SD card.
+* Download the latest [**Hackmii Installer**](https://bootmii.org/get.php?file=hackmii_installer_v1.2.zip&key=6c8381d3ecd3c93103dcfb2aa9d9d67490b5c5be). Take the '**boot.elf**' from the '**hackmii_installer_v1.2**' folder and place it into the root of your SD card.
 
 * **(Optional)** Download the latest version of [**Loadiine**](https://github.com/dimok789/loadiine_gx2/releases). Extract the '**wiiu'** folder into the root of your SD card.
 
