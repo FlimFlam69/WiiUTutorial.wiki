@@ -9,14 +9,14 @@ If you have been following the guide up until now, we can now run IOSuhax from t
 
 Coldboothax is dangerous. If things aren't setup correctly before we move on, **this will** brick your console. Make sure you have done the following:
 
-* Haxchi is functional. 
+* **Haxchi is functional.** 
      * It doesn't matter what it's currently booting to. If it boots any kind of homebrew (Homebrew Launcher, Dimok's Sig-patcher, redNAND, etc) then you're good.
 
-* Haxchi is on your internal memory/ sysNAND.
+* **Haxchi is on your internal memory/ sysNAND.**
      * This means that your Haxchi title should be on your Wii U. If it is on USB, it will not work.
 
-* Haxchi is in a safe place.
-     * After the process is done, you need to make sure Haxchi **does not get deleted** or moved. If you delete Haxchi, you will brick your Wii U.
+* **Haxchi is in a safe place.**
+     * After the process is done, you need to make sure Haxchi **does not get deleted** or moved. If you move or delete Haxchi, you will brick your Wii U.
 
 * Don't update your Wii U. Take every precaution listed [**in this section.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo) If your Wii U happens to update, you will brick.
 
@@ -66,3 +66,17 @@ Move the arrow down to the '**Autoboot**' option. Press '**A**" until it looks l
 **Step 11)** Now select '**Boot fw.img on SD Card**' and press '**A**'.
 
 This will bring you to the system menu, but will have booted the CFW on your SD card. If you reboot your Wii U, it will automaticly know to boot the fw.img on your SD card. Congratulations, you've installed Coldboothax Haxchi! 
+
+---------------------------------------------
+### **BRICK WARNING**
+
+To emphasize, you can still brick your Wii U.
+
+* **Make sure the Coldboot Haxchi title is in a safe place.**
+     * You need to make sure Haxchi **does not get deleted** or **moved.** If you move or delete Haxchi, you will brick your Wii U.
+
+* Don't update your Wii U. Take every precaution listed [**in this section.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo) If your Wii U happens to update, you will brick.
+
+I am no way responsible if you brick your Wii U.
+
+---------------------------------------------
