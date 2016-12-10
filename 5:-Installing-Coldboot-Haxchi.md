@@ -123,7 +123,26 @@ At this point, it won't be auto-booting the image on the root of your SD card. C
 
 ## Restoring Haxchi
 
-After uninstalling Coldboot Haxchi, you will still be able to access the title and still see the Coldboot Haxchi menu. At this point, the menu is pretty pointless so you probably want to make this title useful again and restore normal Haxchi functions.
+After uninstalling Coldboot Haxchi, you will still be able to access the title and still see the Coldboot Haxchi menu. At this point, the menu is pretty pointless so you probably want to make this title useful again and restore normal Haxchi functions. **ONLY** when you have [**uninstalled Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi#coldboothax-uninstalling-coldboot-haxchi), use this guide.
 
-**ONLY** when you have [**uninstalled Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi#coldboothax-uninstalling-coldboot-haxchi), go back to [this section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-Haxchi) and start from **Step 5** - assuming you still have everything configured on your SD card from that section.
+**Step 1)** You need to download the latest release of the [**Haxchi Installer**](https://github.com/FIX94/haxchi/releases)
+
+* **NOTE:** If you took the time to go through the [starter pack set-up tutorial](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), you already have the necessary software required in the correct directories. You can skip to **Step 4**.
+
+**Step 2)** Extract the '**haxchi**' folder and '**wiiu**' folder into the root of your SD card.
+
+**Step 3)** Put the SD card into the SD Card slot in your Wii U
+
+**Step 4)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method, and launch the '**Haxchi Installer**'.
+
+**Step 5)** A black screen will appear with the name of the app, and credits on the top. It will automatically detect compatible Haxchi titles installed on your Wii U's internal storage. Select the game and press '**A**'.
+
+**Step 6)** It will give you a message that reads:
+
+> This will install Haxchi. To remove it you have to delete and re-install the game. If you are sure press A, else press HOME.
+
+Press '**A**' to install Haxchi.
+
+This will proceed to install Haxchi, and it will then reboot to the system menu. Congratulations, you've restored Haxchi!
+
 &nbsp;
