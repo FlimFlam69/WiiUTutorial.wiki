@@ -45,3 +45,7 @@ If you've double checked everything in the above section, then we're ready to go
 **Step 5)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method.
 
 **Step 6)** Boot **CBHC - Coldboot Haxchi Installer.**
+
+**Step 7)** Select the Haxchi title you wish to use. Press '**A**'.
+
+**Step 8)** Text with a few options will appear, a long with a warning. Read this warning, and press '**A**' to install Coldboot Haxchi.
