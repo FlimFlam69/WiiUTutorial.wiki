@@ -1,5 +1,7 @@
 The most recent updates are closer to the top of the page.
 
+* Added a section on [Coldboothax](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi). Please read all of the brick warnings and be careful.
+
 * Added vWii stuff to the [Starter Pack Setup](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack) section. That should make things a bit easier.
 
 * A coldboothax installer was released and I'm a little hesitant to write a guide about it. If the Wii U updates while coldboothax is on, then the Wii U might brick.
