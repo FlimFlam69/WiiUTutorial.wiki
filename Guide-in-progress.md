@@ -58,3 +58,9 @@ If you've double checked everything in the above section, then we're ready to go
 * Boot Homebrew Launcher
 * Boot fw.img on SD Card
 * Autoboot: Disabled
+
+Move the arrow down to the '**Autoboot**' option. Press '**A**" until it looks like this:
+
+* Autoboot:fw.img on SD Card
+
+**Step 11)** Now select '**Boot fw.img on SD Card**' and press '**A**'.
