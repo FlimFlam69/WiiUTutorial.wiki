@@ -35,7 +35,7 @@ If you've double checked everything in the above section, then we're ready to go
 
 **Step 3)** Download this [**pre-compiled CFW image.**](https://drive.google.com/open?id=0BzJAGHWBJ_5sVnpHSno4VVJnb2s) Put this in the root of your SD card.
 
-* **Note:** If you already set up redNAND according to my guide, then you should already have an image file (fw.img) in the root of your SD card. You can skip this step.
+* **Note:** If you already set up redNAND [**according to my guide**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax#haxchi-for-rednand), then you should already have an image file (fw.img) in the root of your SD card. You can skip this step.
 
 **Step 4)** Put the SD card into the SD Card slot in your WiiU.
 
