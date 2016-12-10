@@ -24,6 +24,8 @@ I am no way responsible if you brick your Wii U.
 
 ---------------------------------------------
 
+* **Note:** Your current Haxchi title won't work for booting whatever homebrew you need after this.
+
 If you've double checked everything in the above section, then we're ready to go.
 
 **Step 1)** Download the latest [**Coldboot Haxchi installer.**](https://github.com/FIX94/haxchi/releases)
