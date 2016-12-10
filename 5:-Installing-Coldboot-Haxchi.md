@@ -123,7 +123,7 @@ At this point, it won't be auto-booting the image on the root of your SD card. C
 
 ## Restoring Haxchi
 
-After uninstalling Coldboot Haxchi, you will still be able to access the title and still see the Coldboot Haxchi menu. At this point, the menu is pretty pointless so you probably want to make this title useful again.
+After uninstalling Coldboot Haxchi, you will still be able to access the title and still see the Coldboot Haxchi menu. At this point, the menu is pretty pointless so you probably want to make this title useful again and restore normal Haxchi functions.
 
 **ONLY** when you have [**uninstalled Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi#coldboothax-uninstalling-coldboot-haxchi), go back to [this section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-Haxchi) and start from **Step 2**.
 
