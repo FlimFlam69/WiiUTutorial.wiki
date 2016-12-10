@@ -18,5 +18,10 @@ Coldboothax is dangerous. If things aren't setup correctly before we move on, **
 
 * Don't update your Wii U. Take every precaution listed [**in this section.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo) If your Wii U happens to update, you will brick.
 
-
 ---------------------------------------------
+
+If you've double checked everything in the above section, then we're ready to go.
+
+**Step 1)** Download the latest [**Coldboot Haxchi installer.**](https://github.com/FIX94/haxchi/releases)
+
+* **Note:** Don't download the Haxchi Installer. You need the .zip file labeled with '**CBHC**'.
