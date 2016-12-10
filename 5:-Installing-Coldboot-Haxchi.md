@@ -75,7 +75,7 @@ This will bring you to the system menu, but will have booted the CFW on your SD 
 To emphasize, you can still brick your Wii U.
 
 * **Make sure the Coldboot Haxchi title is in a safe place.**
-     * You should have ensured that the Colboot Haxchi title is in a safe place on the system menu **prior* to installation. If you need to move it, [uninstall Coldboot Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi#coldboothax-uninstalling-coldboot-haxchi), move the title, and then reinstall.
+     * You should have ensured that the Colboot Haxchi title is in a safe place on the system menu **prior** to installation. If you need to move it, [uninstall Coldboot Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi#coldboothax-uninstalling-coldboot-haxchi), move the title, and then reinstall.
      * You need to make sure Coldboot Haxchi title **does not get deleted** or **moved.** If you move or delete Haxchi, you will brick your Wii U. Put the title in a safe place on the Wii U **prior** to installation.
 
 * **Don't update your Wii U.** 
