@@ -17,6 +17,9 @@ Coldboothax is dangerous. If things aren't setup correctly before we move on, **
 * **Haxchi is on your internal memory/ sysNAND.**
      * This means that your Haxchi title should be on your Wii U. If it is on USB, it will not work.
 
+* **Don't move Haxchi.**
+     * Put it in a spot where you know you won't move it. Someone has reported a brick and blamed this as the reason. 
+
 I am no way responsible if you brick your Wii U.
 
 ---------------------------------------------
@@ -70,7 +73,7 @@ This will bring you to the system menu, but will have booted the CFW on your SD 
 To emphasize, you can still brick your Wii U.
 
 * **Make sure the Coldboot Haxchi title is in a safe place.**
-     * You need to make sure Coldboot Haxchi title **does not get deleted** or **moved.** If you move or delete Haxchi, you will brick your Wii U.
+     * You need to make sure Coldboot Haxchi title **does not get deleted** or **moved.** If you move or delete Haxchi, you will brick your Wii U. Put the title in a safe place on the Wii U **prior** to installation.
 
 * **Don't update your Wii U.** 
      * Take every precaution listed [**in this section.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo) If your Wii U happens to update, you will brick.
