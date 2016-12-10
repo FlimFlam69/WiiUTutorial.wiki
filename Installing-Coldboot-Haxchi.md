@@ -1,6 +1,6 @@
 ~**Under Construction**~
 
-## Cooldboothax: *Installing Coldboot Haxhi*
+## Coldboothax: *Installing Coldboot Haxhi*
 
 If you have been following the guide up until now, we can now run IOSUhax from the system menu via Haxchi. What we're going to do now is run it when you start the Wii U from the get go. This means that when you turn your Wii U on, it will be sig-patched automatically. Before we start, *please read the brick warning below*.
 
@@ -79,7 +79,7 @@ I am no way responsible if you brick your Wii U.
 
  &nbsp;
 
-## Cooldboothax: *Accessing the Coldboot Haxhi Menu*
+## Coldboothax: *Accessing the Coldboot Haxhi Menu*
 
 Now when the Wii U is booting, you will see a small prompt appear on your display and the Wii U tablet. Alternatively, you can see the same prompt when you try to run the Coldboot Haxchi title from the Wii U's system menu. It will look like this:
 
