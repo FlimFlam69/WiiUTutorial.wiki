@@ -87,4 +87,15 @@ Now when the Wii U is booting, you will see a small prompt appear on your displa
 
 > Autobooting... 
 
-During this prompt, you can press the '**SYNC**' button on the Wii U itself to access the Coldboot Haxchi menu again. 
+During this prompt, you can press the '**SYNC**' button on the Wii U itself to access the Coldboot Haxchi menu again. The one that looks like this:
+
+* Boot System Menu
+* Boot Homebrew Launcher
+* Boot fw.img on SD Card
+* Autoboot: Disabled
+
+&nbsp;
+
+## Coldboothax: *Uninstalling Coldboot Haxhi*
+
+If you want to uninstall 
