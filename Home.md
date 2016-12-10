@@ -73,20 +73,6 @@ vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very m
 * cIOS Installation
 * Additional Information
 
-### 7) [And Other Various Things...](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-And-Other-Various-Things...)
+### 7) [/r/WiiUHacks Wiki](https://www.reddit.com/r/WiiUHacks/wiki/index)
 
-**Note:** I will continue to update this section on the [/r/WiiUHacks Wiki.](https://www.reddit.com/r/WiiUHacks/wiki/index)
-
-In this section, we'll be exploring miscellaneous procedures that will either solve some problems, or enhance the overall user experience. This part of the guide contains the following sections:
-   
-   * nnupatcher: eShop Access with Dualhax/ Router URL Blocking
-   * Saviine: Injecting Saves
-   * Saviine: Dumping Saves
-   * SD Card Mount Failed Error
-   * Nintendo DS Virtual Console Injection
-   * NES & SNES Virtual Console Injection
-   * Games Won't Show up in Loadiine
-   * Virtual Console Manual Crash Fix
-   * Importing and Exporting DS Saves from VC
-
-### 8) [Frequently Asked Questions](https://github.com/FlimFlam69/WiiUTutorial/wiki/8:-Frequently-Asked-Questions)
+Looking for guides on how to use things like Saviine or nnupatcher? Are you looking for a F.A.Q. page to troubleshoot problems you may be running into? Check out the [/r/WiiUHacks Wiki](https://www.reddit.com/r/WiiUHacks/wiki/index)! I, along with the community, will be updating the wiki with all sorts of things in the future.
