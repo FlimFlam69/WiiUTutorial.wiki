@@ -76,3 +76,13 @@ To emphasize, you can still brick your Wii U.
 I am no way responsible if you brick your Wii U.
 
 ---------------------------------------------
+
+ &nbsp;
+
+## Cooldboothax: *Accessing the Coldboot Haxhi Menu*
+
+When the Wii U is booting, you will see a small prompt appear on your display and the Wii U tablet.
+It will look like this:
+
+CBHC v1.00 by FIX94
+Autobooting... 
