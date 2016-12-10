@@ -10,8 +10,13 @@ Coldboothax is dangerous. If things aren't setup correctly before we move on, **
 * Haxchi is functional. 
      * It doesn't matter what it's currently booting to, if it works as intended, then you're good.
 
-* Haxchi is on your internal memory.
-     * This means that your Haxchi title should be on sysNAND. If it is on USB, it will not work.
+* Haxchi is on your internal memory/ sysNAND.
+     * This means that your Haxchi title should be on your Wii U. If it is on USB, it will not work.
+
+* Haxchi is in a safe place.
+     * After the process is done, you need to make sure Haxchi **does not get deleted** or moved. If you delete Haxchi, you will brick your Wii U.
+
+* Don't update your Wii U. Take every precaution listed in this section. If your Wii U happens to update, you will brick.
 
 
 ---------------------------------------------
