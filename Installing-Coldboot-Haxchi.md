@@ -75,6 +75,9 @@ To emphasize, you can still brick your Wii U.
 * **Don't update your Wii U.** 
      * Take every precaution listed [**in this section.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo) If your Wii U happens to update, you will brick.
 
+* **Don't run the Haxchi installer over the Haxchi Coldboothax title.
+    * This will absolutely brick your Wii U. If you are looking to uninstall Coldboothax Haxchi, [I have a guide for that.]()
+
 I am no way responsible if you brick your Wii U.
 
 ---------------------------------------------
