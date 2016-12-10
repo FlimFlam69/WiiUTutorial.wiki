@@ -49,3 +49,12 @@ If you've double checked everything in the above section, then we're ready to go
 **Step 7)** Select the Haxchi title you wish to use. Press '**A**'.
 
 **Step 8)** Text with a few options will appear, a long with a warning. Read this warning, and press '**A**' to install Coldboot Haxchi.
+
+**Step 9)** It will send you back to the Wii U system menu. Reboot your Wii U.
+
+**Step 10)** A menu should pop up at boot. You'll have 4 options:
+
+* Boot System Menu
+* Boot Homebrew Launcher
+* Boot fw.img on SD Card
+* Autoboot: Disabled
