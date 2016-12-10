@@ -1,3 +1,13 @@
 ## Cooldboothax: *Installing Coldboot Haxhi*
 
-To prevent everyone from downloading an out-of-date starter pack, I'm going to show you how to make you're own. If you plan on going through the whole guide - this is where you want to start.
+If you have been following the guide up until now, we can now run IOSuhax from
+
+---------------------------------------------
+### **BRICK WARNING**
+
+Coldboothax is dangerous. If things aren't setup correctly before we move on, **this will** brick your console. Make sure you have done the followingL
+
+* 
+
+
+---------------------------------------------
