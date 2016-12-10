@@ -16,7 +16,7 @@ Coldboothax is dangerous. If things aren't setup correctly before we move on, **
 * Haxchi is in a safe place.
      * After the process is done, you need to make sure Haxchi **does not get deleted** or moved. If you delete Haxchi, you will brick your Wii U.
 
-* Don't update your Wii U. Take every precaution listed in this section. If your Wii U happens to update, you will brick.
+* Don't update your Wii U. Take every precaution listed [**in this section.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo) If your Wii U happens to update, you will brick.
 
 
 ---------------------------------------------
