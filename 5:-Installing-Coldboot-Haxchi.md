@@ -123,4 +123,6 @@ At this point, it won't be auto-booting the image on the root of your SD card. C
 
 ## Restoring Haxchi
 
-**ONLY** when you have uninstalled Coldboot Haxchi, go back to [this section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-Haxchi) and start from **Step 2**.
+**ONLY** when you have [**uninstalled Coldboot Haxchi**](), go back to [this section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-Haxchi) and start from **Step 2**.
+
+&nbsp;
