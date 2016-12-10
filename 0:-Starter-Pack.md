@@ -22,6 +22,8 @@ If you prefer to have the Starter Pack already done for you, [here it is.](https
 
 * Download the latest version of the [**Haxchi Installer**](https://github.com/FIX94/haxchi/releases). Extract the '**haxchi**' folder and '**wiiu'** folder into the root of your SD card.
 
+    * **Note:** To be clear, don't download CBHC. Download the other .zip file available.
+
 * Download version 1.4 of the [**Homebrew Launcher**](https://github.com/dimok789/homebrew_launcher/releases/download/1.4/homebrew_launcher.v1.4.zip). Extract the '**wiiu'** folder into the root of your SD card.
 
 * Download the latest version of the [**Dimok's Simple Signature Check Patcher**](http://wiiubru.com/appstore/zips/sigpatcher2sysmenu.zip). Extract the '**apps**' folder into the '**wiiu**' folder.
