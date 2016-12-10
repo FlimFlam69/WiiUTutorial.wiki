@@ -54,7 +54,7 @@ So now that we have installed Haxchi, it's now much easier to boot whatever home
 
 If you have been following the guide up until now, we can now run IOSUhax from the system menu via Haxchi. What we're going to do now is run it when you start the Wii U from the get go. This means that when you turn your Wii U on, your system menu will be signature patched automatically. 
 
-**Proceed with caution:** *This is an optional procedure.* Right now Coldboothax is still very early in development. Because of this, there are numerous way you can brick your Wii U with this method. Please read through all the brick warnings in this section. I am not responsible for any bricked Wii Us.
+**Proceed with caution:** *This is an optional procedure.* Right now Coldboothax is still very early in development. Because of this, there are numerous ways you can brick your Wii U before and after using this method. Please read through all the brick warnings in this section. I am not responsible for any bricked Wii Us.
 
 This part of the guide contains the following sections:
 
