@@ -22,7 +22,7 @@ We will be grabbing the game of your choice from Nintendo directly in the format
 
 * **NOTE:** You don't have to worry about filtering games by region if you plan on running the IOSUhax from the [this section](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax) before running titles.
 
-* **NOTE 2:** The titles in red (eShop, Virtual Console, and DLC) can be installed and ran if you are running the IOSUhax we configured in the [last section.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)
+* **NOTE 2:** The titles in red (eShop, Virtual Console, and DLC) can be installed and ran if you are running the IOSUhax we configured in [this section.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)
 
 **Step 5)** Select the game of your choice and click 'Download Selected'. A window will pop up with an empty bar and a big button that says 'Download'. Hit 'Download' and it'll ask you what folder you want the game to go in. Find and select the folder we made back in **Step 2**. 
 
