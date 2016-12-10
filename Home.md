@@ -50,7 +50,9 @@ So now that we have installed Haxchi, it's now much easier to boot whatever home
    * Running redNAND from Homebrew Launcher
    * Compiling IOSUhax (optional)
 
-### 5) [Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Brazilian-Title-Install-Method)
+### 5) [Installing Coldboothax](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Brazilian-Title-Install-Method)
+
+### 6) [Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Brazilian-Title-Install-Method)
 
 This is an alternative to loadiine. In a nutshell, we will be installing any game of your choosing to the Wii U itself. This means that if you have an external USB HDD formatted to the Wii U's file format, then you will be able to install whatever game to that USB drive and run it. Going online with these titles **will** work.
 
@@ -63,7 +65,7 @@ This part of the guide contains the following sections:
    * **Phase 3:** Setting up the SD card and Installing our Game
    * Additional Notes
    
-### 6) [vWii Modding](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-vWii-Modding)
+### 7) [vWii Modding](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-vWii-Modding)
 
 vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very moddable, and the methods we use today have changed a little bit! It's much more painless than what it used to be from a couple of years ago, and I've written this section to make it as easy as possible! This part of the guide contains the following sections:
 
@@ -73,6 +75,6 @@ vWii translates to *Virtual Wii* which is the Wii U's built in Wii. It is very m
 * cIOS Installation
 * Additional Information
 
-### 7) [The /r/WiiUHacks Wiki](https://www.reddit.com/r/WiiUHacks/wiki/index)
+### 8) [The /r/WiiUHacks Wiki](https://www.reddit.com/r/WiiUHacks/wiki/index)
 
 Looking for guides on how to use things like Saviine or nnupatcher? Are you looking for a F.A.Q. page to troubleshoot problems you may be running into? Check out the [/r/WiiUHacks Wiki](https://www.reddit.com/r/WiiUHacks/wiki/index)! I, along with the community, will be updating the wiki with all sorts of things in the future.
