@@ -64,3 +64,5 @@ Move the arrow down to the '**Autoboot**' option. Press '**A**" until it looks l
 * Autoboot: fw.img on SD Card
 
 **Step 11)** Now select '**Boot fw.img on SD Card**' and press '**A**'.
+
+This will bring you to the system menu, but will have booted the CFW on your SD card. If you reboot your Wii U, it will automaticly know to boot the fw.img on your SD card. Congratulations, you've installed Coldboothax Haxchi! 
