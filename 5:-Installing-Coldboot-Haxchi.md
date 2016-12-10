@@ -97,7 +97,9 @@ During this prompt, you can press the '**SYNC**' button on the Wii U itself to a
 * Boot System Menu
 * Boot Homebrew Launcher
 * Boot fw.img on SD Card
-* Autoboot: Disabled
+* Autoboot: fw.img on SD Card
+
+Set '**Autoboot**' to '**Disabled**' if you want this menu to keep popping up.
 
 &nbsp;
 
