@@ -78,7 +78,7 @@ To emphasize, you can still brick your Wii U.
 * **Don't run the Haxchi installer over the Haxchi Coldboothax title.**
     * This will absolutely brick your Wii U. If you are looking to uninstall Coldboothax Haxchi, [I have a guide for that.](https://github.com/FlimFlam69/WiiUTutorial/wiki/Installing-Coldboot-Haxchi#coldboothax-uninstalling-coldboot-haxhi)
 
-I am no way responsible if you brick your Wii U.
+Again, I am no way responsible if you brick your Wii U.
 
 ---------------------------------------------
 
