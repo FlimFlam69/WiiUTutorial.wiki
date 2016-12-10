@@ -1,0 +1,1 @@
+Looking for guides on how to use things like Saviine or nnupatcher? Are you looking for a F.A.Q. page to troubleshoot problems you may be running into? Check out the [/r/WiiUHacks Wiki](https://www.reddit.com/r/WiiUHacks/wiki/index)! I, along with the community, will be updating the wiki with all sorts of things in the future.
