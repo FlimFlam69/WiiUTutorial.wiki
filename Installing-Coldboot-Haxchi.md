@@ -117,6 +117,6 @@ If you want to uninstall Coldboot Haxchi, please follow along below.
 
 **Step 4)** Text with a few options will appear, a long with a warning. Read this warning, and press '**B**' to uninstall Coldboot Haxchi.
 
-**Step 5)** After it says that it's uninstalling, it will send you back to the Wii U system menu after booting the image on the root of your SD card again. Restart your Wii U.
+**Step 5)** After it says that it's done uninstalling, it will send you back to the Wii U system menu after booting the image on the root of your SD card again. Restart your Wii U.
 
 At this point, it won't be auto-booting the image on the root of your SD card. Congratulations, you've uninstalled Coldboot Haxchi!
