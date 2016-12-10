@@ -109,6 +109,8 @@ If you want to uninstall Coldboot Haxchi, please follow along below.
 
 **Step 1)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method.
 
+* **Note:** Remember, your (now) Coldboot Haxchi title will be incapable of booting the Homebrew Launcher.
+
 **Step 2)** Boot **CBHC - Coldboot Haxchi Installer.**
 
 **Step 3)** Select your Coldboot Haxchi title. Press '**A**'.
