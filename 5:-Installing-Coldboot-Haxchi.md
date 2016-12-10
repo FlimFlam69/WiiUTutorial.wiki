@@ -38,23 +38,19 @@ If you've double checked everything in the above section, then we're ready to go
 
 * **Note:** There should only be two folders: '**cbhc**' and '**wiiu**'.
 
-**Step 3)** Download this [**pre-compiled CFW image.**](https://drive.google.com/open?id=0BzJAGHWBJ_5sVnpHSno4VVJnb2s) Put this in the root of your SD card.
+**Step 3)** Put the SD card into the SD Card slot in your WiiU.
 
-* **Note:** If you already set up redNAND [**according to my guide**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax#haxchi-for-rednand), then you should already have an image file (fw.img) in the root of your SD card. You can skip this step.
+**Step 4)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method.
 
-**Step 4)** Put the SD card into the SD Card slot in your WiiU.
+**Step 5)** Boot **CBHC - Coldboot Haxchi Installer.**
 
-**Step 5)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method.
+**Step 6)** It will automatically detect compatible Haxchi titles installed on your Wii U's internal storage. Select the Haxchi title you wish to use. Press '**A**'.
 
-**Step 6)** Boot **CBHC - Coldboot Haxchi Installer.**
+**Step 7)** Text with a few options will appear, a long with a warning. Read this warning, and press '**A**' to install Coldboot Haxchi.
 
-**Step 7)** It will automatically detect compatible Haxchi titles installed on your Wii U's internal storage. Select the Haxchi title you wish to use. Press '**A**'.
+**Step 8)** It will send you back to the Wii U system menu. Reboot your Wii U.
 
-**Step 8)** Text with a few options will appear, a long with a warning. Read this warning, and press '**A**' to install Coldboot Haxchi.
-
-**Step 9)** It will send you back to the Wii U system menu. Reboot your Wii U.
-
-**Step 10)** A menu should pop up at boot. You'll have 4 options:
+**Step 9)** A menu should pop up at boot. You'll have 4 options:
 
 * Boot System Menu
 * Boot Homebrew Launcher
@@ -63,11 +59,16 @@ If you've double checked everything in the above section, then we're ready to go
 
 Move the arrow down to the '**Autoboot**' option. Press '**A**" until it looks like this:
 
+* Autoboot: System Menu
+
+**For redNAND Users:**
 * Autoboot: fw.img on SD Card
 
-**Step 11)** Now select '**Boot fw.img on SD Card**' and press '**A**'.
+**Step 10)** Now select '**Boot System Menu**' and press '**A**'.
 
-This will bring you to the system menu, but will have booted the CFW on your SD card. If you reboot your Wii U, it will automaticly know to boot the fw.img on your SD card. Congratulations, you've installed Coldboothax Haxchi! 
+* **Note:** For redNAND Users, select '**Boot fw.img on SD Card**' and press '**A**'.
+
+This will bring you to the sig-patched system menu. If you reboot your Wii U, it will automatically know to boot the sig-patched System Menu (or the fw.img on your SD card for redNAND users). Congratulations, you've installed Coldboothax Haxchi! 
 
 ---------------------------------------------
 ### **BRICK WARNING**
