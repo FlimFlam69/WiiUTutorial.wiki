@@ -61,6 +61,7 @@ This part of the guide contains the following sections:
 * **Coldboothax:** Installing Coldboot Haxchi
 * **Coldboothax:** Accessing the Coldboot Haxchi Menu
 * **Coldboothax:** Uninstalling Coldboot Haxchi
+* Restoring Haxchi
 
 ### 6) [Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-Brazilian-Title-Install-Method)
 
