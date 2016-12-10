@@ -75,8 +75,8 @@ To emphasize, you can still brick your Wii U.
 * **Don't update your Wii U.** 
      * Take every precaution listed [**in this section.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo) If your Wii U happens to update, you will brick.
 
-* **Don't run the Haxchi installer over the Haxchi Coldboothax title.
-    * This will absolutely brick your Wii U. If you are looking to uninstall Coldboothax Haxchi, [I have a guide for that.]()
+* **Don't run the Haxchi installer over the Haxchi Coldboothax title.**
+    * This will absolutely brick your Wii U. If you are looking to uninstall Coldboothax Haxchi, [I have a guide for that.](https://github.com/FlimFlam69/WiiUTutorial/wiki/Installing-Coldboot-Haxchi#coldboothax-uninstalling-coldboot-haxhi)
 
 I am no way responsible if you brick your Wii U.
 
@@ -103,4 +103,18 @@ During this prompt, you can press the '**SYNC**' button on the Wii U itself to a
 
 ## Coldboothax: *Uninstalling Coldboot Haxhi*
 
-If you want to uninstall 
+If you want to uninstall Coldboot Haxchi, please follow along below.
+
+* I'm assuming you still have the [**Coldboot Haxchi Installer.**](https://github.com/FIX94/haxchi/releases) on your SD card from above.
+
+**Step 1)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method.
+
+**Step 2)** Boot **CBHC - Coldboot Haxchi Installer.**
+
+**Step 3)** Select your Coldboot Haxchi title. Press '**A**'.
+
+**Step 4)** Text with a few options will appear, a long with a warning. Read this warning, and press '**B**' to uninstall Coldboot Haxchi.
+
+**Step 5)** After it says that it's uninstalling, it will send you back to the Wii U system menu after booting the image on the root of your SD card again. Restart your Wii U.
+
+At this point, it won't be auto-booting the image on the root of your SD card. Congratulations, you've uninstalled Coldboot Haxchi!
