@@ -50,7 +50,7 @@ So now that we have installed Haxchi, it's now much easier to boot whatever home
    * Running redNAND from Homebrew Launcher
    * Compiling IOSUhax (optional)
 
-### 5) [Installing Coldboothax Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi)
+### 5) [Installing Coldboot Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi)
 
 If you have been following the guide up until now, we can now run IOSUhax from the system menu via Haxchi. What we're going to do now is run it when you start the Wii U from the get go. This means that when you turn your Wii U on, your system menu will be signature patched automatically. 
 
