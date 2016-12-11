@@ -16,7 +16,7 @@ Name it 'wuphax' or whatever you want it to be called. Put the 'wuphax.elf' you 
 
 * SD:\wiiu\apps\wuphax\wuphax.elf
 
-**Step 3)** Download the latest [**Hackmii Installer**](https://bootmii.org/get.php?file=hackmii_installer_v1.2.zip&key=6c8381d3ecd3c93103dcfb2aa9d9d67490b5c5be). Take the '**boot.elf**' from the '**hackmii_installer_v1.2**' folder and place it into the root of your SD card.
+**Step 3)** Download the latest [**Hackmii Installer**](https://bootmii.org/download/). Take the '**boot.elf**' from the '**hackmii_installer_v1.2**' folder and place it into the root of your SD card.
 
 
 **Step 4)** Put the SD card into the SD Card slot in your Wii U
