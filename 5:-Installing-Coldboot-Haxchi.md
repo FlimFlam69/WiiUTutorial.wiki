@@ -94,9 +94,9 @@ Again, I am no way responsible if you brick your Wii U.
 
 ## Coldboothax: *Accessing the Coldboot Haxchi Menu*
 
-Now when the Wii U is booting, you will see a small prompt appear on your display and the Wii U tablet. Alternatively, you can see the same prompt when you try to run the Coldboot Haxchi title from the Wii U's system menu. It will look like this:
+Now when the Wii U is booting, you will see a small prompt appear on your display and the Wii U tablet. It will look like this:
 
-> CBHC v1.0 by FIX94
+> CBHC v1.1 by FIX94
 
 > Autobooting... 
 
