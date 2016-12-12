@@ -10,7 +10,7 @@ If you're a returning user, [**check this section**](https://github.com/FlimFlam
 
 ## **Announcements**
 
-**I'm gonna be having a few drinks and answering questions in the [/r/WiiUHacks Q&A thread tonight.](https://www.reddit.com/r/WiiUHacks/comments/5hbn9v/wiiu_hacking_qa_general_why_does_my_console_not/) If you still see this, then I'm still taking questions!**
+**I'm gonna have a few drinks and start answering questions in the [/r/WiiUHacks Q&A thread tonight.](https://www.reddit.com/r/WiiUHacks/comments/5hbn9v/wiiu_hacking_qa_general_why_does_my_console_not/) If you still see this, then I'm still taking questions!**
 
 ## **Table of Contents**
 
