@@ -8,10 +8,6 @@ If you have any other questions, check the [**F.A.Q.**](https://www.reddit.com/r
 
 If you're a returning user, [**check this section**](https://github.com/FlimFlam69/WiiUTutorial/wiki/Guide-Updates) to see what exactly has been updated!
 
-## **Announcements**
-
-**I'm gonna have a few drinks and answer questions tonight in the [/r/WiiUHacks Q&A thread.](https://www.reddit.com/r/WiiUHacks/comments/5hbn9v/wiiu_hacking_qa_general_why_does_my_console_not/) If you still see this, then I'm still taking questions!**
-
 ## **Table of Contents**
 
 ### 0) [Starter Pack Setup](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack)
