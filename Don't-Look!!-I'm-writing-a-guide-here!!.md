@@ -118,6 +118,8 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 
 **Step 13)** Your Wii U may end up on a black screen. This is normal, as the SD card has been reformatted. Put the SD card back into your PC, and restore the SD card with the backup you made in **Step 4**.
 
+* **NOTE:** The SD card has significantly less space now because your NAND backup resides in an invisible partition on the SD card.
+
 **Step 14)** Put the SD card into the SD Card slot in your Wii U.
 
 **Step 15)** Boot your Wii U up. Make a folder called '**sysNAND**' on the system menu.
