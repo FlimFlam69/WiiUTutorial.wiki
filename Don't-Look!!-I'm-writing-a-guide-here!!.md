@@ -130,40 +130,6 @@ If you don't see the '**sysNAND**' folder you just made in **Step 15**, congratu
 
 * **NOTE:** Holding '**B**' while the Haxchi title is booting will bring up the Mocha CFW configuration menu.
 
-
-
-
-
-
-
-----------------------------------------------
-
-&nbsp;
-
-## Running redNAND from Homebrew Launcher
-
-If you prefer to keep Haxchi as a way to boot the Homebrew Launcher, than you can still boot redNAND from that.
-
-**Step 1)** Make sure your '[fw.img](https://drive.google.com/open?id=0BzJAGHWBJ_5sejkycGdDemQtc3M)' is on the root of your SD card.
-
-**Step 2)** Download the latest [CFW Booter.](http://wiiubru.com/appstore/zips/cfwbooter.zip)
-
-* **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 4**
-
-**Step 3)** Set things up in the SD card like this:
-
-* SD:/wiiu/apps/cfwbooter/cfwboot.elf
-* SD:/wiiu/apps/cfwbooter/icon.png
-* SD:/wiiu/apps/cfwbooter/meta.xml
-
-**Step 4)** Put the SD card into the SD Card slot in your Wii U.
-
-**Step 5)** Get into the homebrew launcher with your [preferred method.](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) (Haxchi is a valid way to do this)
-
-**Step 6)** Run 'CFW Booter' from the Homebrew Launcher.
-
-And it'll boot you right into redNAND!
-
 &nbsp;
 
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
