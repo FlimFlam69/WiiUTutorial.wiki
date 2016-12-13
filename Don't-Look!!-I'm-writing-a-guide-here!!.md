@@ -12,7 +12,7 @@ So let's get down to it. We can either go one of two ways with this:
 
 CFW is short for **Custom Firmware**. Running this function in Mocha uses IOSUhax to patch the system menu (sysNAND) so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions. Games that don't match your Wii U's region will also run!
 
-### Mocha CFW with redNAND
+### [Mocha CFW with redNAND](https://github.com/FlimFlam69/WiiUTutorial/wiki/Don't-Look!!-I'm-writing-a-guide-here!!#haxchi-for-mocha-cfw-with-rednand)
 redNAND is short for 'Redirected NAND'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as the custom firmware function. This means if you install something bad or screw up badly, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card.
 * For 8gb Wii U models, this requires a 16gb+ SD card
 * For 32gb Wii U models, this requires a 64gb+ SD card
