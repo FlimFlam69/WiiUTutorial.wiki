@@ -4,7 +4,7 @@ If you have been following the guide up until now, we can now run IOSUhax from t
 
 **Proceed with caution:** *This is an optional procedure.* Right now Coldboothax is still very early in development. Because of this, there are numerous ways you can brick your Wii U before and after using this method. **Please read through all the brick warnings in this section.** I am not responsible for any bricked Wii Us.
 
-* I am assuming you have configured Mocha CFW to work on your Wii U from the [**last section**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax). This will work with or without **rednand**.
+* I am assuming you have configured Mocha CFW to work on your Wii U from the [**last section**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax).
 
 * *Thanks to FIX94 for this awesome tool!*
 
