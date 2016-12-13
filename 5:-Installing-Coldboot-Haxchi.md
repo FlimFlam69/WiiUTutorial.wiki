@@ -130,7 +130,7 @@ Because we installed Coldboot Haxchi, we can't access the Homebrew Launcher usin
 
 **Step 7)** When the installer boots, press '**A**' to install to system memory.
 
-**Step 8)** Press the '**Home**' button to exit the installer.
+**Step 8)** Press the '**Home**' button to exit the installer when the install has completed.
 
 You will be brought back to the system menu, and you should be seeing the Homebrew Launcher installed on the system menu. 
 
