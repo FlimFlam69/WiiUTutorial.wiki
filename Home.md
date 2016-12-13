@@ -10,7 +10,7 @@ If you're a returning user, [**check this section**](https://github.com/FlimFlam
 
 ## **Announcements**
 
-* Dimok's new Custom Firmware, Mocha, has been released to the public. I'll be rewriting most of the IOSUhax section to accommodate the new Custom Firmware. Expect a guide within the next 24 hours.
+* Dimok's new Mocha CFW has been [implemented into the guide.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)
 
 ## **Table of Contents**
 
