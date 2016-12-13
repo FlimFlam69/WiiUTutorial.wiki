@@ -22,7 +22,7 @@ Coldboothax is dangerous. If things aren't setup correctly before we move on, **
 * **Don't move Haxchi.**
      * Put it in a spot where you know you won't move it. People have reported bricks and cited this as the reason.
 
-I am no way responsible if you brick your Wii U.
+**I am not responsible if you brick your Wii U.**
 
 ---------------------------------------------
 
