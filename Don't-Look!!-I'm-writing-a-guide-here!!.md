@@ -18,7 +18,7 @@ redNAND is short for '**Red**irected **NAND**'. Simply put, it's your system men
 * For 32gb (black) Wii U models, this requires a 64gb+ SD card
 
 
-* **NOTE:** vWii **will not work** if you try to access it from redNAND. Also, vWii virtual console games **will not work** on redNAND. However, you can access vWii and play vWii virtual console games when using the Custom Firmware function of Mocha CFW.
+* **NOTE:** vWii **will not work** if you try to access it from redNAND. Also, vWii virtual console games **will not work** on redNAND. However, you can access vWii and play vWii virtual console games when using Mocha CFW without redNAND.
 
 --------------------------------------------------------------------------
 
