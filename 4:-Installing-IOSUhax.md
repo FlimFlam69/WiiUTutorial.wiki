@@ -125,7 +125,7 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 
 **Step 16)** Launch the Haxchi title.
 
-If you don't see the '**sysNAND**' folder you just made in **Step 15**, congratulations! You've successfully booted Mocha CFW in redNAND.
+If you don't see the '**sysNAND**' folder you just made in **Step 15**, congratulations! You've successfully booted Mocha CFW with redNAND.
 
 * **NOTE:** Holding '**A**' while the Haxchi title is booting will now bring you to the homebrew launcher.
 
