@@ -116,19 +116,19 @@ Because we installed Coldboot Haxchi, we can't access the Homebrew Launcher usin
 
 * **NOTE:** If you took the time to go through the [**starter pack set-up tutorial**](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), you already have the necessary software required in the correct directories. You can skip to **Step 4**.
 
-**Step 1) Make a folder called '**install**' to the root of your SD card.
+**Step 1)** Make a folder called '**install**' to the root of your SD card.
 
 **Step 2)** Download the latest release of the [**Homebrew Launcher Channel**](https://github.com/dimok789/homebrew_launcher/releases). Extract the contents of this folder to the '**install**' folder we just made in **Step 1**.
 
 **Step 3)** Download the latest version of the [**Modified WUP Installer**](https://github.com/Yardape8000/wupinstaller/releases). Extract the '**wiiu'** folder into the root of your SD card.
 
-**Step 4)** Put the SD card into the SD Card slot in your WiiU.
+**Step 4)** Put the SD card into the SD Card slot in your Wii U.
 
 **Step 5)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method.
 
 **Step 6)** Boot the '**Modified WUP Installer**'.
 
-**Step 7)** When the installer boots, press '**A**' to install.
+**Step 7)** When the installer boots, press '**A**' to install to system memory.
 
 **Step 8)** Press the '**Home**' button to exit the installer.
 
