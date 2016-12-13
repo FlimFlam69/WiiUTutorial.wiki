@@ -118,7 +118,18 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 
 **Step 13)** Your Wii U may end up on a black screen. This is normal, as the SD card has been reformatted. Put the SD card back into your PC, and restore the SD card with the backup you made in **Step 4**.
 
-After the process is complete, your Wii U will have booted into redNAND running CFW.
+**Step 14)** Put the SD card into the SD Card slot in your Wii U.
+
+**Step 15)** Boot your Wii U up. Make a folder called '**sysNAND**' on the system menu.
+
+**Step 16)** Launch the Haxchi title.
+
+If you don't see the '**sysNAND**' folder you just made in **Step 15**, congratulations! You've successfully booted Mocha CFW in redNAND.
+
+* **NOTE:** Holding '**A**' while the Haxchi title is booting will now bring you to the homebrew launcher.
+
+* **NOTE:** Holding '**B**' while the Haxchi title is booting will bring up the Mocha CFW configuration menu.
+
 
 
 
