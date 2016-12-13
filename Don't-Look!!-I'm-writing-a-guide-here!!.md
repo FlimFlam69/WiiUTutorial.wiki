@@ -6,10 +6,6 @@ So now that we have installed Haxchi, it's now much easier to boot whatever home
 
 Mocha CFW let's us do a lot of things. For advanced users, this is a great tool to peek and poke at the inner file system of the Wii U. For everyone else, this helps us play games! After we're done here, we'll be able to install/ play games from out of our region, install eShop exclusive games, install virtual console titles, and install DLC that were not previously downloaded/ purchased from Nintendo's online store.
 
-
-## Choosing Dimok's Patcher or redNAND
-
-
 So let's get down to it. We can either go one of two ways with this: 
 
 ### [Dimok's Simple Signature Check Patcher](http://wiiubru.com/appstore/zips/sigpatcher2sysmenu.zip)
