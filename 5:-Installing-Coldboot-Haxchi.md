@@ -110,7 +110,7 @@ Set '**Autoboot**' to '**Disabled**' if you want this menu to keep popping up.
 
 &nbsp;
 
-## Installing The Homebrew Launcher
+## Installing The Homebrew Launcher Channel
 
 Because we installed Coldboot Haxchi, we can't access the Homebrew Launcher using the Haxchi title. Wouldn't it be nice to still have access to the launcher through the system menu? Then lets set that up!
 
@@ -128,7 +128,11 @@ Because we installed Coldboot Haxchi, we can't access the Homebrew Launcher usin
 
 **Step 6)** Boot the '**Modified WUP Installer**'.
 
-**Step 7)** When the installer boots, press '**A**' to install 
+**Step 7)** When the installer boots, press '**A**' to install.
+
+**Step 8)** Press the '**Home**' button to exit the installer.
+
+You will be brought back to the system menu, and you should be seeing the Homebrew Launcher installed on the system menu. 
 
 &nbsp;
 
