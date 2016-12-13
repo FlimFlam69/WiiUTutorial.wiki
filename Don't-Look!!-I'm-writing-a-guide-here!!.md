@@ -51,7 +51,9 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 **Step 4)** Put the SD card into the SD Card slot in your Wii U.
 
-**Step 5)** Turn on your Wii U, and get to the [Homebrew Launcher](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) using your preferred method. (If you've been following the guide up until this point, you should be able to use Haxchi to get to the Homebrew Launcher.)
+**Step 5)** Turn on your Wii U, and get to the [Homebrew Launcher](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) using your preferred method. 
+
+* **NOTE:** If you've been following the guide up until this point, you should be able to use Haxchi to get to the Homebrew Launcher.
 
 **Step 6)** Run the Haxchi Installer
 
