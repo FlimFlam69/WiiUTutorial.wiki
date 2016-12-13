@@ -8,6 +8,10 @@ If you have any other questions, check the [**F.A.Q.**](https://www.reddit.com/r
 
 If you're a returning user, [**check this section**](https://github.com/FlimFlam69/WiiUTutorial/wiki/Guide-Updates) to see what exactly has been updated!
 
+## **Announcements**
+
+Dimok's new Custom Firmware, Mocha, has been released to the public. I'll be rewriting most of the IOSUhax section to accommodate the new Custom Firmware.
+
 ## **Table of Contents**
 
 ### 0) [Starter Pack Setup](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack)
