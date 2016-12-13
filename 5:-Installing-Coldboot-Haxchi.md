@@ -20,9 +20,7 @@ Coldboothax is dangerous. If things aren't setup correctly before we move on, **
      * This means that your Haxchi title should be on your Wii U. If it is on USB, it will not work.
 
 * **Don't move Haxchi.**
-     * Put it in a spot where you know you won't move it. Someone has reported a brick and blamed this as the reason. 
-
-Keep in mind that this is new software, and aspects of this are still being tested.
+     * Put it in a spot where you know you won't move it. People have reported bricks and cited this as the reason.
 
 I am no way responsible if you brick your Wii U.
 
