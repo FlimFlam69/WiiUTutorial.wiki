@@ -1,5 +1,7 @@
 The most recent updates are closer to the top of the page.
 
+* Dimok's new **Mocha CFW** has been [implemented into the guide.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)
+
 * I know about **Dimok's Mocha CFW.** I'm trying to figure out the best way to implement it into the guide. Keep checking back here.
 
 * Added a section on [Coldboothax](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi). Please read all of the brick warnings and be careful.
