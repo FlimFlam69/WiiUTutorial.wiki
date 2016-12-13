@@ -10,7 +10,7 @@ If you're a returning user, [**check this section**](https://github.com/FlimFlam
 
 ## **Announcements**
 
-* Dimok's new Mocha CFW has been [implemented into the guide.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)
+* Dimok's new **Mocha CFW** has been [implemented into the guide.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)
 
 ## **Table of Contents**
 
