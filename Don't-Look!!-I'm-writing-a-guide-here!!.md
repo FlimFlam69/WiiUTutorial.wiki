@@ -59,7 +59,12 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 **Step 8)** Boot your Haxchi title to boot into **Mocha CFW.** 
 
-**Step 9)** Menu
+**Step 9)** The Mocha CFW menu should pop up. Use the **d-pad** to cycle through options, and make sure everything is set to this:
+
+* Config view mode: expert **<default>**
+* Skip the menu on launch: **<on>** off
+* Show launch image: on **<off>**
+* redNAND: on **<off>**  
 
 If successful, you won't be booting into the homebrew launcher anymore. It will proceed to launch the system menu. Congratulations, you've launched Dimok's Simple Signature Check Patcher!
 
