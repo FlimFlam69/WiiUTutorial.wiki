@@ -7,7 +7,7 @@ So now that we have installed Haxchi, it's now much easier to boot whatever home
 
 So let's get down to it. We can either go one of two ways with this: 
 
-### [Mocha CFW](https://github.com/FlimFlam69/WiiUTutorial/wiki/Don't-Look!!-I'm-writing-a-guide-here!!#haxchi-for-mocha-cfw)
+### [Mocha CFW](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax#haxchi-for-mocha-cfw)
 
 CFW is short for **Custom Firmware**. Running this function in Mocha uses IOSUhax to patch the system menu (sysNAND) so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions. Games that don't match your Wii U's region will also run!
 
