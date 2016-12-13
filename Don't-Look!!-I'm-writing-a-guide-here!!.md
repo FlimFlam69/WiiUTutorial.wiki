@@ -76,7 +76,7 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 
 &nbsp;
 
-### Haxchi for redNAND
+### Haxchi for Mocha CFW with redNAND
 
 * **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
 
