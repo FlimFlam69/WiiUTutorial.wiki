@@ -112,7 +112,7 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 
 **Step 11)** Press '**A**' to confirm and exit.
 
-**Step 12)** The following black screen that appears is the redNAND setup. Press the power button **on the console** you would like to dump your NAND.
+**Step 12)** The following black screen that appears is the redNAND setup. Press the power button **on the console** to confirm that you would like to dump your NAND.
 
 * **NOTE:** Depending on what is installed on your console already, this process may take a while.
 
