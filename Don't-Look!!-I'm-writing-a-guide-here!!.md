@@ -14,8 +14,8 @@ CFW is short for **Custom Firmware**. Running this function in Mocha uses IOSUha
 
 ### [Mocha CFW with redNAND](https://github.com/FlimFlam69/WiiUTutorial/wiki/Don't-Look!!-I'm-writing-a-guide-here!!#haxchi-for-mocha-cfw-with-rednand)
 redNAND is short for '**Red**irected **NAND**'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as the custom firmware function. This means if you install something bad or screw up badly, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card.
-* For 8gb Wii U models, this requires a 16gb+ SD card
-* For 32gb Wii U models, this requires a 64gb+ SD card
+* For 8gb (white) Wii U models, this requires a 16gb+ SD card
+* For 32gb (black) Wii U models, this requires a 64gb+ SD card
 
 
 * **NOTE:** vWii **will not work** if you try to access it from redNAND. Also, vWii virtual console games **will not work** on redNAND. However, you can access vWii and play vWii virtual console games when using the Custom Firmware function of Mocha CFW.
