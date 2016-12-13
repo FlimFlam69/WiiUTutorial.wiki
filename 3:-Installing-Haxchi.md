@@ -43,7 +43,7 @@ Let's install Haxchi to launch Homebrew from the System Menu!
 
 **Step 2)** You need to download the latest release of the [**Haxchi Installer**](https://github.com/FIX94/haxchi/releases)
 
-* **NOTE:** If you took the time to go through the [starter pack set-up tutorial](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), you already have the necessary software required in the correct directories. You can skip to **Step 4**.
+* **NOTE:** If you took the time to go through the [**starter pack set-up tutorial**](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), you already have the necessary software required in the correct directories. You can skip to **Step 4**.
 
 **Step 3)** Extract the '**haxchi**' folder and '**wiiu**' folder into the root of your SD card.
 
