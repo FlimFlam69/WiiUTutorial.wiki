@@ -8,11 +8,11 @@ So now that we have installed Haxchi, it's now much easier to boot whatever home
 
 So let's get down to it. We can either go one of two ways with this: 
 
-### Custom Firmware
+### Mocha Custom Firmware (CFW)
 
 Running this function in Mocha uses IOSUhax to patch the system menu (sysNAND) so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions. Games that don't match your Wii U's region will also run!
 
-### redNAND
+### Mocha CFW with redNAND
 redNAND is short for 'Redirected NAND'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as the custom firmware function. This means if you install something bad or screw up badly, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card.
 * For 8gb Wii U models, this requires a 16gb+ SD card
 * For 32gb Wii U models, this requires a 64gb+ SD card
@@ -56,6 +56,10 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 **Step 6)** Run the Haxchi Installer
 
 **Step 7)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
+
+**Step 8)** Boot your Haxchi title to boot into **Mocha CFW.** 
+
+**Step 9)** Menu
 
 If successful, you won't be booting into the homebrew launcher anymore. It will proceed to launch the system menu. Congratulations, you've launched Dimok's Simple Signature Check Patcher!
 
