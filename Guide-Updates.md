@@ -1,5 +1,7 @@
 The most recent updates are closer to the top of the page.
 
+* I know about **Dimok's Mocha CFW.** I'm trying to figure out the best way to implement it into the guide. Keep checking back here.
+
 * Added a section on [Coldboothax](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi). Please read all of the brick warnings and be careful.
 
 * Added vWii stuff to the [Starter Pack Setup](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack) section. That should make things a bit easier.
