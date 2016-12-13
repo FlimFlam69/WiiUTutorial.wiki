@@ -81,6 +81,50 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 
 ### Haxchi for redNAND
 
+* **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
+
+**Step 1)** Download the latest release of [**Mocha CFW**](http://wiiubru.com/appstore/zips/mocha.zip). Extract the '**apps**' folder into the '**wiiu**' folder.
+
+**Step 2)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sYzNFXy1nWFR1bU0)
+
+**Step 3)** Replace the 'config.txt' located in the 'haxchi' folder on the root of the SD card with the one you just downloaded.
+
+**Step 4)** Put the SD card into the SD Card slot in your Wii U.
+
+**Step 5)** Turn on your Wii U, and get to the [Homebrew Launcher](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) using your preferred method. 
+
+* **NOTE:** If you've been following the guide up until this point, you should be able to use Haxchi to get to the Homebrew Launcher.
+
+**Step 6)** Run the Haxchi Installer
+
+**Step 7)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
+
+**Step 8)** Select/ Run your Haxchi title to boot into **Mocha CFW.** 
+
+**Step 9)** The Mocha CFW menu should pop up. Use the **d-pad** to cycle through options, and make sure everything is set to this:
+
+* Config view mode: **expert**
+* Skip the menu on launch: **on**
+* Show launch image: **off**
+* redNAND: **on**  
+* SEEPROM redirection: **on**
+* OTP redirection: **on**
+* Use syshax.xml (coldboothax): **off**
+
+**Step 10)** Press '**A**' to confirm and exit.
+
+**Step 11)** The following black screen that appears is the redNAND setup. Press the power button **on the console** you would like to dump your NAND.
+
+* **NOTE:** Depending on what is installed on your console already, this process may take a while.
+
+
+
+
+
+
+
+
+----------------------------------------------
 * *I'm writing this assuming that you have already installed Haxchi and still have the tools that were used. If not, take the time to set up your SD card with the Haxchi Installer as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack).*
 
 **Step 1)** Put the '[fw.img](https://drive.google.com/open?id=0BzJAGHWBJ_5sejkycGdDemQtc3M)' you downloaded above onto the root of your SD card.
