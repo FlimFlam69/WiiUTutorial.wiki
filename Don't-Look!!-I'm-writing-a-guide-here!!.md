@@ -22,17 +22,11 @@ redNAND is short for 'Redirected NAND'. Simply put, it's your system menu runnin
 
 * **NOTE:** vWii **will not work** if you try to access it from redNAND. Also, vWii virtual console games **will not work** on redNAND. However, you can access vWii and play vWii virtual console games when using the Custom Firmware function of Mocha CFW.
 
-###### *Last Compiled: 11/28/2016*
-
 --------------------------------------------------------------------------
 
 **Odds are low, but you can potentially brick your Wii U by attempting to use redNAND. Proceed with caution. I am not responsible for any bricks that you may cause.**
 
 --------------------------------------------------------------------------
-
-Above, I've linked you to Dimok's Simple Signature Check Patcher and a pre-compiled image for redNAND. Choose which one you'd like to go with and keep reading! 
-
-* If you would like to compile a redNAND/ CFW image yourself, instructions on how to do that are outlined in the [/r/WiiUHacks Wiki.](https://www.reddit.com/r/WiiUHacks/wiki/compile_iosuhax)
 
 &nbsp;
 
