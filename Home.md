@@ -10,7 +10,7 @@ If you're a returning user, [**check this section**](https://github.com/FlimFlam
 
 ## **Announcements**
 
-Dimok's new Custom Firmware, Mocha, has been released to the public. I'll be rewriting most of the IOSUhax section to accommodate the new Custom Firmware.
+* Dimok's new Custom Firmware, Mocha, has been released to the public. I'll be rewriting most of the IOSUhax section to accommodate the new Custom Firmware.
 
 ## **Table of Contents**
 
