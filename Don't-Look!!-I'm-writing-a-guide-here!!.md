@@ -43,15 +43,11 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 * **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
 
-**Step 1)** Make a folder in the following directory on your SD card:
+**Step 1)** Download the latest release of [Mocha CFW](http://wiiubru.com/appstore/zips/mocha.zip)
 
-* SD:\wiiu\apps
+**Step 2)**
 
-Name it 'sigpatcher2sysmenu'. Put the 'sign_patcher.elf' you downloaded in the last step in this new folder you just made. Now your SD card should look like this:
-
-* SD:\wiiu\apps\sigpatcher2sysmenu\sign_patcher.elf
-
-**Step 2)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sa2dTdDVfdDY0V0U)
+**Step 2)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sYzNFXy1nWFR1bU0)
 
 **Step 3)** Replace the 'config.txt' located in the 'haxchi' folder on the root of the SD card with the one you just downloaded.
 
