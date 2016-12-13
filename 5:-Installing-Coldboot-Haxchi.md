@@ -4,6 +4,8 @@ If you have been following the guide up until now, we can now run IOSUhax from t
 
 **Proceed with caution:** *This is an optional procedure.* Right now Coldboothax is still very early in development. Because of this, there are numerous ways you can brick your Wii U before and after using this method. **Please read through all the brick warnings in this section.** I am not responsible for any bricked Wii Us.
 
+* I am assuming you have configured Mocha CFW to work on your Wii U from the [**last section**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax). This will work with or without **rednand**.
+
 * *Thanks to FIX94 for this awesome tool!*
 
 ---------------------------------------------
@@ -54,19 +56,17 @@ If you've double checked everything in the above section, then we're ready to go
 
 * Boot System Menu
 * Boot Homebrew Launcher
+* Boot Mocha CFW
 * Boot fw.img on SD Card
 * Autoboot: Disabled
 
 Move the arrow down to the '**Autoboot**' option. Press '**A**" until it looks like this:
 
-* Autoboot: System Menu
+* Autoboot: Mocha CFW
 
-**For redNAND Users:**
-* Autoboot: fw.img on SD Card
+**Step 10)** Now select '**Boot Mocha CFW**' and press '**A**'.
 
-**Step 10)** Now select '**Boot System Menu**' and press '**A**'.
-
-* **Note:** For redNAND Users, select '**Boot fw.img on SD Card**' and press '**A**'.
+This will automatically boot Mocha CFW when you turn on the Wii U.
 
 This will bring you to the sig-patched system menu. If you reboot your Wii U, it will automatically know to boot the sig-patched System Menu (or the fw.img on your SD card for redNAND users). Congratulations, you've installed Coldboothax Haxchi! 
 
