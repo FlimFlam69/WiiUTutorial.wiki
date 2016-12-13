@@ -28,9 +28,6 @@ redNAND is short for 'Redirected NAND'. Simply put, it's your system menu runnin
 
 &nbsp;
 
-
-* If you have already took the time to go through my [starter pack set-up guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you already have the latest version of **Mocha CFW**.
-
 ## Modifying Haxchi
 
 In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-Haxchi), we installed Haxchi and it was configured by default to load the Homebrew Launcher. We're going to change that to load into **Mocha CFW** (whatever you chose).
