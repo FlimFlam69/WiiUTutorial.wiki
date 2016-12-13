@@ -102,6 +102,7 @@ During this prompt, you can press the '**SYNC**' button on the Wii U itself to a
 
 * Boot System Menu
 * Boot Homebrew Launcher
+* Boot Mocha CFW
 * Boot fw.img on SD Card
 * Autoboot: fw.img on SD Card
 
@@ -117,7 +118,9 @@ If you want to uninstall Coldboot Haxchi, please follow along below.
 
 **Step 1)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method.
 
-* **Note:** Remember, your (now) Coldboot Haxchi title will be incapable of booting the Homebrew Launcher.
+* **Note:** Remember, your (now) Coldboot Haxchi title will be incapable of booting the Homebrew Launcher. Also, don't touch it.
+
+* **Note 2:** Make sure you're in sysNAND.
 
 **Step 2)** Boot **CBHC - Coldboot Haxchi Installer.**
 
