@@ -114,7 +114,9 @@ Set '**Autoboot**' to '**Disabled**' if you want this menu to keep popping up.
 
 Because we installed Coldboot Haxchi, we can't access the Homebrew Launcher using the Haxchi title. Wouldn't it be nice to still have access to the launcher through the system menu? Then lets set that up!
 
-* **NOTE:** If you took the time to go through the [**starter pack set-up tutorial**](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), you already have the necessary software required in the correct directories. You can skip to **Step 4**.
+* **NOTE:** You can install this to redNAND if you wish.
+
+* **NOTE 2:** If you took the time to go through the [**starter pack set-up tutorial**](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), you already have the necessary software required in the correct directories. You can skip to **Step 4**.
 
 **Step 1)** Make a folder called '**install**' to the root of your SD card.
 
