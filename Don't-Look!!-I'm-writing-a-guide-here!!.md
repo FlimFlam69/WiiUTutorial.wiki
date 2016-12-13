@@ -59,7 +59,7 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 **Step 7)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
 
-**Step 8)** Boot your Haxchi title to boot into **Mocha CFW.** 
+**Step 8)** Select/ Run your Haxchi title to boot into **Mocha CFW.** 
 
 **Step 9)** The Mocha CFW menu should pop up. Use the **d-pad** to cycle through options, and make sure everything is set to this:
 
