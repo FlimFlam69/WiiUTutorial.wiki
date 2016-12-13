@@ -86,19 +86,21 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 
 **Step 3)** Replace the 'config.txt' located in the 'haxchi' folder on the root of the SD card with the one you just downloaded.
 
-**Step 4)** Put the SD card into the SD Card slot in your Wii U.
+**Step 4)** Backup everything on your SD card to our PC.
 
-**Step 5)** Turn on your Wii U, and get to the [Homebrew Launcher](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) using your preferred method. 
+**Step 5)** Put the SD card into the SD Card slot in your Wii U.
+
+**Step 6)** Turn on your Wii U, and get to the [Homebrew Launcher](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) using your preferred method. 
 
 * **NOTE:** If you've been following the guide up until this point, you should be able to use Haxchi to get to the Homebrew Launcher.
 
-**Step 6)** Run the Haxchi Installer
+**Step 7)** Run the Haxchi Installer
 
-**Step 7)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
+**Step 8)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
 
-**Step 8)** Select/ Run your Haxchi title to boot into **Mocha CFW.** 
+**Step 9)** Select/ Run your Haxchi title to boot into **Mocha CFW.** 
 
-**Step 9)** The Mocha CFW menu should pop up. Use the **d-pad** to cycle through options, and make sure everything is set to this:
+**Step 10)** The Mocha CFW menu should pop up. Use the **d-pad** to cycle through options, and make sure everything is set to this:
 
 * Config view mode: **expert**
 * Skip the menu on launch: **on**
@@ -108,13 +110,15 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 * OTP redirection: **on**
 * Use syshax.xml (coldboothax): **off**
 
-**Step 10)** Press '**A**' to confirm and exit.
+**Step 11)** Press '**A**' to confirm and exit.
 
-**Step 11)** The following black screen that appears is the redNAND setup. Press the power button **on the console** you would like to dump your NAND.
+**Step 12)** The following black screen that appears is the redNAND setup. Press the power button **on the console** you would like to dump your NAND.
 
 * **NOTE:** Depending on what is installed on your console already, this process may take a while.
 
+**Step 13)** Your Wii U may end up on a black screen. This is normal, as the SD card has been reformatted. Put the SD card back into your PC, and restore the SD card with the backup you made in **Step 4**.
 
+After the process is complete, your Wii U will have booted into redNAND running CFW.
 
 
 
