@@ -72,7 +72,10 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 If successful, it will proceed to launch the system menu. Congratulations, you've successfully launched Mocha CFW!
 
-* **NOTE:** Holding '**A**' while the Haxchi title is booting up will now bring you to the homebrew launcher.
+* **NOTE:** Holding '**A**' while the Haxchi title is booting will now bring you to the homebrew launcher.
+
+* **NOTE:** Holding '**B**' while the Haxchi title is booting will bring up the Mocha CFW configuration menu.
+
 
 &nbsp;
 
