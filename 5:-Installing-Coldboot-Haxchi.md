@@ -79,7 +79,7 @@ To emphasize, you can still brick your Wii U.
      * Seriously, don't move the Coldboot Haxchi title. Like, don't move it anywhere after you install it. Don't put it in a folder. Don't take it out of a folder. **Don't move it.** I don't know how to be more clear about this.
 
 * **Don't update your Wii U.** 
-     * Take every precaution listed [**in this section.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo) If your Wii U happens to update, you will brick.
+     * Take every precaution listed [**in this section.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo) If your Wii U happens to update the sysNAND, you will brick.
 
 * **Don't run the Haxchi installer over the Haxchi Coldboothax title.**
     * This will absolutely brick your Wii U. If you are looking to uninstall Coldboothax Haxchi, [I have a guide for that.](https://github.com/FlimFlam69/WiiUTutorial/wiki/Installing-Coldboot-Haxchi#coldboothax-uninstalling-coldboot-haxhi)
