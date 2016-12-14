@@ -78,7 +78,7 @@ To emphasize, you can still brick your Wii U.
 
 * **Don't update your Wii U.** 
      * Take every precaution listed [**in this section.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo) If your Wii U happens to update the sysNAND, you will brick.
-* If you've configured Mocha CFW with redNAND, then you can delete the internet settings on the sysNAND and keep them on redNAND. This is the best way to block updates to ensure Nintendo doesn't mess with our settings.
+    * If you've configured Mocha CFW with redNAND, then you can delete the internet settings on the sysNAND and keep them on redNAND. This is the best way to block updates to ensure Nintendo doesn't mess with our settings.
 
 * **Don't run the Haxchi installer over the Coldboot Haxchi title.**
     * This will absolutely brick your Wii U. If you are looking to uninstall Coldboot Haxchi, [I have a guide for that.](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi#coldboothax-uninstalling-coldboot-haxchi)
