@@ -108,9 +108,6 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 * Config view mode: **expert**
 * Skip the menu on launch: **on**
 * Show launch image: **off**
-~~ * Don't relaunch OS: **on** ~~
-
-~~ * Launch System Menu: **on** ~~
 * redNAND: **on**  
 * SEEPROM redirection: **on**
 * OTP redirection: **on**
