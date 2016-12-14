@@ -80,9 +80,9 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 ### Haxchi for Mocha CFW with redNAND
 
 
-**Step 1)** Download the latest release of [**Mocha CFW**](http://wiiubru.com/appstore/zips/mocha.zip). Extract the '**apps**' folder into the '**wiiu**' folder.
+**Step 1)** Download the **first** release of [**Mocha CFW**](tps://github.com/dimok789/mocha/releases/tag/v0.1). Extract the '**apps**' folder into the '**wiiu**' folder.
 
-* **NOTE:** The newest version of Mocha CFW breaks redNAND. This will likely be fixed soon, but for now, use the [first release](https://github.com/dimok789/mocha/releases/tag/v0.1).
+* **NOTE:** The newest version of Mocha CFW breaks redNAND. This will likely be fixed soon, but for now, we'll be using the first release.
 
 **Step 2)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sYzNFXy1nWFR1bU0)
 
