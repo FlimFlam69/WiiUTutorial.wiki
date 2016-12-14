@@ -63,7 +63,7 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 * Skip the menu on launch: **on**
 * Show launch image: **off**
 * Don't relaunch OS: **on**
-* Launch System Menu: **off**
+* Launch System Menu: **on**
 * redNAND: **off**  
 
 **Step 10)** Press '**A**' to confirm and exit.
@@ -107,7 +107,7 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 * Skip the menu on launch: **on**
 * Show launch image: **off**
 * Don't relaunch OS: **on**
-* Launch System Menu: **off**
+* Launch System Menu: **on**
 * redNAND: **on**  
 * SEEPROM redirection: **on**
 * OTP redirection: **on**
