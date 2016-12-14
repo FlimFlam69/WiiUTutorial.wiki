@@ -79,6 +79,8 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 
 ### Haxchi for Mocha CFW with redNAND
 
+* The newest version of Mocha CFW breaks redNAND. This will likely be fixed soon, but for now, use the [first release](https://github.com/dimok789/mocha/releases/tag/v0.1).
+
 * **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
 
 **Step 1)** Download the latest release of [**Mocha CFW**](http://wiiubru.com/appstore/zips/mocha.zip). Extract the '**apps**' folder into the '**wiiu**' folder.
@@ -106,8 +108,8 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 * Config view mode: **expert**
 * Skip the menu on launch: **on**
 * Show launch image: **off**
-* Don't relaunch OS: **on**
-* Launch System Menu: **on**
+~~* Don't relaunch OS: **on**~~
+~~* Launch System Menu: **on**~~
 * redNAND: **on**  
 * SEEPROM redirection: **on**
 * OTP redirection: **on**
