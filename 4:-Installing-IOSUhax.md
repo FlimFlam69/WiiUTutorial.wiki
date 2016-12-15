@@ -61,7 +61,7 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 * Config view mode: **default**
 * Skip the menu on launch: **on**
-* Show launch image: **off**
+* Show launch image: **on**
 * Don't relaunch OS: **on**
 * Launch System Menu: **on**
 * redNAND: **off**  
@@ -105,7 +105,7 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 
 * Config view mode: **expert**
 * Skip the menu on launch: **on**
-* Show launch image: **off**
+* Show launch image: **on**
 * Don't relaunch OS: **off**
 * Launch System Menu: **on**
 * redNAND: **on**  
