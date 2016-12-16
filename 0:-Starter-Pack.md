@@ -28,7 +28,7 @@ If you prefer to have the Starter Pack already done for you, [here it is.](https
 
 * Download the latest release of the [**Homebrew Launcher Channel**](https://github.com/dimok789/homebrew_launcher/releases). Extract the contents of this .zip to the '**install**' folder on the root of your SD card.
 
-* Download the latest version of [**Mocha CFW**](http://wiiubru.com/appstore/zips/mocha.zip). Extract the '**apps**' folder into the '**wiiu**' folder.
+* Download the latest version of [**Mocha CFW**](https://github.com/dimok789/mocha/releases). Extract the '**apps**' folder into the '**wiiu**' folder.
 
 * Download the latest version of the [**Modified WUP Installer**](https://github.com/Yardape8000/wupinstaller/releases). Extract the '**wiiu'** folder into the root of your SD card.
 
