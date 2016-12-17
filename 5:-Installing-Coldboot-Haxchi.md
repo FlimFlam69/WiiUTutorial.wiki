@@ -100,7 +100,7 @@ Now when the Wii U is booting, you will see a small prompt appear on your displa
 
 > Autobooting... 
 
-During this prompt, you can press (or hold) the '**SYNC**' button on the Wii U itself to access the Coldboot Haxchi menu again. The one that looks like this:
+During this prompt, you can press (or hold) the '**Home**' button on the Wii U tablet (wii remote, classic controller, or pro controller) to access the Coldboot Haxchi menu again. The one that looks like this:
 
 * Boot System Menu
 * Boot Homebrew Launcher
