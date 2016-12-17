@@ -96,11 +96,11 @@ Again, I am no way responsible if you brick your Wii U.
 
 Now when the Wii U is booting, you will see a small prompt appear on your display and the Wii U tablet. It will look like this:
 
-> CBHC v1.2 by FIX94
+> CBHC v1.4 by FIX94
 
 > Autobooting... 
 
-During this prompt, you can press the '**SYNC**' button on the Wii U itself to access the Coldboot Haxchi menu again. The one that looks like this:
+During this prompt, you can press (or hold) the '**SYNC**' button on the Wii U itself to access the Coldboot Haxchi menu again. The one that looks like this:
 
 * Boot System Menu
 * Boot Homebrew Launcher
