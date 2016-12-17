@@ -32,7 +32,7 @@ If you've double checked everything in the above section, then we're ready to go
 
 **Step 1)** Download the latest [**Coldboot Haxchi installer.**](https://github.com/FIX94/haxchi/releases)
 
-* **Note:** Don't download the Haxchi Installer. You need the .zip file labeled with '**CBHC**'.
+* **Note:** A major bug has been reported for version 1.4. Please use 1.3 for the time being.
 
 **Step 2)** Extract the contents of the folder to the root of your SD card. 
 
