@@ -82,7 +82,7 @@ I'm assuming you've already followed the '*Kernel Exploit Prep Work: Setting up 
 
 **Step 7)** Get into the homebrew launcher with your preferred method.
 
-* #### **NOTE:** If you are trying to install/ run an eShop, Virtual Console, or DLC title, you need to be running the IOSUhax we configured in [this section.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax) It will not work otherwise.
+* ####**NOTE:** If you are trying to install/ run an eShop, Virtual Console, or DLC title, you need to be running the IOSUhax we configured in [this section.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax) It will not work otherwise.
 
 **Step 8)** Launch '**WUP Installer - Mod**'
 
