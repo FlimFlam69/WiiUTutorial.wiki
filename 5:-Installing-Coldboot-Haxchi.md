@@ -62,9 +62,9 @@ Move the arrow down to the '**Autoboot**' option. Press '**A**" until it looks l
 
    * Autoboot: **System Menu**
 
-**If you choose to use Mocha CFW with redNAND**
+* **If you choose to use Mocha CFW with redNAND**
 
-* Autoboot: **Mocha CFW**
+   * Autoboot: **Mocha CFW**
 
 **Step 10)** Now select '**Boot System Menu**' or '**Boot Mocha CFW**' (depending on what you chose above) and press '**A**'.
 
