@@ -11,7 +11,7 @@ So let's get down to it. We can either go one of two ways with this:
 
 CFW is short for **Custom Firmware**. Running this function in Mocha uses IOSUhax to patch the system menu (sysNAND) so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions. Games that don't match your Wii U's region will also run!
 
-* **NOTE:** If you plan on using [**Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi) with **Mocha CFW**, you can skip this entire procedure.
+* **NOTE:** If you plan on using [**Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi), you can skip this entire procedure. You won't need **Mocha CFW**.
 
 ### [Mocha CFW with redNAND](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax#haxchi-for-mocha-cfw-with-rednand)
 redNAND is short for '**Red**irected **NAND**'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as the custom firmware function. This means if you install something bad or screw up badly, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card.
@@ -39,7 +39,7 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 ### Haxchi for Mocha CFW
 
-* **NOTE:** If you plan on using [**Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi) with **Mocha CFW** (on sysNAND), you can skip this entire procedure.
+* **NOTE:** If you plan on using [**Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi), you can skip this entire procedure. You won't need **Mocha CFW**.
 
 * **NOTE 2:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
 
