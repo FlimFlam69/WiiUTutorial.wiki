@@ -111,7 +111,7 @@ If everything went well, you'll see your new game installed on the menu ready to
 * Websites where they provide these things for you
 * Copyrighted content in general
 
-> I installed an eShop, Virtual Console, or a DLC title and it's not working. Help!
+> I tried installing an eShop, Virtual Console, or a DLC title and it's not working on WUP installer. Help!
 
 * You need to configure and run IOSUhax before installing or even running the game from the system menu.
 
