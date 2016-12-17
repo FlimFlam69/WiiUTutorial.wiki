@@ -58,9 +58,9 @@ If you've double checked everything in the above section, then we're ready to go
 
 Move the arrow down to the '**Autoboot**' option. Press '**A**" until it looks like this:
 
-**If you choose to use a sig-patched system menu (sysNAND)**
+* **If you choose to use a sig-patched system menu (sysNAND)**
 
-* Autoboot: **System Menu**
+   * Autoboot: **System Menu**
 
 **If you choose to use Mocha CFW with redNAND**
 
