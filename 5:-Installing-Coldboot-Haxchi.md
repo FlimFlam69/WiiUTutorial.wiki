@@ -19,9 +19,6 @@ Coldboothax is dangerous. If things aren't setup correctly before we move on, **
 * **Haxchi is on your internal memory/ sysNAND.**
      * This means that your Haxchi title should be on your Wii U. If it is on USB, it will not work.
 
-* **Don't move Haxchi.**
-     * Put it in a spot where you know you won't move it. People have reported bricks and cited this as the reason.
-
 **I am not responsible if you brick your Wii U.**
 
 ---------------------------------------------
@@ -79,8 +76,8 @@ To emphasize, you can still brick your Wii U.
 
 * **Make sure the Coldboot Haxchi title is in a safe place.**
      * You should have ensured that the Colboot Haxchi title is in a safe place on the system menu **prior** to installation. If you need to move it, [uninstall Coldboot Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi#coldboothax-uninstalling-coldboot-haxchi), move the title, and then reinstall.
-     * You need to make sure Coldboot Haxchi title **does not get deleted** or **moved.** If you move or delete Haxchi, you will brick your Wii U. Put the title in a safe place on the Wii U **prior** to installation.
-     * Seriously, don't move the Coldboot Haxchi title. Like, don't move it anywhere after you install it. Don't put it in a folder. Don't take it out of a folder. **Don't move it.** I don't know how to be more clear about this.
+     * You need to make sure Coldboot Haxchi title **does not get deleted**. If you delete Haxchi, you will brick your Wii U. Put the title in a safe place on the Wii U **prior** to installation.
+     * **Don't move the Coldboot Haxchi title to USB.**
 
 * **Don't update your Wii U.** 
      * Take every precaution listed [**in this section.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo) If your Wii U happens to update the sysNAND, you will brick.
