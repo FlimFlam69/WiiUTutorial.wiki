@@ -121,7 +121,7 @@ If everything went well, you'll see your new game installed on the menu ready to
 
 > **I get this error in WUP Installer: 0xFFFBF440. What does this mean?**
 
-* The answer to this is unclear at the moment. Modify the originally obtained ticket again, and redownload the game from NUSGrabber. This has been reported to work, even after several attempts.
+* The answer to this is unclear at the moment. Redownload the game from another NUSGrabber. This has been reported to work, even after several attempts.
 
 
 > **The installation process failed without giving me a solid error**
