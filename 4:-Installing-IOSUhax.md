@@ -39,7 +39,9 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 ### Haxchi for Mocha CFW
 
-* **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
+* **NOTE:** If you plan on using [**Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi) with **Mocha CFW** (on sysNAND), you can skip this entire procedure.
+
+* **NOTE 2:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
 
 **Step 1)** Download the latest release of [**Mocha CFW**](http://wiiubru.com/appstore/#/app/mocha). Extract the '**apps**' folder into the '**wiiu**' folder.
 
