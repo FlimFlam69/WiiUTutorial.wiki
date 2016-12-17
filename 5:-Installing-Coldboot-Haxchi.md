@@ -58,9 +58,15 @@ If you've double checked everything in the above section, then we're ready to go
 
 Move the arrow down to the '**Autoboot**' option. Press '**A**" until it looks like this:
 
-* Autoboot: Mocha CFW
+**If you choose to use a sig-patched system menu (sysNAND)**
 
-**Step 10)** Now select '**Boot Mocha CFW**' and press '**A**'.
+* Autoboot: **System Menu**
+
+**If you choose to use Mocha CFW with redNAND**
+
+* Autoboot: **Mocha CFW**
+
+**Step 10)** Now select '**Boot System Menu**' or '**Boot Mocha CFW**' (depending on what you chose above) and press '**A**'.
 
 This will automatically boot Mocha CFW when you turn on the Wii U. Congratulations, you've installed Coldboot Haxchi!
 
