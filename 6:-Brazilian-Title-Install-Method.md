@@ -140,7 +140,7 @@ If everything went well, you'll see your new game installed on the menu ready to
 
 > **Can I bring my saves over from Loadiine?**
 
-* Absolutely, you must use Saviine. Check out the write up in the ['And Other Various Things...'](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-And-Other-Various-Things...) section.
+* Absolutely, you must use Saviine. Check out the write up in the ['/r/WiiUHacks Wiki'](https://www.reddit.com/r/WiiUHacks/wiki/various).
 
 > **Can I update my games?**
 
