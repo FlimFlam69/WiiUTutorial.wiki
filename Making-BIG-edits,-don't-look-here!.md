@@ -87,7 +87,7 @@ Press '**A**' to install Haxchi.
 
 **Step 15)** Launch Haxchi. After about 30 seconds, it should reload the system menu. This means that you're now running **HaxchiFW**.
 
-**Step 16)** Launch Haxchi again while holding '**B**'.
+**Step 16)** Launch Haxchi again. While It's booting, hold '**B**'.
 
 **Step 17)** You'll be looking at the WUP Installer MOD. Press '**A**' to install the Homebrew Launcher Channel.
 
