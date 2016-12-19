@@ -10,7 +10,9 @@ If you have any other questions, check the [**F.A.Q.**](https://www.reddit.com/r
 
 * The latest versions of **Haxchi** and **Coldboot Haxchi** both have built-in CFW functions. If you're not using redNAND, you should be using these functions instead of **Mocha CFW**.
 
-* I've updated the guide to streamline things a bit more. Also, if you have a question - please ask me on the [**/r/WiiUHacks Q&A thread**](https://www.reddit.com/r/WiiUHacks/comments/5hbn9v/wiiu_hacking_qa_general_why_does_my_console_not/). Issues/ tickets should only be made if you have a correction to be made in the guide.
+* I've updated the guide to streamline things a bit more. 
+
+* If you have a question - please ask me on the [**/r/WiiUHacks Q&A thread**](https://www.reddit.com/r/WiiUHacks/comments/5hbn9v/wiiu_hacking_qa_general_why_does_my_console_not/). Issues/ tickets should only be made if you have a correction to be made in the guide.
 
 ## **Table of Contents**
 
