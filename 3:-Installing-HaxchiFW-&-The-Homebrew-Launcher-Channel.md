@@ -35,7 +35,7 @@ In order to successfully install Haxchi, you will need to *legitamately* own and
 |  Yoshi's Island DS |
 |  Yoshi's Touch & Go |
 
-* **NOTE:** Currently, Kirby: Mass Attack is the cheapest (on sale at $4.99) on the eShop. When the sale ends, then Brain Age should be the cheapest ($6.99). If you already own one of these games, you can proceed. We will be replacing files in the VC game you choose to use, so they will be rendered unplayable. If you wish to play the game again you can delete it and then redownload it from the eShop - though that will completely dismantle the work we accomplish in this section. 
+* **NOTE:** Currently, Brain Age is the cheapest ($6.99) on the eShop. If you already own one of these games, you can proceed. We will be replacing files in the VC game you choose to use, so they will be rendered unplayable. If you wish to play the game again you can delete it and then redownload it from the eShop - though that will completely dismantle the work we accomplish in this section. 
 
 * **NOTE 2:** If you've had Brain Age/ Brain Training installed on your Wii U for a while, try deleting it and redownloading the game from the eShop. Older versions of the game will not work with Haxchi. 
 
