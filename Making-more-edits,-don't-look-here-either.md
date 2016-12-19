@@ -19,15 +19,7 @@ In this section, I will be walking you through the process of installing **redNA
 
 &nbsp;
 
-## Mocha CFW
-
-In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-Haxchi), we installed Haxchi and it was configured by default to load the Homebrew Launcher. We're going to change that to load into the **Signature Patched System Menu** or **Mocha CFW with redNAND** (whatever you chose).
-
-* *I'm writing this assuming that you have already installed Haxchi and still have the tools that were used. If not, take the time to set up your SD card with the Haxchi Installer as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack).*
-
-&nbsp;
-
-### Haxchi for Mocha CFW with redNAND
+## Haxchi for Mocha CFW with redNAND
 
 * **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
 
