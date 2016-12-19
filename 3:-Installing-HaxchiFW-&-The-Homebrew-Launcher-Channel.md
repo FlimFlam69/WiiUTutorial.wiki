@@ -102,4 +102,4 @@ When you exit to the system menu, you'll see that the Homebrew Launcher Channel 
 &nbsp;
 
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
-## *Continue to [Installing IOSUhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)*
+## *Continue to [Installing redNAND with Mocha CFW](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW)*
