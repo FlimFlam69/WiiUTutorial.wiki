@@ -87,7 +87,7 @@ Press '**A**' to install Haxchi.
 
 **Step 15)** Launch Haxchi. After about 30 seconds, it should reload the system menu.
 
-* **NOTE:** This means that you're now running CFW.
+* **NOTE:** This means that you're now running **HaxchiFW**.
 
 **Step 16)** Launch Haxchi again while holding '**B**'.
 
