@@ -6,8 +6,6 @@ Your Wii U is in no danger if you decide to run an exploit. This is a very safe 
 
 If you have any other questions, check the [**F.A.Q.**](https://www.reddit.com/r/WiiUHacks/wiki/faq) first before you ask in the Q&A thread! I will try my best to answer any questions.
 
-If you're a returning user, [**check this section**](https://github.com/FlimFlam69/WiiUTutorial/wiki/Guide-Updates) to see what exactly has been updated!
-
 ## **Announcements**
 
 * Dimok's new **Mocha CFW** has been [**implemented into the guide**.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax) The [**Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi) section has been updated as well.
