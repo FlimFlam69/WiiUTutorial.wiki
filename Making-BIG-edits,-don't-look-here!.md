@@ -1,8 +1,10 @@
 ## ~Under Construction~
 
-Now that we can get into the Homebrew Launcher, lets install Haxchi to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew.
+Now that we can get into the Homebrew Launcher, we have a good entry point to start doing all kinds of fun stuff! In this particular section, we're going to be doing a couple things in to get the most out of the Wii U. 
 
-* *This is written with the assumption that you have at least set up your SD card as instructed by the [Preparing & Running the Kernel Exploit](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) section. I specifically want the Homebrew Launcher in the correct spot on your SD card.*
+We'll be installing Haxchi to run homebrew off the system menu. But we won't be launching just any kind of homebrew - because we're going to boot into Haxchi's built in custom firmware that I like to call, **HaxchiFW**. This will then allow us to install the **Homebrew Launcher Channel** directly to our system menu, so we won't have to use a network to get into the Homebrew Launcher again.
+
+**HaxchiFW** uses IOSUhax to patch the system menu (sysNAND) so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions. Games that don't match your Wii U's region will also run!
 
 &nbsp;
 
