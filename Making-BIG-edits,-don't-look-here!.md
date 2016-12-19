@@ -43,6 +43,8 @@ In order to successfully install Haxchi, you will need to *legitamately* own and
 
 * **NOTE 4:** If you don't already own one of these games, you need to remove any kind of update-blocking precautions you may be using to access the eShop. Once you're done, make sure to reapply update-blocking precautions.
 
+&nbsp;
+
 ## Installing Haxchi & The Homebrew Channel
 
 * **NOTE:** If you took the time to go through the [**starter pack set-up tutorial**](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), you can skip to **Step 8**.
