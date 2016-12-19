@@ -45,7 +45,7 @@ In order to successfully install Haxchi, you will need to *legitamately* own and
 
 &nbsp;
 
-## Installing Haxchi & The Homebrew Channel
+## Installing HaxchiFW & The Homebrew Channel
 
 * **NOTE:** If you took the time to go through the [**starter pack set-up tutorial**](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), you can skip to **Step 8**.
 
