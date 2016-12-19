@@ -9,6 +9,8 @@ redNAND is short for '**Red**irected **NAND**'. Simply put, it's your system men
 
 * **NOTE:** vWii **will not work** if you try to access it from redNAND. Also, vWii Virtual Console games **will not work** on redNAND. However, you can access vWii and play vWii Virtual Console games when using just the **Signature Patched System Menu**.
 
+In this section, I will be walking you through the process of installing **redNAND** with **Mocha CFW**. **Mocha CFW** is in many ways, very much like **HaxchiFW** from the last section. The biggest difference here is that it can take advantage of redNAND.
+
 --------------------------------------------------------------------------
 
 **Odds are low, but you can potentially brick your Wii U by attempting to use redNAND. Proceed with caution. I am not responsible for any bricks that you may cause.**
@@ -17,7 +19,7 @@ redNAND is short for '**Red**irected **NAND**'. Simply put, it's your system men
 
 &nbsp;
 
-## Modifying Haxchi
+## Mocha CFW
 
 In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-Haxchi), we installed Haxchi and it was configured by default to load the Homebrew Launcher. We're going to change that to load into the **Signature Patched System Menu** or **Mocha CFW with redNAND** (whatever you chose).
 
