@@ -4,7 +4,7 @@ Now that we can get into the Homebrew Launcher, we have a good entry point to st
 
 We'll be installing Haxchi to run homebrew off the system menu. But we won't be launching just any kind of homebrew - because we're going to boot into Haxchi's built in custom firmware that I like to call, **HaxchiFW**. This will then allow us to install the **Homebrew Launcher Channel** directly to our system menu, so we won't have to use a network to get into the Homebrew Launcher again.
 
-**HaxchiFW** uses IOSUhax to patch the system menu (sysNAND) so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions. Games that don't match your Wii U's region will also run!
+**HaxchiFW** uses IOSUhax to patch the system menu so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions. Games that don't match your Wii U's region will also run!
 
 &nbsp;
 
