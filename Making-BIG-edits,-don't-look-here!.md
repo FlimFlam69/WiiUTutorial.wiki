@@ -91,13 +91,11 @@ Press '**A**' to install Haxchi.
 
 When you exit to the system menu, you'll see that the Homebrew Launcher Channel installed. You can now launch the Homebrew Channel directly from the system menu!
 
-* Remember, every time you turn on the Wii U - you need to run the Haxchi title to turn on signature patches. You cannot use the Homebrew Launcher Channel unless you're have signature patches **on**.
+* Remember, every time you turn on the Wii U - you need to run the Haxchi title to turn on signature patches. You **cannot** use the Homebrew Launcher Channel unless you have **signature patches on**.
 
 * Holding '**A**' while the Haxchi title is booting will also bring you to the homebrew launcher.
 
 * Holding '**B**' while the Haxchi title is booting will now bring you to the WUP Installer MOD.
-
-
 
 &nbsp;
 
