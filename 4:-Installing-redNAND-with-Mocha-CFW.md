@@ -75,7 +75,11 @@ In this section, I will be walking you through the process of installing **redNA
 
 **Step 16)** Boot your Wii U up. Make a folder called '**sysNAND**' on the system menu.
 
-**Step 17)** Launch the Haxchi title.
+**Step 17)** **[Optional]** Delete your **network settings**.
+
+* **NOTE:** This step is to prevent updates from happening to your sysNAND if you plan on predominantly using redNAND.
+
+**Step 18)** Launch the Haxchi title.
 
 Launching the Haxchi title will proceed to launch Mocha CFW with redNAND. If you don't see the '**sysNAND**' folder you just made in **Step 16**, congratulations! You've successfully booted Mocha CFW with redNAND.
 
