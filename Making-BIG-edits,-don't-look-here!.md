@@ -1,4 +1,4 @@
-## Under Construction
+## ~Under Construction~
 
 Now that we can get into the Homebrew Launcher, lets install Haxchi to the System Menu so we don't need any wireless connections anymore to run hacks or homebrew.
 
