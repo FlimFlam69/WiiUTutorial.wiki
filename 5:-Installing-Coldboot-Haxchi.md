@@ -4,7 +4,7 @@ If you have been following the guide up until now, we can now run [**HaxchiFW**]
 
 **Proceed with caution:** *This is an optional procedure.* Right now Coldboothax is still very early in development. Because of this, there are numerous ways you can brick your Wii U before and after using this method. **Please read through all the brick warnings in this section.** I am not responsible for any bricked Wii Us.
 
-* If using redNAND, I'm assuming you've configured **Mocha CFW** as directed by the [**last section.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax#mocha-cfw-with-rednand) 
+* If using redNAND, I'm assuming you've configured **Mocha CFW** as directed by the [**last section.**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW) 
 
 * *Thanks to FIX94 for this awesome tool!*
 
