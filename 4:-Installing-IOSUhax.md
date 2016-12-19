@@ -44,7 +44,7 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 * **NOTE 2:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
 
-**Step 1)** You need to make sure you have the *latest* release of the Haxchi Installer. 
+**Step 1)** You need to make sure you have the *latest* release of the [**Haxchi Installer.**](https://github.com/FIX94/haxchi/releases) 
 
 **Step 2)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sWmVpTDVRUnJUMzg)
 
