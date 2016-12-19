@@ -85,9 +85,7 @@ Press '**A**' to install Haxchi.
 
 * **NOTE:** If it freezes after it says it's done installing, you can just hold the power button until the Wii U turns off. After that, turn the Wii U back on.
 
-**Step 15)** Launch Haxchi. After about 30 seconds, it should reload the system menu.
-
-* **NOTE:** This means that you're now running **HaxchiFW**.
+**Step 15)** Launch Haxchi. After about 30 seconds, it should reload the system menu. This means that you're now running **HaxchiFW**.
 
 **Step 16)** Launch Haxchi again while holding '**B**'.
 
