@@ -67,15 +67,27 @@ In order to successfully install Haxchi, you will need to *legitamately* own and
 
 **Step 11)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method, and launch the '**Haxchi Installer**'.
 
-**Step 6)** A black screen will appear with the name of the app, and credits on the top. It will automatically detect compatible Haxchi titles installed on your Wii U's internal storage. Select the game and press '**A**'.
+**Step 12)** A black screen will appear with the name of the app, and credits on the top. It will automatically detect compatible Haxchi titles installed on your Wii U's internal storage. Select the game and press '**A**'.
 
-**Step 7)** It will give you a message that reads:
+**Step 13)** It will give you a message that reads:
 
 > This will install Haxchi. To remove it you have to delete and re-install the game. If you are sure press A, else press HOME.
 
 Press '**A**' to install Haxchi.
 
-This will proceed to install Haxchi, and it will then reboot to the system menu. If it worked, you should be seeing the Haxchi icon instead of the chosen DS virtual console game! 
+**Step 14)** It should bring you back to the system menu. When it does, restart your Wii U. 
+
+* **NOTE:** If it freezes after it says it's done installing, you can just hold the power button until the Wii U turns off. After that, turn the Wii U back on.
+
+**Step 15)** Launch Haxchi. After about 30 seconds, it should reload the system menu.
+
+* **NOTE:** This means that you're now running CFW.
+
+**Step 16)** Launch Haxchi again while holding '**B**'.
+
+**Step 17)** You'll be looking at the WUP Installer MOD. Press '**A**' to install the Homebrew Launcher Channel.
+
+**Step 18)** Press '**Home**' to exit.
 
 &nbsp;
 
