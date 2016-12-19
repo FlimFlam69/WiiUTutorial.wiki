@@ -44,7 +44,7 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 **Step 2)** Replace the '**config.txt**' located in the '**haxchi**' folder on the root of the SD card with the one you just downloaded.
 
-* **NOTE:** You're not done yet, **keep reading.**
+* **NOTE:** This is the point where a lot of users think they're done. You're not done yet, **keep reading.**
 
 **Step 3)** Put the SD card into the SD Card slot in your Wii U.
 
