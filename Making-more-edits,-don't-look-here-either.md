@@ -77,7 +77,7 @@ In this section, I will be walking you through the process of installing **redNA
 
 **Step 17)** Launch the Haxchi title.
 
-If you don't see the '**sysNAND**' folder you just made in **Step 16**, congratulations! You've successfully booted Mocha CFW with redNAND.
+Launching the Haxchi title will proceed to launch Mocha CFW with redNAND. If you don't see the '**sysNAND**' folder you just made in **Step 16**, congratulations! You've successfully booted Mocha CFW with redNAND.
 
 * **NOTE:** Holding '**A**' while the Haxchi title is booting will now bring you to the homebrew launcher.
 
