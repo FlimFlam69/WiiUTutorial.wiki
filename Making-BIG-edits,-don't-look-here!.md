@@ -59,13 +59,13 @@ In order to successfully install Haxchi, you will need to *legitamately* own and
 
 **Step 7)** Extract the contents of this .zip to the '**install**' folder on the root of your SD card.
 
-**Step 8)** Download my modified [**config.txt**]().
+**Step 8)** Download my modified [**config.txt**](https://drive.google.com/open?id=0BzJAGHWBJ_5sbXBBTXQyMlVRX0U).
 
-**Step 8)** Replace the '**config.txt**' located in the '**haxchi**' folder on the root of the SD card with the one you just downloaded.
+**Step 9)** Replace the '**config.txt**' located in the '**haxchi**' folder on the root of the SD card with the one you just downloaded.
 
-**Step 9)** Put the SD card into the SD Card slot in your Wii U
+**Step 10)** Put the SD card into the SD Card slot in your Wii U
 
-**Step 5)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method, and launch the '**Haxchi Installer**'.
+**Step 11)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method, and launch the '**Haxchi Installer**'.
 
 **Step 6)** A black screen will appear with the name of the app, and credits on the top. It will automatically detect compatible Haxchi titles installed on your Wii U's internal storage. Select the game and press '**A**'.
 
