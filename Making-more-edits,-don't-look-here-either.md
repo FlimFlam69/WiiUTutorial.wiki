@@ -67,7 +67,7 @@ In this section, I will be walking you through the process of installing **redNA
 
 * **NOTE:** Depending on what is installed on your console already, this process may take a while.
 
-**Step 14)** Your Wii U will end up on a black screen after the process has been completed. This is normal, as the SD card has been reformatted. Put the SD card back into your PC, and restore the SD card with the backup you made in **Step 4**.
+**Step 14)** Your Wii U will end up on a black screen after the process has been completed. This is normal, as the SD card has been reformatted. Put the SD card back into your PC, and restore the SD card with the backup you made in **Step 5**.
 
 * **NOTE:** The SD card has significantly less space now because your NAND backup resides in an invisible partition on the SD card.
 
