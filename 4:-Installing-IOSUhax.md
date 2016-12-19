@@ -1,6 +1,3 @@
-
-## Installing IOSUhax
-
 So now that we have installed Haxchi, it's now much easier to boot whatever homebrew we want. For some people, just having the homebrew launcher accessible through the system menu is enough, but you're here because you want to go a bit deeper down this rabbit hole. Instead of the homebrew channel, let's boot IOSUhax!
 
 So let's get down to it. We can either go one of two ways with this: 
