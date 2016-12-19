@@ -12,6 +12,8 @@ If you're a returning user, [**check this section**](https://github.com/FlimFlam
 
 * Dimok's new **Mocha CFW** has been [**implemented into the guide**.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax) The [**Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi) section has been updated as well.
 
+* The latest versions of **Haxchi** and **Coldboot Haxchi** both have built in CFW functions. If you're not using redNAND, you should be using these functions instead of **Mocha CFW**.
+
 ## **Table of Contents**
 
 ### 0) [Starter Pack Setup](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack)
