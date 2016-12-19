@@ -20,9 +20,9 @@ We will be grabbing the game of your choice from Nintendo directly in the format
 
 **Step 4)** A list of games will be displayed. On the upper left hand corner, choose the region from the drop down box that matches your Wii U. The list of games will be filtered for that specific region.
 
-* **NOTE:** You don't have to worry about filtering games by region if you plan on running [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax) before running titles.
+* **NOTE:** You don't have to worry about filtering games by region if you plan on running [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW) before running titles.
 
-* #### **NOTE 2:** The titles in red (eShop, Virtual Console, and DLC) can be installed and ran if you are running [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax).
+* #### **NOTE 2:** The titles in red (eShop, Virtual Console, and DLC) can be installed and ran if you are running [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW).
 
 **Step 5)** Select the game of your choice and click 'Download Selected'. A window will pop up with an empty bar and a big button that says 'Download'. Hit 'Download' and it'll ask you what folder you want the game to go in. Find and select the folder we made back in **Step 2**. 
 
@@ -83,7 +83,7 @@ I'm assuming you've already followed the '*Kernel Exploit Prep Work: Setting up 
 **Step 7)** Get into the homebrew launcher with your preferred method.
 
 
-* **NOTE: If you are trying to install/ run an eShop, Virtual Console, or DLC title, you need to be running either [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax). It will not work otherwise.**
+* **NOTE: If you are trying to install/ run an eShop, Virtual Console, or DLC title, you need to be running either [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW). It will not work otherwise.**
 
 **Step 8)** Launch '**WUP Installer - Mod**'
 
@@ -95,7 +95,7 @@ I'm assuming you've already followed the '*Kernel Exploit Prep Work: Setting up 
 
 If everything went well, you'll see your new game installed on the menu ready to be played! You can make sure it installed into the correct directory by checking where it has installed in 'System Settings' under 'Data Management.'
 
-* **NOTE: Again, if you're trying to install/ run an eShop, Virtual Console, or DLC title - you need to be running IOSUhax. This means that every time you reboot the system, you have to run IOSUhax again to install/ run/ play any kind of eShop, Virtual Console, out of region game, or DLC that you installed.**
+* **NOTE: Again, if you're trying to install/ run an eShop, Virtual Console, or DLC title - you need to be running either [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW). This means that every time you reboot the system, you have to run [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW) again to install/ run/ play any kind of eShop, Virtual Console, out of region game, or DLC that you installed.**
 
 &nbsp;
 
