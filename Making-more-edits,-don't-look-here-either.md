@@ -35,7 +35,7 @@ In this section, I will be walking you through the process of installing **redNA
 
 **Step 4)** Replace the '**config.txt**' located in the '**haxchi**' folder on the root of the SD card with the one you just downloaded.
 
-**Step 5)** Backup everything on your SD card to our PC.
+**Step 5)** Backup everything on your SD card to your PC.
 
 **Step 6)** Put the SD card into the SD Card slot in your Wii U.
 
