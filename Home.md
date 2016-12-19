@@ -44,14 +44,12 @@ We'll be installing Haxchi to run homebrew off the system menu. But we won't be 
 * Obtaining a Compatible Haxchi Title   
 * HaxchiFW & The Homebrew Launcher Channel
 
-### 4) [Installing IOSUhax](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)
+### 4) [Installing redNAND with Mocha CFW](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)
 
-So now that we have installed Haxchi, it's now much easier to boot whatever homebrew we want (from the system menu). For some people, just having the homebrew launcher accessible through the system menu is enough, but you're here because you want to go a bit deeper down this rabbit hole. Instead of the homebrew channel, let's boot IOSUhax! This part of the guide contains the following sections:
-   
-   * Installing IOSUhax
-   * Modifying Haxchi
-* Haxchi for Haxchi for Signature Patched System Menu
-* Haxchi for Mocha CFW with redNAND
+redNAND is short for 'Redirected NAND'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as HaxchiFW. This means if you install something bad or screw up badly, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card. This part of the guide contains the following sections:
+
+   * redNAND & Mocha CFW
+   * Haxchi for Mocha CFW with redNAND
 
 ### 5) [Installing Coldboot Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi)
 
