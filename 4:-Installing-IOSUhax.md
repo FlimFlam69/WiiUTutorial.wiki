@@ -65,7 +65,7 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 * Config view mode: **default**
 * Skip the menu on launch: **on**
-* Show launch image: **on**
+* Show launch image: **off**
 * Don't relaunch OS: **on**
 * Launch System Menu: **on**
 * redNAND: **off**  
