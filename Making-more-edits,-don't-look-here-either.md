@@ -25,35 +25,6 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 &nbsp;
 
-### Haxchi for Signature Patched System Menu
-
-* **NOTE:** If you plan on using [**Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi), you can skip this entire procedure.
-
-**Step 1)** Download my modified [**config.txt**](https://drive.google.com/open?id=0BzJAGHWBJ_5sWmVpTDVRUnJUMzg)
-
-**Step 2)** Replace the '**config.txt**' located in the '**haxchi**' folder on the root of the SD card with the one you just downloaded.
-
-* **NOTE:** This is the point where a lot of users think they're done. You're not done yet, **keep reading.**
-
-**Step 3)** Put the SD card into the SD Card slot in your Wii U.
-
-**Step 4)** Turn on your Wii U, and get to the [**Homebrew Launcher**](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) using your preferred method. 
-
-* **NOTE:** If you've been following the guide up until this point, you should be able to use Haxchi to get to the Homebrew Launcher.
-
-**Step 5)** Run the Haxchi Installer
-
-**Step 6)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
-
-**Step 7)** Select/ Run your Haxchi title.
-
-If successful, it will proceed to launch the system menu. Congratulations, you've successfully launched a signature patched system menu!
-
-* **NOTE:** Holding '**A**' while the Haxchi title is booting will now bring you to the homebrew launcher.
-
-
-&nbsp;
-
 ### Haxchi for Mocha CFW with redNAND
 
 * **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
