@@ -43,7 +43,7 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 * **NOTE 2:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
 
-**Step 1)** Download the latest release of [**Mocha CFW**](http://wiiubru.com/appstore/#/app/mocha). Extract the '**apps**' folder into the '**wiiu**' folder.
+**Step 1)** Create a folder called '**mocha**' in the '**apps**' folder. Download the latest version of [**Mocha CFW**](https://github.com/dimok789/mocha/releases). Extract the '**mocha.elf**' into the '**mocha**' folder you just made.
 
 **Step 2)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sYzNFXy1nWFR1bU0)
 
@@ -85,7 +85,7 @@ If successful, it will proceed to launch the system menu. Congratulations, you'v
 
 * **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
 
-**Step 1)** Download the latest release of [**Mocha CFW**](http://wiiubru.com/appstore/#/app/mocha). Extract the '**apps**' folder into the '**wiiu**' folder.
+**Step 1)** Create a folder called '**mocha**' in the '**apps**' folder. Download the latest version of [**Mocha CFW**](https://github.com/dimok789/mocha/releases). Extract the '**mocha.elf**' into the '**mocha**' folder you just made.
 
 **Step 2)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sYzNFXy1nWFR1bU0)
 
