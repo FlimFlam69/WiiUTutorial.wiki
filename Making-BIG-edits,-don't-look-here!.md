@@ -43,13 +43,25 @@ Let's install Haxchi to launch Homebrew from the System Menu!
 
 * **NOTE 4:** If you don't already own one of these games, you need to remove any kind of update-blocking precautions you may be using to access the eShop. Once you're done, make sure to reapply update-blocking precautions.
 
-**Step 2)** You need to download the latest release of the [**Haxchi Installer**](https://github.com/FIX94/haxchi/releases)
+**Step 2)** Download the latest release of the [**Haxchi Installer**](https://github.com/FIX94/haxchi/releases)
 
-* **NOTE:** If you took the time to go through the [**starter pack set-up tutorial**](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), you already have the necessary software required in the correct directories. You can skip to **Step 4**.
+* **NOTE:** If you took the time to go through the [**starter pack set-up tutorial**](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), you already have the necessary software required in the correct directories. You can skip to **Step 8**.
 
 **Step 3)** Extract the '**haxchi**' folder and '**wiiu**' folder into the root of your SD card.
 
-**Step 4)** Put the SD card into the SD Card slot in your Wii U
+**Step 4)** You need to download the latest release of the [**WUP Installer MOD**](https://github.com/Yardape8000/wupinstaller/releases/tag/y1.3)
+
+**Step 5)** Extract the '**wiiu**' folder into the root of your SD card.
+
+**Step 6)** Download the latest release of the [**Homebrew Launcher Channel**](https://github.com/dimok789/homebrew_launcher/releases). 
+
+**Step 7)** Extract the contents of this .zip to the 'install' folder on the root of your SD card.
+
+**Step 8)** Download my modified [**config.txt**]().
+
+**Step 9)** Replace the '**config.txt**' located in the '**haxchi**' folder on the root of the SD card with the one you just downloaded.
+
+**Step 10)** Put the SD card into the SD Card slot in your Wii U
 
 **Step 5)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method, and launch the '**Haxchi Installer**'.
 
