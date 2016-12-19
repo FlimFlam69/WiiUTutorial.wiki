@@ -7,19 +7,20 @@ So now that we have installed Haxchi, it's now much easier to boot whatever home
 
 So let's get down to it. We can either go one of two ways with this: 
 
-### [Mocha CFW](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax#haxchi-for-mocha-cfw)
+### [Signature Patched System Menu]()
 
-CFW is short for **Custom Firmware**. Running this function in Mocha uses IOSUhax to patch the system menu (sysNAND) so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions. Games that don't match your Wii U's region will also run!
+Running this function in Haxchi uses IOSUhax to patch the system menu (sysNAND) so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions. Games that don't match your Wii U's region will also run!
 
-* **NOTE:** If you plan on using [**Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi), you can skip this entire procedure. You won't need **Mocha CFW**.
+* **NOTE:** If you plan on using [**Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi), you can skip this entire procedure.
 
-### [Mocha CFW with redNAND](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax#haxchi-for-mocha-cfw-with-rednand)
-redNAND is short for '**Red**irected **NAND**'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as the custom firmware function. This means if you install something bad or screw up badly, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card.
+### [Mocha CFW with redNAND](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax#haxchi-for-mocha-cfw)
+
+redNAND is short for '**Red**irected **NAND**'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as the signature patched system menu. This means if you install something bad or screw up badly, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card.
 * For 8gb (white) Wii U models, this requires a 16gb+ SD card
 * For 32gb (black) Wii U models, this requires a 64gb+ SD card
 
 
-* **NOTE:** vWii **will not work** if you try to access it from redNAND. Also, vWii virtual console games **will not work** on redNAND. However, you can access vWii and play vWii virtual console games when using **Mocha CFW without redNAND**.
+* **NOTE:** vWii **will not work** if you try to access it from redNAND. Also, vWii virtual console games **will not work** on redNAND. However, you can access vWii and play vWii virtual console games when using just the **Signature Patched System Menu**.
 
 --------------------------------------------------------------------------
 
@@ -37,15 +38,15 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 &nbsp;
 
-### Haxchi for Mocha CFW
+### Haxchi for Signature Patched System Menu
 
-* **NOTE:** If you plan on using [**Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi), you can skip this entire procedure. You won't need **Mocha CFW**.
+* **NOTE:** If you plan on using [**Coldboot Haxchi**](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi), you can skip this entire procedure.
 
 * **NOTE 2:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 2**
 
-**Step 1)** Create a folder called '**mocha**' in the '**apps**' folder. Download the latest version of [**Mocha CFW**](https://github.com/dimok789/mocha/releases). Extract the '**mocha.elf**' into the '**mocha**' folder you just made.
+**Step 1)** You need to make sure you have the latest release of the Haxchi Installer. You need at least Haxchi 2.4
 
-**Step 2)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sYzNFXy1nWFR1bU0)
+**Step 2)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sWmVpTDVRUnJUMzg)
 
 **Step 3)** Replace the 'config.txt' located in the 'haxchi' folder on the root of the SD card with the one you just downloaded.
 
@@ -59,24 +60,11 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 **Step 7)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
 
-**Step 8)** Select/ Run your Haxchi title to boot into **Mocha CFW.** 
+**Step 8)** Select/ Run your Haxchi title to boot into the **signature patched system menu.** 
 
-**Step 9)** The Mocha CFW menu should pop up. Use the **d-pad** to cycle through options, and make sure everything is set to this:
-
-* Config view mode: **default**
-* Skip the menu on launch: **on**
-* Show launch image: **off**
-* Don't relaunch OS: **on**
-* Launch System Menu: **on**
-* redNAND: **off**  
-
-**Step 10)** Press '**A**' to confirm and exit.
-
-If successful, it will proceed to launch the system menu. Congratulations, you've successfully launched Mocha CFW!
+If successful, it will proceed to launch the system menu. Congratulations, you've successfully launched a signature patched system menu!
 
 * **NOTE:** Holding '**A**' while the Haxchi title is booting will now bring you to the homebrew launcher.
-
-* **NOTE:** Holding '**B**' while the Haxchi title is booting will bring up the Mocha CFW configuration menu.
 
 
 &nbsp;
