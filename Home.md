@@ -46,7 +46,7 @@ We'll be installing Haxchi to run homebrew off the system menu. But we won't be 
 
 ### 4) [Installing redNAND with Mocha CFW](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)
 
-redNAND is short for 'Redirected NAND'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as HaxchiFW. This means if you install something bad or screw up badly, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card. This part of the guide contains the following sections:
+**Optional:** redNAND is short for 'Redirected NAND'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as HaxchiFW. This means if you install something bad or screw up badly, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card. This part of the guide contains the following sections:
 
    * redNAND & Mocha CFW
    * Installing Haxchi for Mocha CFW with redNAND
