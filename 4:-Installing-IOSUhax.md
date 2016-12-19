@@ -58,7 +58,7 @@ In the [last section](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Install
 
 **Step 6)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
 
-**Step 7)** Select/ Run your Haxchi title to boot into the **signature patched system menu.** 
+**Step 7)** Select/ Run your Haxchi title.
 
 If successful, it will proceed to launch the system menu. Congratulations, you've successfully launched a signature patched system menu!
 
