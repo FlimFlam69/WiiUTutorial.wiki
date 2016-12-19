@@ -43,7 +43,7 @@ In order to successfully install Haxchi, you will need to *legitamately* own and
 
 ## Installing Haxchi & The Homebrew Channel
 
-* **NOTE:** If you took the time to go through the [**starter pack set-up tutorial**](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), you can skip to **Step 7**.
+* **NOTE:** If you took the time to go through the [**starter pack set-up tutorial**](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), you can skip to **Step 8**.
 
 **Step 1)** Download the latest release of the [**Haxchi Installer**](https://github.com/FIX94/haxchi/releases)
 
@@ -53,11 +53,13 @@ In order to successfully install Haxchi, you will need to *legitamately* own and
 
 **Step 4)** Extract the '**wiiu**' folder into the root of your SD card.
 
-**Step 5)** Download the latest release of the [**Homebrew Launcher Channel**](https://github.com/dimok789/homebrew_launcher/releases). 
+**Step 5)** Create a folder called '**install**' in the root of your SD card.
 
-**Step 6)** Extract the contents of this .zip to the 'install' folder on the root of your SD card.
+**Step 6)** Download the latest release of the [**Homebrew Launcher Channel**](https://github.com/dimok789/homebrew_launcher/releases). 
 
-**Step 7)** Download my modified [**config.txt**]().
+**Step 7)** Extract the contents of this .zip to the '**install**' folder on the root of your SD card.
+
+**Step 8)** Download my modified [**config.txt**]().
 
 **Step 8)** Replace the '**config.txt**' located in the '**haxchi**' folder on the root of the SD card with the one you just downloaded.
 
