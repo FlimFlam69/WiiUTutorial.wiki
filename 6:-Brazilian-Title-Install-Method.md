@@ -114,7 +114,7 @@ If everything went well, you'll see your new game installed on the menu ready to
 
 > I tried installing an eShop, Virtual Console, or a DLC title and it's not working on WUP installer. Help!
 
-* You need to configure and run IOSUhax before installing or even running the game from the system menu.
+* You need to configure and run either [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW) before installing or even running the game from the system menu.
 
 > Can I install an eShop, Virtual Console, or a DLC title if I already bought it?
 
