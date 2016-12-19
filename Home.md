@@ -37,7 +37,7 @@ This is where the fun begins! In this section, we'll be setting up the SD card s
 * **Running the Kernel Exploit:** *The Self-Hosting Way* 
 * **Running the Kernel Exploit:** *Self-Hosting and Taking Your Wii U Offline* 
 
-### 3) [Installing HaxchiFW & The Homebrew Launcher Channel](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-Haxchi)
+### 3) [Installing HaxchiFW & The Homebrew Launcher Channel](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel)
 
 We'll be installing Haxchi to run homebrew off the system menu. But we won't be launching just any kind of homebrew - because we're going to boot into Haxchi's built in custom firmware that I like to call, HaxchiFW. This will then allow us to install the Homebrew Launcher Channel directly to our system menu, so we won't have to use a network to get into the Homebrew Launcher again. This part of the guide contains the following sections:
    
