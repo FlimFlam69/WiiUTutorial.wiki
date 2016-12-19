@@ -2,6 +2,7 @@
 
 redNAND is short for '**Red**irected **NAND**'. Simply put, it's your system menu running on your SD card instead of internally in the Wii U - with all the same features as **HaxchiFW**. This means if you install something bad or screw up badly, it's okay! Your Wii U isn't a brick, you just screwed up the files on the SD card. It also may be good to note that if Nintendo decides to ever push an update - then your redNAND was updated, and not your actual Wii U!
 
+**Requirements:**
 * For 8gb (white) Wii U models, this requires a 16gb+ SD card
 * For 32gb (black) Wii U models, this requires a 64gb+ SD card
 
