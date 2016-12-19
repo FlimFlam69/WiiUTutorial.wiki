@@ -59,7 +59,6 @@ This part of the guide contains the following sections:
 
 * **Coldboothax:** Installing Coldboot Haxchi
 * **Coldboothax:** Accessing the Coldboot Haxchi Menu
-* Installing The Homebrew Launcher Channel
 * **Coldboothax:** Uninstalling Coldboot Haxchi
 * Restoring Haxchi
 
