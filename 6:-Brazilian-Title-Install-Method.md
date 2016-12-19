@@ -22,7 +22,7 @@ We will be grabbing the game of your choice from Nintendo directly in the format
 
 * **NOTE:** You don't have to worry about filtering games by region if you plan on running [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW) before running titles.
 
-* #### **NOTE 2:** The titles in red (eShop, Virtual Console, and DLC) can be installed and ran if you are running [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW).
+* #### **NOTE 2:** The titles listed in red (eShop, Virtual Console, and DLC) can be installed and ran if you are running [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW).
 
 **Step 5)** Select the game of your choice and click 'Download Selected'. A window will pop up with an empty bar and a big button that says 'Download'. Hit 'Download' and it'll ask you what folder you want the game to go in. Find and select the folder we made back in **Step 2**. 
 
