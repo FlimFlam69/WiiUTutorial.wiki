@@ -33,19 +33,21 @@ If you've double checked everything in the above section, then we're ready to go
 
 * **Note:** There should only be two folders: '**cbhc**' and '**wiiu**'.
 
-**Step 3)** Put the SD card into the SD Card slot in your WiiU.
+**Step 3)** Put the SD card into the SD Card slot in your Wii U.
 
-**Step 4)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method.
+**Step 4)** Unplug all USB devices currently plugged into the Wii U. 
 
-**Step 5)** Boot **CBHC - Coldboot Haxchi Installer.**
+**Step 5)** Turn on your Wii U, and get to the Homebrew Launcher using your preferred method.
 
-**Step 6)** It will automatically detect compatible Haxchi titles installed on your Wii U's internal storage. Select the Haxchi title you wish to use. Press '**A**'.
+**Step 6)** Boot **CBHC - Coldboot Haxchi Installer.**
 
-**Step 7)** Text with a few options will appear, a long with a warning. Read this warning, and press '**A**' to install Coldboot Haxchi.
+**Step 7)** It will automatically detect compatible Haxchi titles installed on your Wii U's internal storage. Select the Haxchi title you wish to use. Press '**A**'.
 
-**Step 8)** It will send you back to the Wii U system menu. Reboot your Wii U.
+**Step 8)** Text with a few options will appear, a long with a warning. Read this warning, and press '**A**' to install Coldboot Haxchi.
 
-**Step 9)** A menu should pop up at boot. You'll have 4 options:
+**Step 9)** It will send you back to the Wii U system menu. Reboot your Wii U.
+
+**Step 10)** A menu should pop up at boot. You'll have 4 options:
 
 * Boot System Menu
 * Boot Homebrew Launcher
@@ -63,7 +65,7 @@ Move the arrow down to the '**Autoboot**' option. Press '**A**" until it looks l
 
    * Autoboot: **Mocha CFW**
 
-**Step 10)** Now select '**Boot System Menu**' or '**Boot Mocha CFW**' (depending on what you chose above) and press '**A**'.
+**Step 11)** Now select '**Boot System Menu**' or '**Boot Mocha CFW**' (depending on what you chose above) and press '**A**'.
 
 When you reach the system menu, restart your Wii U. If it boots into the system menu (with a Mocha CFW splash screen with redNAND), then congratulations! You've installed Coldboot Haxchi!
 
