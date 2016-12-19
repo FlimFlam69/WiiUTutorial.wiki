@@ -31,25 +31,25 @@ In this section, I will be walking you through the process of installing **redNA
 
 **Step 2)** Download the latest version of [**Mocha CFW**](https://github.com/dimok789/mocha/releases). Extract the '**mocha.elf**' into the '**mocha**' folder you just made.
 
-**Step 3)** Download my modified [config.txt](https://drive.google.com/open?id=0BzJAGHWBJ_5sYzNFXy1nWFR1bU0)
+**Step 3)** Download my modified [**config.txt**](https://drive.google.com/open?id=0BzJAGHWBJ_5sYzNFXy1nWFR1bU0)
 
-**Step 3)** Replace the 'config.txt' located in the 'haxchi' folder on the root of the SD card with the one you just downloaded.
+**Step 4)** Replace the '**config.txt**' located in the '**haxchi**' folder on the root of the SD card with the one you just downloaded.
 
-**Step 4)** Backup everything on your SD card to our PC.
+**Step 5)** Backup everything on your SD card to our PC.
 
-**Step 5)** Put the SD card into the SD Card slot in your Wii U.
+**Step 6)** Put the SD card into the SD Card slot in your Wii U.
 
-**Step 6)** Turn on your Wii U, and get to the [Homebrew Launcher](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) using your preferred method. 
+**Step 7)** Turn on your Wii U, and get to the [Homebrew Launcher](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) using your preferred method. 
 
 * **NOTE:** If you've been following the guide up until this point, you should be able to use Haxchi to get to the Homebrew Launcher.
 
-**Step 7)** Run the Haxchi Installer
+**Step 8)** Run the Haxchi Installer
 
-**Step 8)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
+**Step 9)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
 
-**Step 9)** Select/ Run your Haxchi title to boot into **Mocha CFW.** 
+**Step 10)** Select/ Run your Haxchi title to boot into **Mocha CFW.** 
 
-**Step 10)** The Mocha CFW menu should pop up. Use the **d-pad** to cycle through options, and make sure everything is set to this:
+**Step 11)** The Mocha CFW menu should pop up. Use the **d-pad** to cycle through options, and make sure everything is set to this:
 
 * Config view mode: **expert**
 * Skip the menu on launch: **on**
@@ -61,23 +61,23 @@ In this section, I will be walking you through the process of installing **redNA
 * OTP redirection: **on**
 * Use syshax.xml (coldboothax): **off**
 
-**Step 11)** Press '**A**' to confirm and exit.
+**Step 12)** Press '**A**' to confirm and exit.
 
-**Step 12)** The following black screen that appears is the redNAND setup. Press the power button **on the console** to confirm that you would like to dump your NAND.
+**Step 13)** The following black screen that appears is the redNAND setup. Press the power button **on the console** to confirm that you would like to dump your NAND.
 
 * **NOTE:** Depending on what is installed on your console already, this process may take a while.
 
-**Step 13)** Your Wii U may end up on a black screen. This is normal, as the SD card has been reformatted. Put the SD card back into your PC, and restore the SD card with the backup you made in **Step 4**.
+**Step 14)** Your Wii U may end up on a black screen. This is normal, as the SD card has been reformatted. Put the SD card back into your PC, and restore the SD card with the backup you made in **Step 4**.
 
 * **NOTE:** The SD card has significantly less space now because your NAND backup resides in an invisible partition on the SD card.
 
-**Step 14)** Put the SD card into the SD Card slot in your Wii U.
+**Step 15)** Put the SD card into the SD Card slot in your Wii U.
 
-**Step 15)** Boot your Wii U up. Make a folder called '**sysNAND**' on the system menu.
+**Step 16)** Boot your Wii U up. Make a folder called '**sysNAND**' on the system menu.
 
-**Step 16)** Launch the Haxchi title.
+**Step 17)** Launch the Haxchi title.
 
-If you don't see the '**sysNAND**' folder you just made in **Step 15**, congratulations! You've successfully booted Mocha CFW with redNAND.
+If you don't see the '**sysNAND**' folder you just made in **Step 16**, congratulations! You've successfully booted Mocha CFW with redNAND.
 
 * **NOTE:** Holding '**A**' while the Haxchi title is booting will now bring you to the homebrew launcher.
 
