@@ -1,5 +1,3 @@
-## HaxchiFW
-
 Now that we can get into the Homebrew Launcher, we have a good entry point to start doing all kinds of fun stuff! In this particular section, we're going to be doing a couple things in to get the most out of the Wii U. 
 
 We'll be installing Haxchi to run homebrew off the system menu. But we won't be launching just any kind of homebrew - because we're going to boot into Haxchi's built in custom firmware that I like to call, **HaxchiFW**. This will then allow us to install the **Homebrew Launcher Channel** directly to our system menu, so we won't have to use a network to get into the Homebrew Launcher again.
