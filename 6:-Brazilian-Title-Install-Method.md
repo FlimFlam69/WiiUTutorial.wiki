@@ -20,7 +20,7 @@ We will be grabbing the game of your choice from Nintendo directly in the format
 
 **Step 4)** A list of games will be displayed. On the upper left hand corner, choose the region from the drop down box that matches your Wii U. The list of games will be filtered for that specific region.
 
-* **NOTE:** You don't have to worry about filtering games by region if you plan on running the IOSUhax from [this section](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax) before running titles.
+* **NOTE:** You don't have to worry about filtering games by region if you plan on running [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax) before running titles.
 
 * #### **NOTE 2:** The titles in red (eShop, Virtual Console, and DLC) can be installed and ran if you are running the IOSUhax we configured in [this section.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)
 
