@@ -19,7 +19,7 @@ In this section, I will be walking you through the process of installing **redNA
 
 &nbsp;
 
-## Haxchi for Mocha CFW with redNAND
+## Installing Haxchi for Mocha CFW with redNAND
 
 * **NOTE:** I'm writing this assuming that you have already installed Haxchi and still have the tools that were used. If not, take the time to set up your SD card with the Haxchi Installer as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack).
 
