@@ -86,6 +86,9 @@ To emphasize, you can still brick your Wii U.
 * **Don't run the Haxchi installer over the Coldboot Haxchi title.**
     * This will absolutely brick your Wii U. If you are looking to uninstall Coldboot Haxchi, [I have a guide for that.](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi#coldboothax-uninstalling-coldboot-haxchi)
 
+* **Don't install your chosen CBHC DS VC game again from the eShop on sysNAND! **
+ * You need to realize that if you've modified your DS VC game, you won't be able to play it again. This is the risk you take. If you install over this with the legitimate version **WHILE** having CBHC installed, you will brick your Wii U.
+
 * **NOTE for redNAND users ONLY:** If you are running **redNAND**, and *you know for a fact* that you're in **redNAND**, you can now delete your Coldboot Haxchi title, or make it into a Haxchi title, if you wanted. Coldboot Haxchi is only needs to be present on **sysNAND**.
 
 Again, I am no way responsible if you brick your Wii U.
