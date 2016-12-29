@@ -98,7 +98,7 @@ Again, I am no way responsible if you brick your Wii U.
 
 Now when the Wii U is booting, you will see a small prompt appear on your display and the Wii U tablet. It will look like this:
 
-> CBHC v1.4 by FIX94
+> CBHC v1.5 by FIX94 (DS Title XXXXXXXX)
 
 > Autobooting... 
 
