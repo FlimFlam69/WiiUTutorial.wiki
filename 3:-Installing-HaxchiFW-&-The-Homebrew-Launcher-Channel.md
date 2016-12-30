@@ -65,7 +65,7 @@ In order to successfully install Haxchi, you will need to *legitamately* own and
 
 **Step 7)** Extract the contents of this .zip to the '**install**' folder on the root of your SD card.
 
-**Step 8)** Download my modified [**config.txt**](https://drive.google.com/open?id=0BzJAGHWBJ_5sbXBBTXQyMlVRX0U).
+**Step 8)** Download my modified [**config.txt**](https://drive.google.com/open?id=0BzJAGHWBJ_5sZjFaZ25Cc3o3VHM).
 
 **Step 9)** Replace the '**config.txt**' located in the '**haxchi**' folder on the root of the SD card with the one you just downloaded.
 
