@@ -31,7 +31,7 @@ In this section, I will be walking you through the process of installing **redNA
 
 **Step 2)** Download the latest version of [**Mocha CFW**](https://github.com/dimok789/mocha/releases). Extract the '**mocha.elf**' into the '**mocha**' folder you just made.
 
-**Step 3)** Download my modified [**config.txt**](https://drive.google.com/open?id=0BzJAGHWBJ_5sVXpjVXBQclNpWFk)
+**Step 3)** Download my modified [**config.txt**](https://drive.google.com/open?id=0BzJAGHWBJ_5scHpsYUNIdjJzdFE)
 
 **Step 4)** Replace the '**config.txt**' located in the '**haxchi**' folder on the root of the SD card with the one you just downloaded.
 
