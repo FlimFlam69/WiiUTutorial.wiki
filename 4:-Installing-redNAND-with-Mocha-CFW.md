@@ -37,6 +37,8 @@ In this section, I will be walking you through the process of installing **redNA
 
 **Step 5)** Backup everything on your SD card to your PC.
 
+* **NOTE:** This just means you need to copy and paste everything from your SD card to a safe place onto your computer.
+
 **Step 6)** Put the SD card into the SD Card slot in your Wii U.
 
 **Step 7)** Turn on your Wii U, and get to the [Homebrew Launcher](https://github.com/FlimFlam69/WiiUTutorial/wiki/2:-Preparing-&-Running-the-Kernel-Exploit) using your preferred method. 
