@@ -77,6 +77,8 @@ If you'd like to run this with Haxchi, please proceed to the [last section here]
 
 This will proceed to launch Mocha CFW with redNAND. If you don't see the '**sysNAND**' folder you just made in **Step 12**, congratulations! You've successfully booted Mocha CFW with redNAND.
 
+* You need to launch **Mocha CFW** from the **Homebrew Launcher** every time you would like to launch **Mocha CFW**.
+
 &nbsp;
 
 ## Installing Haxchi for Mocha CFW with redNAND
