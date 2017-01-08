@@ -23,7 +23,7 @@ If you'd like to run this with Haxchi, please proceed to the [last section here]
 
 ## Installing Mocha CFW with redNAND
 
-* **NOTE 2:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 3**
+* **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 3**
 
 **Step 1)** Create a folder called '**mocha**' inside the '**apps**' directory. Things should look like this:
 
@@ -75,7 +75,7 @@ If you'd like to run this with Haxchi, please proceed to the [last section here]
 
 **Step 15)** Run Mocha CFW
 
-This will proceed to launch Mocha CFW with redNAND. If you don't see the '**sysNAND**' folder you just made in **Step 16**, congratulations! You've successfully booted Mocha CFW with redNAND.
+This will proceed to launch Mocha CFW with redNAND. If you don't see the '**sysNAND**' folder you just made in **Step 12**, congratulations! You've successfully booted Mocha CFW with redNAND.
 
 &nbsp;
 
