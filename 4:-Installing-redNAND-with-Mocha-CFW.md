@@ -11,7 +11,7 @@ redNAND is short for '**Red**irected **NAND**'. Simply put, it's your system men
 
 In this section, I will be walking you through the process of installing **redNAND** with **Mocha CFW**. **Mocha CFW** is in many ways, very much like **HaxchiFW** from the last section. The biggest difference here is that it can take advantage of redNAND.
 
-If you'd like to run this with Haxchi, please proceed to the [last section here](). If you have not installed Haxchi, you can still run Mocha CFW.
+If you'd like to run this with Haxchi, please proceed to the [last section here](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW#installing-haxchi-for-mocha-cfw-with-rednand). If you have not installed Haxchi, you can still run Mocha CFW.
 
 --------------------------------------------------------------------------
 
