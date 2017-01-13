@@ -4,7 +4,7 @@ We'll be installing Haxchi to run homebrew off the system menu. But we won't be 
 
 **HaxchiFW** uses IOSUhax to patch the system menu so we can do all sorts of cool stuff. More specifically - this will patch signature checks, meaning we can run whatever we want without having genuine permissions. Games that don't match your Wii U's region will also run!
 
-* **Note:** If you are unable to buy a DS VC title, you can still run [**Mocha CFW** from the Homebrew Channel](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW#installing-mocha-cfw-without-rednand). Just don't turn on redNAND functions when it tells you to (if you don't want to/ can't run redNAND).
+* **Note:** If you are unable to buy a DS VC title, you can still run [**Mocha CFW** from the Homebrew Channel](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW#installing-mocha-cfw-without-rednand).
 
 &nbsp;
 
