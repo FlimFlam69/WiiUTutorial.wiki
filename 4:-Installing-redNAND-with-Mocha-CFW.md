@@ -17,7 +17,7 @@ In this section, I will be walking you through the process of installing **redNA
 
 --------------------------------------------------------------------------
 
-If you'd like to run **Mocha CFW** with Haxchi, please proceed to the [last section here](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW#installing-haxchi-for-mocha-cfw-with-rednand). If you have not installed Haxchi, you can still run Mocha CFW.
+If you'd like to run **Mocha CFW** with Haxchi, please proceed to this [section here](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW#installing-haxchi-for-mocha-cfw-with-rednand). If you have not installed Haxchi, you can still run Mocha CFW.
 
 &nbsp;
 
