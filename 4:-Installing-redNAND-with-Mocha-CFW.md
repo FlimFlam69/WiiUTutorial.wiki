@@ -93,7 +93,7 @@ Launching the Haxchi title will proceed to launch Mocha CFW with redNAND. If you
 
 &nbsp;
 
-## Installing Mocha CFW (without redNAND)
+## Installing Mocha CFW (without Haxchi/ redNAND)
 
 * **NOTE:** If you have taken the time to setup your SD card as instructed by the [starter pack setup guide](https://github.com/FlimFlam69/WiiUTutorial/wiki/0:-Starter-Pack), then you can skip to **Step 3**
 
