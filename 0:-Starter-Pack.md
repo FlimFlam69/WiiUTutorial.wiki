@@ -2,7 +2,7 @@
 
 To prevent everyone from downloading an out-of-date starter pack, I'm going to show you how to make you're own. If you plan on going through the whole guide - this is where you want to start.
 
-You'll need an SD card. Any size will work, though if you plan on using [redNAND]() - the SD card has certain requirements to make.
+You'll need an SD card. Any size will work, though if you plan on using [redNAND](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW) - the SD card has certain requirements to meet.
 
 * [**Format your SD card to FAT32.**](http://www.wikihow.com/Format-an-SD-Card) If the linked method doesn't work for your OS (or if FAT32 isn't listed as an option), you need additional software. /u/LightPrism suggests [fat32format.](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) If you're using a MAC, you might need [something like this.](https://www.sdcard.org/downloads/formatter_4/)
 
