@@ -49,7 +49,7 @@ If you'd like to run **Mocha CFW** with Haxchi, please proceed to this [section 
 
 **Step 8)** Run the Haxchi Installer
 
-* **NOTE:** If you've been following the whole guide up until this point, you might be wondering why we're running the Haxchi installer again. We have to overwrite some settings, so the next few steps are absolutely necessary.
+* **NOTE:** If you've been following the whole guide up until this point, you might be wondering why we're running the Haxchi installer again. We have to overwrite some settings, so steps **8** and **9** are absolutely necessary.
 
 **Step 9)** Select the DS virtual console game that you're using (for Haxchi) and install Haxchi. After this is complete, it will bring you back into the system menu.
 
