@@ -1,5 +1,11 @@
 The most recent updates are closer to the top of the page.
 
+* The latest versions of **Haxchi** and **Coldboot Haxchi** both have built-in CFW functions. If you're not using redNAND, you should be using these functions instead of **Mocha CFW**.
+
+* If you get an error code in the **WUP Installer MOD** when **HaxchiFW** has been applied and you're trying to install a Virtual Console title, an eShop title, DLC, or an out-of-region title, then you're doing something incorrectly. This is a problem that has popped up more than a few times and I wanted to address it here. The only thing I can say is to double check *all of your work* and run through everything again.
+
+* If you have a question - please ask on the [**/r/WiiUHacks Q&A thread**](https://www.reddit.com/r/WiiUHacks/comments/5hbn9v/wiiu_hacking_qa_general_why_does_my_console_not/). Issues/ tickets should only be made if you have a correction to be made in the guide.
+
 * Dimok's new **Mocha CFW** has been [implemented into the guide.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-IOSUhax)
 
 * I know about **Dimok's Mocha CFW.** I'm trying to figure out the best way to implement it into the guide. Keep checking back here.
