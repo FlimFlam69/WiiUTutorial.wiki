@@ -1,6 +1,6 @@
 ## Guide Prep Work: *Making Your Own Starter Pack*
 
-To prevent everyone from downloading an out-of-date starter pack, I'm going to show you how to make you're own. If you plan on going through the whole guide - this is where you want to start.
+To prevent everyone from downloading an out-of-date starter pack, I'm going to show you how to make your own. If you plan on going through the whole guide - this is where you want to start.
 
 You'll need an SD card. Any size will work, though if you plan on using [redNAND - the SD card has certain requirements to meet.](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW) 
 
