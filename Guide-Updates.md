@@ -1,5 +1,7 @@
 The most recent updates are closer to the top of the page.
 
+* "Your guide is super hard to follow." ~ That one guy from /r/piracy 
+
 * The latest versions of **Haxchi** and **Coldboot Haxchi** both have built-in CFW functions. If you're not using redNAND, you should be using these functions instead of **Mocha CFW**.
 
 * If you get an error code in the **WUP Installer MOD** when **HaxchiFW** has been applied and you're trying to install a Virtual Console title, an eShop title, DLC, or an out-of-region title, then you're doing something incorrectly. This is a problem that has popped up more than a few times and I wanted to address it here. The only thing I can say is to double check *all of your work* and run through everything again.
