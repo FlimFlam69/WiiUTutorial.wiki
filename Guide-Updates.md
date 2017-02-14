@@ -1,5 +1,7 @@
 The most recent updates are closer to the top of the page.
 
+* To better adhere to subreddit guidelines and policies regarding piracy, I have removed the **Brazilian Title Install Method** from the wiki. This has been replaced by a guide that outlines how to use **disc2app**, which is a great and easy tool to convert your physical Wii U games into digital titles.
+
 * "Your guide is super hard to follow." ~ That one guy from /r/piracy 
 
 * The latest versions of **Haxchi** and **Coldboot Haxchi** both have built-in CFW functions. If you're not using redNAND, you should be using these functions instead of **Mocha CFW**.
