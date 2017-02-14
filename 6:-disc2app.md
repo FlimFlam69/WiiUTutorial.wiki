@@ -1,7 +1,7 @@
 **disc2app** is a tool that allows us to install our physical Wii U discs as digital titles onto our systems. By the end of this tutorial, you'll be playing your physical games off of a connected external harddrives or a system menu in no time! Fortunately it's a very easy and straight forward process, however theres a few things we need to do before we can play our newly converted digital titles.
 
 * **Requirements:**
-    * An SD card that has at least **25gbs** available
+    * An SD card that has at least **25gb(s)** available
 
 &nbsp;
 
