@@ -6,7 +6,7 @@ Before we get to **phase 2**, you should know that you're required to have at le
 
 ## Phase 1: Formatting the USB HDD
 
-If you plan on installing your game onto a USB HDD, then follow these next few steps. We need to format the drive into the specific file system the Wii U wants it to be in. If you plan on installing your game onto the system memory, you can skip ahead to the next phase.
+If you plan on installing your game onto a USB HDD, then follow these next few steps. We need to format the drive into the specific file system the Wii U wants it to be in. If you plan on installing your game onto the system memory, you can skip ahead to the [next phase.](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-disc2app#phase-2-disc2app)
 
 * **NOTE:** If you have a USB HDD you already use for **Wii U** games, than it's already in the correct format. You can skip ahead to phase 3.
 
