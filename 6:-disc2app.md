@@ -28,7 +28,7 @@ If you plan on installing your game onto a USB HDD, then follow these next few s
 
 ## Phase 2: disc2app
 
-Now we're ready to dump our game. Remember, you need to make sure you have *atleast* **25gb** free on your SD card before you begin the process.
+Now we're ready to dump our game. Remember, you need to make sure you have *at least* **25gb** free on your SD card before you begin the process.
 
 **Step 1)** Download the latest [**Modified WUP Installer**](https://github.com/Yardape8000/wupinstaller/releases)
 
