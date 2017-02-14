@@ -26,7 +26,7 @@ If you plan on installing your game onto a USB HDD, then follow these next few s
 
 &nbsp;
 
-## Phase 2: disc2app
+## Phase 2: Setting up the SD Card & disc2app
 
 Now we're ready to dump our game. Remember, you need to make sure you have *at least* **25gb** free on your SD card before you begin the process.
 
