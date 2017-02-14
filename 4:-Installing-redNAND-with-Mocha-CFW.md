@@ -131,4 +131,4 @@ On the tablet you'll eventually see the Mocha CFW splash image, and it will boot
 &nbsp;
 
 ## *Back to [Table of Contents](https://github.com/FlimFlam69/WiiUTutorial/wiki)*
-## *Continue to [Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-Brazilian-Title-Install-Method)*
+## *Continue to [disc2app](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-disc2app)*
