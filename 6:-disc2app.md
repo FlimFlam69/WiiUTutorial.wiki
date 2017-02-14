@@ -62,7 +62,7 @@ Upon completeing the dump, it will take you back to the system menu. You've succ
 
 &nbsp;
 
-## Installing the Dumped Game
+## Phase 3: Installing the Dumped Game
 
 **Step 1)** Get into the homebrew launcher with your preferred method and run **WUP Installer - Mod Y**.
 
