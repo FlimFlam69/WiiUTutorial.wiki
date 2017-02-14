@@ -32,6 +32,8 @@ You'll need an SD card. Any size will work, though if you plan on using [redNAND
 
 * Download the latest version of the [**Modified WUP Installer**](https://github.com/Yardape8000/wupinstaller/releases). Extract the '**wiiu'** folder into the root of your SD card.
 
+* Download the latest version of the [**disc2app**](https://github.com/koolkdev/disc2app/releases). Extract the '**wiiu'** folder into the root of your SD card.
+
 * Download the latest version of the [**WUPhax**](http://wiiubru.com/appstore/zips/wuphax.zip). Extract the '**apps**' folder into the '**wiiu**' folder.
 
 * Download the latest [**Hackmii Installer**](https://bootmii.org/download/). Take the '**boot.elf**' from the '**hackmii_installer_v1.2**' folder and place it into the root of your SD card.
