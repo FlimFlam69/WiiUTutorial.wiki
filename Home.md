@@ -74,7 +74,7 @@ disc2app is a tool that allows us to install our physical Wii U discs as digital
 This part of the guide contains the following sections:
 
    * **Phase 1:** Formatting the USB HDD
-   * **Phase 2:** disc2app
+   * **Phase 2:** Setting up the SD Card & disc2app
    * **Phase 3:** Installing the Dumped Game
    
 ### 7) [vWii Modding](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-vWii-Modding)
