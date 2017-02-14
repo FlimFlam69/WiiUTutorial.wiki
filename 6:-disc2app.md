@@ -2,7 +2,7 @@
 
 Before we get to **phase 2**, you should know that you're required to have at least **25gbs** free on the SD card before the disc can be dumped. 
 
-&nbsp'
+&nbsp;
 
 ## Phase 1: Formatting the USB HDD
 
