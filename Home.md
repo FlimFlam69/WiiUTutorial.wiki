@@ -69,18 +69,15 @@ This part of the guide contains the following sections:
 * **Coldboothax:** Uninstalling Coldboot Haxchi
 * Restoring Haxchi
 
-### 6) [Brazilian Title Install Method](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-Brazilian-Title-Install-Method)
+### 6) [disc2app](https://github.com/FlimFlam69/WiiUTutorial/wiki/6:-disc2app)
 
-This is an alternative to loadiine. In a nutshell, we will be installing any game of your choosing to the Wii U itself. This means that if you have an external USB HDD formatted to the Wii U's file format, then you will be able to install whatever game to that USB drive and run it. Going online with these titles **will** work.
-
-**Disclaimer:** /r/WiiUHacks does not condone piracy. In this section I will be presenting tools that access Nintendo's servers to download titles in the desired format for this tutorial. This same method displayed can be used to download content illegally; which we are in no way responsible for your actions regardless of what you chose to do.
+disc2app is a tool that allows us to install our physical Wii U discs as digital titles onto our systems. By the end of this tutorial, you'll be playing your physical games off of a connected external harddrives or a system menu in no time! Fortunately it's a very easy and straight forward process, however theres a few things we need to do before we can play our newly converted digital titles.
 
 This part of the guide contains the following sections:
 
-   * **Phase 1:** uTikDownloadHelper
-   * **Phase 2:** Formatting the USB HDD
-   * **Phase 3:** Setting up the SD card and Installing our Game
-   * Additional Notes
+   * **Phase 1:** Formatting the USB HDD
+   * **Phase 2:** disc2app
+   * **Phase 3:** Installing the Dumped Game
    
 ### 7) [vWii Modding](https://github.com/FlimFlam69/WiiUTutorial/wiki/7:-vWii-Modding)
 
