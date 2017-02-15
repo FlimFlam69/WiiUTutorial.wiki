@@ -52,7 +52,7 @@ We'll be installing Haxchi to run homebrew off the system menu. But we won't be 
 
    * redNAND & Mocha CFW
    * Installing Mocha CFW with redNAND
-   * Installing Haxchi for Mocha CFW with redNAND
+   * Installing Mocha CFW (without Haxchi/ redNAND)
 
 ### 5) [Installing Coldboot Haxchi](https://github.com/FlimFlam69/WiiUTutorial/wiki/5:-Installing-Coldboot-Haxchi)
 
