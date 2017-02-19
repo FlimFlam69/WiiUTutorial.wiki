@@ -5,6 +5,9 @@
 * **Requirements:**
     * An SD card that has at least **25 gigabytes** available
 
+* **Disclaimer:**
+    * Dumping the disc will not work on redNAND with Mocha CFW, though installing a game should work fine. More information on this will be included as the situation develops.
+
 &nbsp;
 
 ## Phase 1: Formatting the USB HDD
