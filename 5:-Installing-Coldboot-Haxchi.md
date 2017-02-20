@@ -49,7 +49,7 @@ If you've double checked everything in the above section, then we're ready to go
 
 **Step 9)** It will send you back to the Wii U system menu. Reboot your Wii U.
 
-**Step 10)** A menu should pop up at boot. You'll have 4 options:
+**Step 10)** A menu should pop up at boot. You'll have a few options:
 
 * Boot System Menu
 * Boot Homebrew Launcher
