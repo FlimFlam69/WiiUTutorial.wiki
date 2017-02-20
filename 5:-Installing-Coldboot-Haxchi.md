@@ -1,3 +1,5 @@
+**This is an optional procedure**
+
 ## Coldboothax: *Installing Coldboot Haxchi*
 
 **Optional Step:** If you have been following the guide up until now, we can now run [**HaxchiFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/3:-Installing-HaxchiFW-&-The-Homebrew-Launcher-Channel) (or [**Mocha CFW**](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW) if you chose to use redNAND) from the system menu via Haxchi. What we're going to do now is run it when you start the Wii U from the get go. This means that when you turn your Wii U on, your system menu will be signature patched automatically. 
