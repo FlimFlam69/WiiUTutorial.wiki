@@ -78,7 +78,7 @@ To emphasize, you can still brick your Wii U.
 
 * **Make sure the Coldboot Haxchi title is in a safe place.**
      * You should have ensured that the Colboot Haxchi title is in a safe place on the system menu **prior** to installation.
-     * You need to make sure Coldboot Haxchi title **does not get deleted**. If you delete Haxchi, you will brick your Wii U. Put the title in a safe place on the Wii U **prior** to installation.
+     * You need to make sure Coldboot Haxchi title **does not get deleted**. If you delete Coldboot Haxchi, you will brick your Wii U. Put the title in a safe place on the Wii U **prior** to installation.
      * **Don't move the Coldboot Haxchi title to USB.**
 
 * **Don't update your Wii U.** 
