@@ -38,7 +38,7 @@ Follow this [guide by Tgames of GBATemp](https://gbatemp.net/threads/tutorial-bl
 
 ## **Router URL Blocking**
 
-If your router has the option to block certain URLs from passing through, that's a way better way of keeping your Wii U safe and connected. After setting this up, I *don't think* you will be able to access the eShop, but you should be able to play games online just fine. (*If you still want eShop access, check out the ['And Other Various Things...'](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-And-Other-Various-Things...) section.*) Here are the URLs to block if you can:
+If your router has the option to block certain URLs from passing through, that's a way better way of keeping your Wii U safe and connected. After setting this up, I *don't think* you will be able to access the eShop, but you should be able to play games online just fine. (*If you still want eShop access, check out the [/r/wiiuhacks wiki](https://github.com/FlimFlam69/WiiUTutorial/wiki/8:-The-Wiki). Here are the URLs to block if you can:
 
 * nus.cdn.c.shop.nintendowifi.net
 * nus.cdn.shop.wii.com
