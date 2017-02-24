@@ -6,7 +6,7 @@
     * An SD card that has at least **25 gigabytes** available
 
 * **Disclaimer:**
-    * Dumping the disc will not work on [redNAND with Mocha CFW](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW), though installing a game will work correctly. More information on this will be included as the situation develops.
+    * Dumping the disc will not work on [redNAND with Mocha CFW](https://github.com/FlimFlam69/WiiUTutorial/wiki/4:-Installing-redNAND-with-Mocha-CFW), though installing a game will work correctly.
 
 &nbsp;
 
