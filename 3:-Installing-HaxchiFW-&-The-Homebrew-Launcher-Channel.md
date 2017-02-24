@@ -1,4 +1,4 @@
-###This is an optional procedure.
+**This is an optional procedure.**
 
 Now that we can get into the Homebrew Launcher, we have a good entry point to start doing all kinds of fun stuff! In this particular section, we're going to be doing a couple things in to get the most out of the Wii U. 
 
