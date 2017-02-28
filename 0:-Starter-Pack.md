@@ -18,8 +18,6 @@ You'll need an SD card. Any size will work, though if you plan on using [redNAND
 
 * Download the latest version of the [**Homebrew App Store**](https://github.com/vgmoose/hbas/releases). Extract the '**apps**' folder into the '**wiiu**' folder.
 
-* Download the latest version of the [**CFW Booter**](http://wiiubru.com/appstore/zips/cfwbooter.zip). Extract the '**apps**' folder into the '**wiiu**' folder.
-
 * Download the latest version of the [**Haxchi Installer**](https://github.com/FIX94/haxchi/releases). Extract the '**haxchi**' folder and '**wiiu'** folder into the root of your SD card.
 
     * **Note:** To be clear, don't download CBHC. Download the other .zip file available.
