@@ -47,6 +47,8 @@ In order to successfully install Haxchi, you will need to *legitamately* own and
 
 * **NOTE 4:** If you don't already own one of these games, you need to remove any kind of update-blocking precautions you may be using to access the eShop. Once you're done, make sure to reapply update-blocking precautions.
 
+* **NOTE 5:** If you didn't catch this little detail before, I'll say it again: you need to *legitimately* own one of these listed DS titles in order for this to work. No exceptions.
+
 &nbsp;
 
 ## Installing HaxchiFW & The Homebrew Launcher Channel
