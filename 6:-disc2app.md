@@ -52,15 +52,17 @@ Now we're ready to dump our game. Remember, you need to make sure you have *at l
 
 * SD:/wiiu/apps/disc2app/disc2app.elf
 
-**Step 5)** Put the SD card into the SD Card slot in your Wii U.
+**Step 5)** If you have an '**install**' folder in the root of the SD card, than you need to clear any contents it may contain. 
 
-**Step 6)** Remove any disc that currently may be in the Wii U disc drive.
+**Step 6)** Put the SD card into the SD Card slot in your Wii U.
 
-**Step 7)** Get into the homebrew launcher with your preferred method and run **disc2app**.
+**Step 7)** Remove any disc that currently may be in the Wii U disc drive.
 
-**Step 8)** Press **'A'** to dump to the SD card.
+**Step 8)** Get into the homebrew launcher with your preferred method and run **disc2app**.
 
-**Step 9)** After gaining access to the IOSU, It will state: "Please insert the disc you want to dump now to begin." Do that.
+**Step 9)** Press **'A'** to dump to the SD card.
+
+**Step 10)** After gaining access to the IOSU, It will state: "Please insert the disc you want to dump now to begin." Do that.
 
 * **NOTE:** This procedure may take a while depending on the size of the game. 
 
