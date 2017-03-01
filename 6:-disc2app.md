@@ -66,7 +66,7 @@ Now we're ready to dump our game. Remember, you need to make sure you have *at l
 
 * **NOTE:** This procedure may take a while depending on the size of the game. 
 
-Upon completeing the dump, it will take you back to the system menu. You've successfully dumped your physical Wii U game! Now onto the last phase.
+Upon completing the dump, it will take you back to the system menu. You've successfully dumped your physical Wii U game! Now onto the last phase.
 
 &nbsp;
 
