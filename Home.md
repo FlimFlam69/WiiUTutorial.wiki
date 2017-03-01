@@ -8,8 +8,6 @@ If you have any other questions, check the [**F.A.Q.**](https://www.reddit.com/r
 
 ## **Announcements**
 
-* An update is rumored to release for the Wii U simultaneously with Breath of the Wild. It can hit anytime between now and Friday. Either outright delete your internet connection settings, or take precautions listed in the [**Blocking Updates From Nintendo**](https://github.com/FlimFlam69/WiiUTutorial/wiki/1:-Blocking-Updates-From-Nintendo) section.
-
 * To better adhere to subreddit guidelines and policies regarding piracy, I have removed the **Brazilian Title Install Method** from the wiki. This has been replaced by a guide that outlines how to use **disc2app**, which is a great and easy tool to convert your physical Wii U games into digital titles.
 
 * The latest versions of **Haxchi** and **Coldboot Haxchi** both have built-in CFW functions. If you're not using redNAND, you should be using these functions instead of **Mocha CFW**.
