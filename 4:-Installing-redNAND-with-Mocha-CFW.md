@@ -1,6 +1,6 @@
 **This is an optional procedure.**
 
-**redNAND is NOT intended for the average user. This is more so intended for advanced users or developers.**
+**redNAND is NOT intended for the average user. This is intended for advanced users and developers.**
 
 ## redNAND & Mocha CFW
 
